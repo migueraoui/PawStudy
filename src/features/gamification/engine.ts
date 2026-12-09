@@ -1,4 +1,4 @@
-import { Rating, type Grade } from 'ts-fsrs';
+import { Rating, State, type Grade } from 'ts-fsrs';
 import type { ProfileRow } from '../../db/types';
 import { addDaysKey, daysBetween } from '../../lib/date';
 
@@ -144,6 +144,40 @@ export function applyReview(before: ProfileRow, ctx: ReviewContext): ReviewOutco
     freezeEarned,
     unlocked,
   };
+}
+
+/** An item counts as mastered once it is in review with a stability of at least 21 days. */
+export const MASTERED_STABILITY = 21;
+
+interface ItemState {
+  state: number;
+  stability: number;
+}
+
+export function isMastered(p: ItemState | undefined | null): boolean {
+  return !!p && p.state === State.Review && p.stability >= MASTERED_STABILITY;
+}
+
+/**
+ * Deck-wide achievements (pure): « Deck complet vu » when every item has been studied,
+ * « Section maîtrisée » when every item of one section is mastered.
+ */
+export function deckAchievements(
+  items: { itemId: string; section: string }[],
+  progressOf: (itemId: string) => ItemState | undefined | null,
+): AchievementId[] {
+  if (items.length === 0) return [];
+  const out: AchievementId[] = [];
+  if (items.every((i) => (progressOf(i.itemId)?.state ?? State.New) !== State.New))
+    out.push('deck-seen');
+  const bySection = new Map<string, boolean>();
+  for (const i of items)
+    bySection.set(
+      i.section,
+      (bySection.get(i.section) ?? true) && isMastered(progressOf(i.itemId)),
+    );
+  if ([...bySection.values()].some(Boolean)) out.push('section-mastered');
+  return out;
 }
 
 /** Bonus when the day's study queue is finished (once per day). */

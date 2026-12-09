@@ -3,7 +3,7 @@ import { useLiveQuery } from 'dexie-react-hooks';
 import { useSettings } from '../../app/settingsContext';
 import { DEFAULT_DECK_ID } from '../../content/loader';
 import { db } from '../../db/db';
-import { fmt, t } from '../../i18n';
+import { plural, t } from '../../i18n';
 import { addDaysKey, studyDayKey, studyDayStart } from '../../lib/date';
 import { prefersReducedMotion } from '../../lib/motionPrefs';
 import { DrPaw } from '../../mascot/DrPaw';
@@ -58,13 +58,13 @@ export default function HomeScreen() {
           <p className={styles.hello}>
             {greeting()} <span aria-hidden>👋</span>
           </p>
-          <p className={styles.streak} aria-label={fmt(t.home.streakLabel, { n: streak })}>
+          <p className={styles.streak} aria-label={plural(streak, t.home.streakLabel)}>
             <span aria-hidden>🔥</span> {streak} {t.home.days}
             {profile.freezeTokens > 0 && (
               <span
                 className={styles.freeze}
                 title={t.home.freezeTitle}
-                aria-label={fmt(t.home.freezes, { n: profile.freezeTokens })}
+                aria-label={plural(profile.freezeTokens, t.home.freezes)}
               >
                 🐾×{profile.freezeTokens}
               </span>

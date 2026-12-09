@@ -7,7 +7,12 @@ import { getProfile } from '../../db/profile';
 import type { ProfileRow, ProgressRow, RevlogRow, Settings } from '../../db/types';
 import { studyDayEnd, studyDayKey, studyDayStart } from '../../lib/date';
 import { getScheduler, newCard } from '../../srs/scheduler';
-import { applyDailyBonus, applyReview, type ReviewOutcome } from '../gamification/engine';
+import {
+  applyDailyBonus,
+  applyReview,
+  deckAchievements,
+  type ReviewOutcome,
+} from '../gamification/engine';
 
 export type StudyMode = 'study' | 'cram';
 
@@ -127,6 +132,16 @@ export async function recordAnswer(
       dayKey: studyDayKey(now),
       run: args.run,
     });
+    if (nextRow) {
+      const all = deckItems(data.deck);
+      const progressOf = (id: string) => (id === item.itemId ? nextRow : data.progress.get(id));
+      for (const id of deckAchievements(all, progressOf)) {
+        if (!outcome.profile.achievements[id]) {
+          outcome.profile.achievements[id] = now.toISOString();
+          outcome.unlocked.push(id);
+        }
+      }
+    }
     const revlog: RevlogRow = {
       ...(log as ReviewLog),
       itemId: item.itemId,

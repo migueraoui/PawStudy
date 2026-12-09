@@ -8,6 +8,7 @@ import type { DeckFile } from '../../content/types';
 import { db } from '../../db/db';
 import { studyDayEnd, studyDayStart } from '../../lib/date';
 import { buildQueues, queueCounts } from '../../srs/queue';
+import { isMastered } from '../gamification/engine';
 
 /** Today's due counts for a deck (same queue logic as the review screen). Live-updates. */
 export function useDueCounts(deckId: string) {
@@ -37,7 +38,7 @@ export function useDueCounts(deckId: string) {
     });
     const counts = queueCounts(q);
     const seen = rows.filter((r) => r.state !== State.New).length;
-    const mature = rows.filter((r) => r.state === State.Review && r.stability >= 21).length;
+    const mature = rows.filter(isMastered).length;
     return { ...counts, total: items.length, seen, mature, doneToday: today.length, deck };
   }, [deck, deckId, settings.newPerDay, settings.maxReviewsPerDay]);
 }

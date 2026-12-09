@@ -1,12 +1,14 @@
 import { Link, useParams } from 'react-router';
-import { useLiveQuery } from 'dexie-react-hooks';
 import { State } from 'ts-fsrs';
+import { useLiveQuery } from 'dexie-react-hooks';
+
 import { deckItems } from '../../content/items';
 import { findDeckEntry } from '../../content/loader';
 import { db } from '../../db/db';
 import { t } from '../../i18n';
 import { Page } from '../../ui/Page';
 import { ProgressRing } from '../../ui/ProgressRing';
+import { isMastered } from '../gamification/engine';
 import { useDueCounts } from '../home/useDueCounts';
 import styles from './DeckScreen.module.css';
 
@@ -20,9 +22,7 @@ export default function DeckScreen() {
     if (!deck) return null;
     const rows = await db.progress.where('deckId').equals(deckId).toArray();
     const seen = new Set(rows.filter((r) => r.state !== State.New).map((r) => r.itemId));
-    const mature = new Set(
-      rows.filter((r) => r.state === State.Review && r.stability >= 21).map((r) => r.itemId),
-    );
+    const mature = new Set(rows.filter(isMastered).map((r) => r.itemId));
     const items = deckItems(deck);
     return Object.fromEntries(
       deck.sections.map((s) => {

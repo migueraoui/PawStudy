@@ -1,6 +1,6 @@
 import { useNavigate } from 'react-router';
 import { useSettings } from '../../app/settingsContext';
-import { fmt, t } from '../../i18n';
+import { fmt, plural, t } from '../../i18n';
 import { prefersReducedMotion } from '../../lib/motionPrefs';
 import { DrPaw } from '../../mascot/DrPaw';
 import { Button } from '../../ui/Button';
@@ -51,7 +51,7 @@ export function SessionSummary({ stats, mode, deckId, section }: Props) {
         <p className={styles.summaryNote}>{fmt(t.summary.bonus, { bonus: stats.bonusXp })}</p>
       )}
       {mode === 'study' && profile.streak > 0 && (
-        <p className={styles.summaryNote}>🔥 {fmt(t.summary.streak, { n: profile.streak })}</p>
+        <p className={styles.summaryNote}>🔥 {plural(profile.streak, t.summary.streak)}</p>
       )}
       <div
         className={styles.summaryLevel}
