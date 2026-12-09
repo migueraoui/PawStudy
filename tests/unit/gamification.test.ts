@@ -13,8 +13,13 @@ const at = (day: string, h = 12) => {
   const [y, m, d] = day.split('-').map(Number);
   return new Date(y!, m! - 1, d!, h);
 };
-const review = (p = DEFAULT_PROFILE, day = '2026-01-10', rating = Rating.Good, mode: 'study' | 'cram' = 'study', run = 1) =>
-  applyReview(p, { rating: rating as 3, mode, now: at(day), dayKey: day, run });
+const review = (
+  p = DEFAULT_PROFILE,
+  day = '2026-01-10',
+  rating = Rating.Good,
+  mode: 'study' | 'cram' = 'study',
+  run = 1,
+) => applyReview(p, { rating: rating as 3, mode, now: at(day), dayKey: day, run });
 
 describe('XP & levels', () => {
   it('gives XP per rating and less in cram mode', () => {

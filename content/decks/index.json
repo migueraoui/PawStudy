@@ -13,7 +13,21 @@
         }
       ]
     },
-    { "id": "cardio", "title": "Cardiologie", "icon": "heart", "order": 2, "comingSoon": true, "decks": [] },
-    { "id": "pneumo", "title": "Pneumologie", "icon": "lungs", "order": 3, "comingSoon": true, "decks": [] }
+    {
+      "id": "cardio",
+      "title": "Cardiologie",
+      "icon": "heart",
+      "order": 2,
+      "comingSoon": true,
+      "decks": []
+    },
+    {
+      "id": "pneumo",
+      "title": "Pneumologie",
+      "icon": "lungs",
+      "order": 3,
+      "comingSoon": true,
+      "decks": []
+    }
   ]
 }

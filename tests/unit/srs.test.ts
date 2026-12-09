@@ -17,7 +17,16 @@ const deck: DeckFile = {
   cards: [
     { id: 'a', type: 'basic', section: 's', tags: [], front: 'A?', back: 'A' },
     { id: 'b', type: 'cloze', section: 's', tags: [], text: '{{c1::x}} et {{c2::y}}' },
-    { id: 'c', type: 'qcm', section: 's', tags: [], question: 'Q', options: ['1', '2'], answers: [0], explanation: '' },
+    {
+      id: 'c',
+      type: 'qcm',
+      section: 's',
+      tags: [],
+      question: 'Q',
+      options: ['1', '2'],
+      answers: [0],
+      explanation: '',
+    },
   ],
 };
 
@@ -52,7 +61,16 @@ describe('formatInterval', () => {
 });
 
 function row(itemId: string, state: State, due: Date): ProgressRow {
-  return { ...newCard(due), itemId, deckId: 'd', section: 's', state, due, suspended: false, orphaned: false };
+  return {
+    ...newCard(due),
+    itemId,
+    deckId: 'd',
+    section: 's',
+    state,
+    due,
+    suspended: false,
+    orphaned: false,
+  };
 }
 
 describe('queue', () => {
@@ -85,8 +103,12 @@ describe('queue', () => {
   });
 
   it('is done when nothing is left today', () => {
-    const progress = new Map([['a', row('a', State.Review, new Date(now.getTime() + 5 * 86_400_000))]]);
-    expect(pickNext(buildQueues({ ...base, items: items.slice(0, 1), progress }), 0, now).kind).toBe('done');
+    const progress = new Map([
+      ['a', row('a', State.Review, new Date(now.getTime() + 5 * 86_400_000))],
+    ]);
+    expect(
+      pickNext(buildQueues({ ...base, items: items.slice(0, 1), progress }), 0, now).kind,
+    ).toBe('done');
   });
 });
 
