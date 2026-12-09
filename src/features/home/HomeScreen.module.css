@@ -5,9 +5,9 @@
   gap: var(--space-1);
   padding: var(--space-3) var(--space-4);
   background: var(--surface);
-  background-image: var(--signature-bg);
-  border: 1px solid var(--border);
+  border: 1px solid var(--glass-edge);
   border-radius: var(--radius-l);
+  box-shadow: var(--glass-shadow);
 }
 .heroTop {
   display: flex;
@@ -162,14 +162,17 @@
   align-items: center;
   justify-content: center;
   min-block-size: 56px;
-  border-radius: var(--radius-m);
+  border-radius: var(--radius-pill);
   background: var(--primary);
+  background-image: var(--primary-grad);
   color: var(--on-primary);
   font-family: var(--font-display);
   font-weight: 800;
   font-size: 1.125rem;
   text-decoration: none;
-  box-shadow: var(--elev-2);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.22),
+    0 10px 24px color-mix(in srgb, var(--primary) 32%, transparent);
   margin-block-start: auto;
   transition: transform var(--dur-fast) var(--ease-out);
 }
@@ -179,6 +182,6 @@
 .ctaSecondary {
   background: var(--surface-2);
   color: var(--text);
-  border: 1.5px solid var(--border-strong);
-  box-shadow: none;
+  border: 1px solid var(--glass-edge);
+  box-shadow: var(--glass-shadow);
 }

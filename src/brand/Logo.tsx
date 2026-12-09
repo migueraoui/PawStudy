@@ -1,9 +1,10 @@
 import type { SVGProps } from 'react';
+import { EARPIECE, PAD, PAD_ROUND, TOES, TUBE_COMPACT, TUBE_FULL, TUBE_WIDTH } from './logoShapes';
 
 /**
- * PawStudy mark: four toe beans, a heart-shaped main pad and a stethoscope
- * tube that ends in a brain-wave line. Phase 1 version of the concept in
- * docs/sketches/logo-concepts.svg (final art in Phase 2).
+ * PawStudy mark, flat geometric: four round toe beans, a rounded-triangle
+ * main pad and a stethoscope tube that ends in a heartbeat line.
+ * Shapes live in ./logoShapes (shared with the icon generator).
  *
  * Colours come from CSS variables so it adapts to the theme; pass `mono`
  * for a single-colour version using currentColor.
@@ -36,22 +37,20 @@ export function LogoMark({
       {...rest}
     >
       <g fill={pad}>
-        <ellipse cx="-30" cy="-34" rx="9" ry="12" transform="rotate(-25 -30 -34)" />
-        <ellipse cx="-11" cy="-48" rx="9" ry="12" transform="rotate(-8 -11 -48)" />
-        <ellipse cx="11" cy="-48" rx="9" ry="12" transform="rotate(8 11 -48)" />
-        <ellipse cx="30" cy="-34" rx="9" ry="12" transform="rotate(25 30 -34)" />
-        <path d="M0 26 C-30 6 -36 -12 -24 -20 C-14 -26 -4 -20 0 -12 C4 -20 14 -26 24 -20 C36 -12 30 6 0 26 Z" />
+        {TOES.map(([cx, cy, r]) => (
+          <circle key={`${cx}`} cx={cx} cy={cy} r={r} />
+        ))}
+        <path d={PAD} stroke={pad} strokeWidth={PAD_ROUND} strokeLinejoin="round" />
       </g>
-      <g fill="none" stroke={tube} strokeWidth="5" strokeLinecap="round" strokeLinejoin="round">
-        <path
-          d={
-            compact
-              ? 'M-44 -6 C-50 26 -22 46 6 44 C22 43 30 38 34 32'
-              : 'M-44 -6 C-50 26 -22 46 6 44 C22 43 30 38 34 32 L40 32 L44 24 L49 42 L54 18 L58 32 L66 32'
-          }
-        />
-        <circle cx="-44" cy="-10" r="5" />
-      </g>
+      <path
+        d={compact ? TUBE_COMPACT : TUBE_FULL}
+        fill="none"
+        stroke={tube}
+        strokeWidth={TUBE_WIDTH}
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <circle cx={EARPIECE[0]} cy={EARPIECE[1]} r={EARPIECE[2]} fill={tube} />
     </svg>
   );
 }

@@ -22,9 +22,9 @@
   inline-size: min(100%, 380px);
   padding: var(--space-5);
   border-radius: var(--radius-l);
-  background: var(--surface);
+  background: var(--surface-solid);
   background-image: var(--signature-bg);
-  border: 1px solid var(--border-strong);
+  border: 1px solid var(--glass-edge);
   box-shadow: var(--elev-3);
   text-align: center;
   animation: lv-pop 500ms cubic-bezier(0.2, 1.4, 0.4, 1);

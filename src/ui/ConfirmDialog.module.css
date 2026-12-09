@@ -1,14 +1,16 @@
 .dialog {
   inline-size: min(100% - 2 * var(--space-4), 420px);
   padding: var(--space-5);
-  border: 1px solid var(--border-strong);
+  border: 1px solid var(--glass-edge);
   border-radius: var(--radius-l);
-  background: var(--surface);
+  background: var(--surface-solid);
   color: var(--text);
   box-shadow: var(--elev-3);
 }
 .dialog::backdrop {
-  background: rgb(0 0 0 / 0.55);
+  background: rgb(0 0 0 / 0.4);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
 }
 .title {
   font-size: var(--fs-lg);
