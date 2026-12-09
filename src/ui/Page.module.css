@@ -1,0 +1,15 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  max-inline-size: var(--content-max);
+  margin: 0 auto;
+  padding-block: calc(var(--space-5) + var(--safe-top))
+    calc(var(--tabbar-h) + var(--safe-bottom) + var(--space-6));
+  padding-inline: calc(var(--space-4) + var(--safe-left)) calc(var(--space-4) + var(--safe-right));
+}
+
+.title {
+  font-size: var(--fs-xl);
+  font-weight: 800;
+}

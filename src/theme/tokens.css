@@ -1,0 +1,69 @@
+/*
+ * Shared design tokens. Theme colours live in themes.css.
+ * Contrast ratios for every colour pair: docs/CONCEPTION.md §6.4.
+ */
+:root {
+  /* Radius */
+  --radius-s: 12px;
+  --radius-m: 20px;
+  --radius-l: 28px;
+  --radius-pill: 999px;
+
+  /* Spacing (4-pt scale) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  /* Elevation */
+  --elev-1: 0 1px 2px rgb(0 0 0 / 0.12);
+  --elev-2: 0 4px 12px rgb(0 0 0 / 0.16);
+  --elev-3: 0 12px 32px rgb(0 0 0 / 0.24);
+
+  /* Typography */
+  --font-display: 'Nunito Variable', ui-rounded, system-ui, sans-serif;
+  --font-text: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --fs-base: 17px;
+  --fs-sm: 0.875rem;
+  --fs-xs: 0.75rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: 1.625rem;
+  --fs-2xl: 2.125rem;
+  --fs-card: clamp(1.125rem, 1rem + 1.2vw, 1.5rem);
+
+  /* Motion */
+  --dur-fast: 150ms;
+  --dur-base: 250ms;
+  --dur-slow: 400ms;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+
+  /* Layout */
+  --content-max: 560px;
+  --tabbar-h: 64px;
+  --tap-min: 44px;
+  --focus-ring-w: 3px;
+
+  /* Safe areas */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur-base: 0ms;
+    --dur-slow: 0ms;
+  }
+}
+/* In-app « Réduire les animations » toggle */
+:root[data-reduce-motion='true'] {
+  --dur-fast: 0ms;
+  --dur-base: 0ms;
+  --dur-slow: 0ms;
+}
