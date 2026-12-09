@@ -1,5 +1,8 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router';
+import { CardTransition } from '../../mascot/CardTransition';
+import { PlayLoop } from '../../mascot/PlayLoop';
+import { PLAY_LOOPS, TRANSITION_MS, type TransitionVariant } from '../../mascot/transitions';
 import { DrPaw, type MascotState } from '../../mascot/DrPaw';
 import { Kitten, type KittenPose } from '../../mascot/Kitten';
 import { t } from '../../i18n';
@@ -21,6 +24,59 @@ const STATES: MascotState[] = [
   'hammer',
 ];
 const POSES: KittenPose[] = ['walk', 'trot', 'run', 'slide', 'sit', 'bat', 'look', 'nap'];
+const VARIANTS = Object.keys(TRANSITION_MS) as TransitionVariant[];
+
+/** A mini card stage: the card leaves, cats cross, a new card comes in. */
+function TransitionDemo() {
+  const [run, setRun] = useState<{ variant: TransitionVariant; n: number } | null>(null);
+  const [queue, setQueue] = useState<TransitionVariant[]>([]);
+  const play = (variant: TransitionVariant) => setRun((r) => ({ variant, n: (r?.n ?? 0) + 1 }));
+
+  // « Tout jouer »: one variant after another
+  useEffect(() => {
+    const [next, ...rest] = queue;
+    if (!next) return;
+    const timer = window.setTimeout(
+      () => {
+        setRun((r) => ({ variant: next, n: (r?.n ?? 0) + 1 }));
+        setQueue(rest);
+      },
+      run ? TRANSITION_MS[run.variant] + 500 : 0,
+    );
+    return () => window.clearTimeout(timer);
+  }, [queue, run]);
+
+  return (
+    <>
+      <div className={styles.stage}>
+        <div
+          key={`card-${run?.n ?? 0}`}
+          className={styles.miniCard}
+          data-run={run ? '' : undefined}
+        >
+          {t.lab.sampleCard}
+        </div>
+        {run && <CardTransition key={`tr-${run.n}`} variant={run.variant} />}
+      </div>
+      <div className={styles.chips}>
+        {VARIANTS.map((v) => (
+          <button
+            key={v}
+            type="button"
+            className={styles.chip}
+            aria-pressed={run?.variant === v}
+            onClick={() => play(v)}
+          >
+            {t.lab.variants[v]}
+          </button>
+        ))}
+        <button type="button" className={styles.replay} onClick={() => setQueue(VARIANTS)}>
+          {t.lab.playAll}
+        </button>
+      </div>
+    </>
+  );
+}
 
 /** « Galerie des animations »: every mascot state, outfit level and kitten cycle on one screen. */
 export default function LabScreen() {
@@ -59,6 +115,24 @@ export default function LabScreen() {
           <li key={s} className={styles.cell} data-testid={`state-${s}`}>
             <DrPaw state={s} level={level} size={110} />
             <span>{s}</span>
+          </li>
+        ))}
+      </ul>
+
+      <h2>{t.lab.transitions}</h2>
+      <p className={styles.hint}>{t.lab.transitionsHint}</p>
+      <TransitionDemo />
+
+      <h2>{t.lab.playLoops}</h2>
+      <p className={styles.hint}>{t.lab.playLoopsHint}</p>
+      <ul className={styles.grid} key={`loops-${replay}`}>
+        {PLAY_LOOPS.map((k) => (
+          <li key={k} className={styles.cell}>
+            <span className={styles.loopZone}>
+              <DrPaw state={k === 'hammer' ? 'hammer' : 'thinking'} level={level} size={80} />
+              <PlayLoop kind={k} />
+            </span>
+            <span>{t.lab.loops[k]}</span>
           </li>
         ))}
       </ul>

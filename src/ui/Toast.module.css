@@ -2,6 +2,8 @@
   position: fixed;
   inset-inline: 0;
   inset-block-start: var(--toast-top, calc(var(--space-3) + var(--safe-top)));
+  /* screens can anchor toasts to the bottom instead: --toast-top: auto; --toast-bottom: … */
+  inset-block-end: var(--toast-bottom, auto);
   z-index: 60;
   display: flex;
   justify-content: center;

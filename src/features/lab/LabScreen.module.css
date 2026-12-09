@@ -71,3 +71,67 @@
   color: var(--text-muted);
   text-align: center;
 }
+.stage {
+  position: relative;
+  block-size: 190px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-radius: var(--radius-l);
+  background: var(--surface-2);
+}
+.miniCard {
+  inline-size: 72%;
+  padding: var(--space-4);
+  border-radius: var(--radius-l);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--elev-2);
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-align: center;
+}
+.miniCard[data-run] {
+  animation: card-in 520ms var(--ease-out) both;
+}
+@keyframes card-in {
+  from {
+    opacity: 0;
+    transform: translateX(-40%) rotate(-4deg);
+  }
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+.chip {
+  min-block-size: var(--tap-min);
+  padding-inline: var(--space-3);
+  border-radius: var(--radius-pill);
+  border: 1.5px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-weight: 700;
+  font-size: var(--fs-sm);
+  cursor: pointer;
+}
+.chip[aria-pressed='true'] {
+  border-color: var(--primary-fg);
+  background: var(--chip-bg);
+  color: var(--chip-fg);
+}
+.loopZone {
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+}
+.loopZone > :last-child {
+  animation-delay: 0s;
+}
+@media (prefers-reduced-motion: reduce) {
+  .miniCard[data-run] {
+    animation: none;
+  }
+}

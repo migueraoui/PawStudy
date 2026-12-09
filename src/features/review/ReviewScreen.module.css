@@ -1,7 +1,9 @@
 .review {
   display: grid;
   grid-template-rows: auto 112px minmax(0, 1fr) auto;
-  --toast-top: calc(var(--safe-top) + 60px);
+  /* toasts sit low, over the foot of the card, so Dr. Paw's reactions stay visible */
+  --toast-top: auto;
+  --toast-bottom: calc(var(--safe-bottom) + 120px);
   block-size: 100dvh;
   max-inline-size: var(--content-max);
   margin: 0 auto;
