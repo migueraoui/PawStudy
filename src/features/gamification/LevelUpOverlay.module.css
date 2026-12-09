@@ -1,0 +1,94 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: grid;
+  place-items: center;
+  padding: var(--space-4);
+  background: rgb(0 0 0 / 0.55);
+  animation: lv-fade var(--dur-base) ease-out;
+}
+@keyframes lv-fade {
+  from {
+    opacity: 0;
+  }
+}
+.panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  inline-size: min(100%, 380px);
+  padding: var(--space-5);
+  border-radius: var(--radius-l);
+  background: var(--surface);
+  background-image: var(--signature-bg);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--elev-3);
+  text-align: center;
+  animation: lv-pop 500ms cubic-bezier(0.2, 1.4, 0.4, 1);
+}
+@keyframes lv-pop {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+}
+.title {
+  font-size: var(--fs-2xl);
+  font-weight: 900;
+  color: var(--primary-fg);
+}
+.body {
+  font-size: var(--fs-lg);
+}
+.item {
+  color: var(--text-muted);
+  font-weight: 600;
+}
+.confetti {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.confetti span {
+  position: absolute;
+  top: -20px;
+  left: calc(var(--i) * 4.2%);
+  inline-size: 10px;
+  block-size: 12px;
+  border-radius: 3px;
+  background: var(--primary-fg);
+  animation: lv-fall 2.2s cubic-bezier(0.3, 0.2, 0.6, 1) calc(var(--i) * 45ms) both;
+}
+.confetti span:nth-child(3n) {
+  background: #f3c94a;
+  border-radius: 50%;
+}
+.confetti span:nth-child(3n + 1) {
+  background: var(--good);
+}
+@keyframes lv-fall {
+  from {
+    transform: translateY(0) rotate(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(105vh) rotate(540deg);
+    opacity: 0.7;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .confetti {
+    display: none;
+  }
+  .panel,
+  .overlay {
+    animation: none;
+  }
+}
+:root[data-reduce-motion='true'] .confetti {
+  display: none;
+}

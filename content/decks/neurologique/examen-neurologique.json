@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "neuro.examen",
+  "title": "L'examen neurologique",
+  "source": "Sémiologie médicale – Faculté de Médecine SBA",
+  "sections": [
+    { "id": "intro", "title": "Introduction" },
+    { "id": "marche", "title": "Marche" },
+    { "id": "station", "title": "Station debout" },
+    { "id": "motricite", "title": "Motricité" },
+    { "id": "sensibilite", "title": "Sensibilité" },
+    { "id": "coordination", "title": "Coordination" },
+    { "id": "reflexes", "title": "Réflexes" },
+    { "id": "nerfs", "title": "Nerfs crâniens" },
+    { "id": "syndromes", "title": "Regroupement syndromique" }
+  ],
+  "cards": [
+    {
+      "id": "neuro.marche.cerebelleuse",
+      "type": "basic",
+      "section": "marche",
+      "tags": ["marche"],
+      "front": "Quel type de démarche observe-t-on dans une atteinte cérébelleuse ?",
+      "back": "Démarche **ébrieuse**.",
+      "source": { "page": 1 }
+    },
+    {
+      "id": "neuro.intro.moelle-l2",
+      "type": "cloze",
+      "section": "intro",
+      "tags": ["anatomie"],
+      "text": "La moelle épinière descend jusqu'à {{c1::L2}}.",
+      "source": { "page": 1 }
+    },
+    {
+      "id": "neuro.motricite.hypertonie-elastique",
+      "type": "qcm",
+      "section": "motricite",
+      "tags": ["tonus"],
+      "question": "L'hypertonie élastique (spastique) oriente vers :",
+      "options": ["Syndrome parkinsonien", "Syndrome pyramidal", "Syndrome cérébelleux"],
+      "answers": [1],
+      "explanation": "Hypertonie **spastique élastique** = syndrome pyramidal ; **rigide plastique** = syndrome parkinsonien.",
+      "source": { "page": 1 }
+    }
+  ]
+}

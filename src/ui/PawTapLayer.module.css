@@ -1,0 +1,32 @@
+.layer {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  pointer-events: none;
+  overflow: hidden;
+  contain: strict;
+}
+
+.paw {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  will-change: transform, opacity;
+  pointer-events: none;
+}
+
+.paw :global(.pad) ellipse {
+  fill: var(--paw-bean, var(--paw));
+}
+.paw :global(.pad) path {
+  fill: var(--paw);
+}
+.paw[data-small='true'] :global(.pad) ellipse {
+  fill: var(--paw);
+}
+
+/* the layer positions with physical left/top; keep LTR maths in RTL too */
+:dir(rtl) .paw {
+  inset-inline-start: auto;
+  left: 0;
+}

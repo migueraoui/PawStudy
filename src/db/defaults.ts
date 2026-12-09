@@ -25,4 +25,6 @@ export const DEFAULT_PROFILE: ProfileRow = {
   lastStudyDay: null,
   freezeTokens: 0,
   achievements: {},
+  totalReviews: 0,
+  bonusDay: null,
 };

@@ -1,17 +1,418 @@
-import { Link } from 'react-router';
-import { LogoMark } from '../../brand/Logo';
-import { t } from '../../i18n';
-import { Page } from '../../ui/Page';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { Link, useNavigate, useSearchParams } from 'react-router';
+import { AnimatePresence } from 'motion/react';
+import type { Grade } from 'ts-fsrs';
+import { useSettings } from '../../app/settingsContext';
+import { DEFAULT_DECK_ID } from '../../content/loader';
+import { fmt, t } from '../../i18n';
+import { haptic } from '../../lib/haptics';
+import { prefersReducedMotion } from '../../lib/motionPrefs';
+import { sounds } from '../../lib/sound';
+import { CardTransition } from '../../mascot/CardTransition';
+import { DrPaw, type MascotState } from '../../mascot/DrPaw';
+import { PlayLoop } from '../../mascot/PlayLoop';
+import {
+  PLAY_LOOPS,
+  pickTransition,
+  TRANSITION_MS,
+  type PlayLoopKind,
+  type TransitionVariant,
+} from '../../mascot/transitions';
+import { formatWait } from '../../srs/format';
+import { Button } from '../../ui/Button';
+import { Toast, type ToastData } from '../../ui/Toast';
+import { LevelUpOverlay } from '../gamification/LevelUpOverlay';
+import { useProfile } from '../gamification/useProfile';
+import { CardBack, CardFront, QcmBody } from './CardFaces';
+import { qcmCorrect } from './qcm';
+import { InfoSheet } from './InfoSheet';
+import { RatingBar } from './RatingBar';
 import styles from './ReviewScreen.module.css';
+import { SessionSummary } from './SessionSummary';
+import { EXIT_DIR, type ExitDir } from './exitDir';
+import { SwipeCard } from './SwipeCard';
+import { useReviewSession } from './useReviewSession';
+
+const REACTION: Record<Grade, MascotState> = {
+  1: 'again',
+  2: 'hard',
+  3: 'good',
+  4: 'easy',
+} as Record<Grade, MascotState>;
+const RATING_KEY = { 1: 'again', 2: 'hard', 3: 'good', 4: 'easy' } as const;
 
 export default function ReviewScreen() {
+  const [params] = useSearchParams();
+  const navigate = useNavigate();
+  const config = useMemo(
+    () => ({
+      deckId: params.get('deck') ?? DEFAULT_DECK_ID,
+      section: params.get('section') ?? undefined,
+      mode: (params.get('mode') === 'cram' ? 'cram' : 'study') as 'study' | 'cram',
+    }),
+    [params],
+  );
+  const s = useReviewSession(config);
+  const { settings } = useSettings();
+  const profile = useProfile();
+  const reduced = settings.reduceMotion || prefersReducedMotion();
+  const mascotAnimated = settings.mascotAnimated && !reduced;
+
+  // Per-card UI state is tagged with the card's seq, so a new card starts fresh without effects.
+  const [qcm, setQcm] = useState({ seq: 0, selected: [] as number[], validated: false });
+  const selected = useMemo(() => (qcm.seq === s.seq ? qcm.selected : []), [qcm, s.seq]);
+  const validated = qcm.seq === s.seq && qcm.validated;
+  const [timers, setTimers] = useState({ seq: 0, playing: false, curious: false });
+  const playing = timers.seq === s.seq && timers.playing;
+  const curious = timers.seq === s.seq && timers.curious;
+  const [loopOffset] = useState(() => Math.floor(Math.random() * PLAY_LOOPS.length));
+  // step 5 is coprime with 6 loops: every loop comes round, never twice in a row
+  const loopKind: PlayLoopKind = PLAY_LOOPS[(s.seq * 5 + loopOffset) % PLAY_LOOPS.length] ?? 'yarn';
+  // Card exit / cat transitions
+  const [exitDir, setExitDir] = useState<ExitDir>({ x: 1, y: 0 });
+  const [variant, setVariant] = useState<TransitionVariant | null>(null);
+  const [transitioning, setTransitioning] = useState(false);
+  const [skipSignal, setSkipSignal] = useState(0);
+  const lastVariant = useRef<TransitionVariant | null>(null);
+  // Overlays
+  const [toast, setToast] = useState<ToastData | null>(null);
+  const [live, setLive] = useState('');
+  const [infoOpen, setInfoOpen] = useState(false);
+  // Reactions derived from the last answer; timers only mark them as finished.
+  const [expired, setExpired] = useState(0);
+  const [dismissedLevel, setDismissedLevel] = useState(0);
+  const [dismissedToast, setDismissedToast] = useState(0);
+
+  const item = s.current;
+  const isQcm = item?.card.type === 'qcm';
+  const onBack = s.side === 'back';
+  const suggested: Grade | null =
+    isQcm && validated && item ? ((qcmCorrect(item, selected) ? 3 : 1) as Grade) : null;
+
+  const e = s.event;
+  const reaction: MascotState | null =
+    e && e.seq !== expired
+      ? e.levelUp
+        ? 'levelUp'
+        : e.milestone
+          ? 'streak'
+          : REACTION[e.rating]
+      : null;
+  const levelUp = e?.levelUp && dismissedLevel !== e.seq ? e.levelUp : null;
+  const eventToast = useMemo<ToastData | null>(() => {
+    if (!e) return null;
+    const msgs: string[] = [];
+    if (e.milestone) msgs.push(fmt(t.streakToast.milestone, { n: e.milestone }));
+    e.unlocked.forEach((a) => msgs.push(fmt(t.achievements.unlocked, { name: t.achievements[a] })));
+    if (e.freezeEarned) msgs.push(t.streakToast.freeze);
+    return msgs.length ? { id: -e.seq, message: msgs.join(' · '), ms: 3500 } : null;
+  }, [e]);
+  const shownToast = eventToast && e && dismissedToast !== e.seq ? eventToast : toast;
+
+  // New card: play loop after 1.5 s, « curious » after 15 s.
+  useEffect(() => {
+    const seq = s.seq;
+    const play = window.setTimeout(() => setTimers({ seq, playing: true, curious: false }), 1500);
+    const cur = window.setTimeout(() => setTimers({ seq, playing: true, curious: true }), 15000);
+    return () => {
+      window.clearTimeout(play);
+      window.clearTimeout(cur);
+    };
+  }, [s.seq]);
+
+  // Side effects of an answer: level-up sound/haptic, and the end of the mascot reaction.
+  useEffect(() => {
+    if (!e) return;
+    if (e.levelUp) {
+      haptic('levelUp');
+      sounds.chime();
+    }
+    const timer = window.setTimeout(
+      () => setExpired(e.seq),
+      e.milestone || e.levelUp ? 1500 : 1000,
+    );
+    return () => window.clearTimeout(timer);
+  }, [e]);
+
+  const finishTransition = useCallback(() => {
+    setTransitioning(false);
+    setSkipSignal((n) => n + 1);
+  }, []);
+
+  // Tap anywhere skips the cat transition instantly.
+  useEffect(() => {
+    if (!transitioning) return;
+    const onDown = () => finishTransition();
+    window.addEventListener('pointerdown', onDown, { capture: true });
+    return () => window.removeEventListener('pointerdown', onDown, { capture: true });
+  }, [transitioning, finishTransition]);
+
+  const rate = useCallback(
+    (g: Grade) => {
+      if (!item || s.side !== 'back') return;
+      setExitDir(EXIT_DIR[g]);
+      if (settings.transitions === 'full' && !reduced) {
+        const v = pickTransition(g, lastVariant.current);
+        lastVariant.current = v;
+        setVariant(v);
+        setTransitioning(true);
+        window.setTimeout(() => setTransitioning(false), TRANSITION_MS[v]);
+      } else setVariant(null);
+      haptic(g === 1 ? 'again' : 'rate');
+      if (g === 4) sounds.purr();
+      else if (g === 1) sounds.again();
+      else sounds.tap();
+      const label = t.ratings[RATING_KEY[g as 1 | 2 | 3 | 4]];
+      setLive(
+        s.intervals
+          ? fmt(t.review.rated, { rating: label, interval: s.intervals[g] })
+          : fmt(t.review.ratedCram, { rating: label }),
+      );
+      void s.rate(g).then(() => {
+        setToast({
+          id: Date.now(),
+          message: label,
+          action: { label: t.review.undoAction, run: () => void s.undo() },
+          ms: 5000,
+        });
+      });
+    },
+    [item, reduced, s, settings.transitions],
+  );
+
+  const reveal = useCallback(() => {
+    if (!item || s.side !== 'front') return;
+    if (isQcm) {
+      if (selected.length === 0) return;
+      setQcm({ seq: s.seq, selected, validated: true });
+    }
+    haptic('tap');
+    s.reveal();
+  }, [isQcm, item, s, selected]);
+
+  const undo = useCallback(() => {
+    if (!s.canUndo) return;
+    void s.undo().then(() => setToast({ id: Date.now(), message: t.review.undone, ms: 2000 }));
+  }, [s]);
+
+  // Keyboard: Space/Enter flip (or confirm QCM suggestion), 1–4 rate, Z undo.
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.target instanceof HTMLInputElement && e.target.type !== 'checkbox') return;
+      if (e.metaKey || e.ctrlKey || e.altKey || infoOpen || levelUp) return;
+      if (e.key === ' ' || e.key === 'Enter') {
+        if (s.side === 'front') {
+          e.preventDefault();
+          reveal();
+        } else if (suggested) {
+          e.preventDefault();
+          rate(suggested);
+        }
+      } else if (['1', '2', '3', '4'].includes(e.key) && s.side === 'back') {
+        rate(Number(e.key) as Grade);
+      } else if (e.key === 'z' || e.key === 'Z') undo();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [infoOpen, levelUp, rate, reveal, s.side, suggested, undo]);
+
+  const mascotState: MascotState =
+    reaction ??
+    (s.status === 'empty' || s.status === 'wait'
+      ? 'sleep'
+      : onBack
+        ? 'reveal'
+        : curious
+          ? 'curious'
+          : playing && loopKind === 'hammer'
+            ? 'hammer'
+            : 'thinking');
+
+  if (s.status === 'done') {
+    return (
+      <>
+        <SessionSummary
+          stats={s.stats}
+          mode={config.mode}
+          level={profile.level}
+          streak={profile.streak}
+          deckId={config.deckId}
+          section={config.section}
+        />
+        {levelUp && e && (
+          <LevelUpOverlay level={levelUp} onClose={() => setDismissedLevel(e.seq)} />
+        )}
+      </>
+    );
+  }
+
+  const sectionTitle = config.section
+    ? s.deck?.sections.find((x) => x.id === config.section)?.title
+    : s.deck?.title;
+  const itemSection = item ? s.deck?.sections.find((x) => x.id === item.section)?.title : null;
+
   return (
-    <Page title={t.review.title}>
-      <div className={styles.empty}>
-        <LogoMark size={72} />
-        <p>{t.review.empty}</p>
-        <Link to="/">{t.review.backHome}</Link>
+    <div className={styles.review} data-mode={config.mode}>
+      <div className={styles.topWrap}>
+        <header className={styles.top}>
+          <Link to="/" className={styles.iconBtn} aria-label={t.review.close}>
+            ✕
+          </Link>
+          <span className={styles.chip}>{itemSection ?? sectionTitle ?? t.review.title}</span>
+          <span
+            className={styles.counts}
+            aria-label={fmt(t.review.countsLabel, {
+              new: s.counts.new,
+              learning: s.counts.learning,
+              review: s.counts.review,
+            })}
+          >
+            {config.mode === 'study' ? (
+              <>
+                <b data-q="new">{s.counts.new}</b>
+                <b data-q="learning">{s.counts.learning}</b>
+                <b data-q="review">{s.counts.review}</b>
+              </>
+            ) : (
+              <b data-q="review">{s.counts.review}</b>
+            )}
+          </span>
+          <button
+            type="button"
+            className={styles.iconBtn}
+            onClick={() => setInfoOpen(true)}
+            disabled={!item}
+            aria-label={t.review.info}
+          >
+            ⓘ
+          </button>
+          <button
+            type="button"
+            className={styles.iconBtn}
+            onClick={undo}
+            disabled={!s.canUndo}
+            aria-label={t.review.undo}
+            aria-keyshortcuts="z"
+          >
+            ↶
+          </button>
+        </header>
+        {config.mode === 'cram' && <p className={styles.cramBadge}>{t.review.cram}</p>}
       </div>
-    </Page>
+
+      <div className={styles.mascotZone} aria-hidden>
+        <DrPaw state={mascotState} level={profile.level} size={104} animated={mascotAnimated} />
+        {s.status === 'card' && !onBack && playing && !reaction && mascotAnimated && (
+          <PlayLoop kind={loopKind} />
+        )}
+      </div>
+
+      <div className={styles.stage}>
+        {s.status === 'loading' && (
+          <div className={styles.skeletonCard} aria-label={t.review.loading} />
+        )}
+        {s.status === 'error' && <p className={styles.message}>{t.review.error}</p>}
+        {s.status === 'empty' && (
+          <div className={styles.message}>
+            <h1>{t.review.sleepTitle}</h1>
+            <p>{t.review.sleepBody}</p>
+            <Button
+              variant="secondary"
+              onClick={() => navigate(`/review?deck=${config.deckId}&mode=cram`)}
+            >
+              {t.review.cramInstead}
+            </Button>
+          </div>
+        )}
+        {s.status === 'wait' && s.waitUntil && (
+          <div className={styles.message}>
+            <h1>{fmt(t.review.waitTitle, { time: formatWait(new Date(), s.waitUntil) })}</h1>
+            <p>{t.review.waitBody}</p>
+            <Button variant="secondary" onClick={s.studyNow}>
+              {t.review.studyNow}
+            </Button>
+          </div>
+        )}
+        <AnimatePresence custom={exitDir} initial={false}>
+          {s.status === 'card' && item && (
+            <SwipeCard
+              key={s.seq}
+              exitDir={exitDir}
+              label={item.card.type === 'qcm' ? item.card.question : t.review.cardRole}
+              side={s.side}
+              swipeEnabled={onBack}
+              reduced={reduced}
+              transitions={settings.transitions}
+              variant={variant}
+              skipSignal={skipSignal}
+              onTap={() => {
+                if (!isQcm) reveal();
+              }}
+              onSwipe={rate}
+              front={<CardFront item={item} />}
+              back={<CardBack item={item} />}
+              single={
+                isQcm ? (
+                  <QcmBody
+                    item={item}
+                    selected={selected}
+                    validated={validated}
+                    onToggle={(i) =>
+                      setQcm({
+                        seq: s.seq,
+                        validated: false,
+                        selected: selected.includes(i)
+                          ? selected.filter((x) => x !== i)
+                          : [...selected, i],
+                      })
+                    }
+                  />
+                ) : undefined
+              }
+            />
+          )}
+        </AnimatePresence>
+        {transitioning && variant && <CardTransition key={`tr${s.seq}`} variant={variant} />}
+      </div>
+
+      <footer className={styles.actions}>
+        {s.status === 'card' && !onBack && (
+          <Button
+            block
+            onClick={reveal}
+            disabled={isQcm && selected.length === 0}
+            aria-keyshortcuts="Space"
+          >
+            {isQcm ? t.review.validate : t.review.show}
+          </Button>
+        )}
+        {s.status === 'card' && onBack && (
+          <>
+            {suggested && <p className={styles.suggestNote}>{t.review.qcmPreselect}</p>}
+            <RatingBar intervals={s.intervals} onRate={rate} suggested={suggested} />
+            <p className={styles.swipeHint} aria-hidden>
+              {t.review.swipeHint}
+            </p>
+          </>
+        )}
+      </footer>
+
+      <p className="visually-hidden" aria-live="polite">
+        {live}
+      </p>
+      <Toast
+        toast={shownToast}
+        onClose={() => (shownToast === eventToast && e ? setDismissedToast(e.seq) : setToast(null))}
+      />
+      {infoOpen && item && (
+        <InfoSheet
+          item={item}
+          progress={s.currentProgress}
+          deck={s.deck}
+          onClose={() => setInfoOpen(false)}
+        />
+      )}
+      {levelUp && e && <LevelUpOverlay level={levelUp} onClose={() => setDismissedLevel(e.seq)} />}
+    </div>
   );
 }
