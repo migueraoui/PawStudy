@@ -1,0 +1,70 @@
+import type { Card as FsrsCard, ReviewLog as FsrsReviewLog } from 'ts-fsrs';
+
+export type ThemeId = 'nuit-rubis' | 'douceur-pastel';
+export type TransitionsLevel = 'full' | 'short' | 'off';
+
+export interface Settings {
+  theme: ThemeId;
+  followSystem: boolean;
+  newPerDay: number;
+  maxReviewsPerDay: number;
+  /** FSRS desired retention, 0.70–0.97 */
+  retention: number;
+  learningSteps: string[];
+  relearningSteps: string[];
+  transitions: TransitionsLevel;
+  reduceMotion: boolean;
+  mascotAnimated: boolean;
+  sound: boolean;
+  haptics: boolean;
+  hasSeenWelcome: boolean;
+}
+
+/** Scheduling state of one reviewable item (a basic/QCM card, or one cloze deletion). */
+export interface ProgressRow extends FsrsCard {
+  /** card id, or `${cardId}#c${n}` for cloze deletions */
+  itemId: string;
+  deckId: string;
+  section: string;
+  suspended: boolean;
+  /** content item no longer exists in the deck (kept so progress comes back if re-added) */
+  orphaned: boolean;
+}
+
+export interface RevlogRow extends FsrsReviewLog {
+  id?: number;
+  itemId: string;
+  deckId: string;
+  durationMs: number;
+  mode: 'study' | 'cram';
+  xp: number;
+  sessionId: number;
+}
+
+export interface SessionRow {
+  id?: number;
+  deckId: string;
+  section?: string;
+  mode: 'study' | 'cram';
+  startedAt: Date;
+  endedAt?: Date;
+  count: number;
+  correct: number;
+  xp: number;
+}
+
+export interface ProfileRow {
+  key: 'me';
+  xp: number;
+  level: number;
+  streak: number;
+  bestStreak: number;
+  /** YYYY-MM-DD in local time with a 4 am day rollover */
+  lastStudyDay: string | null;
+  freezeTokens: number;
+  achievements: Record<string, string>;
+}
+
+export interface SettingsRow extends Settings {
+  key: 'app';
+}

@@ -1,0 +1,35 @@
+.toast {
+  position: fixed;
+  inset-inline: var(--space-4);
+  inset-block-end: calc(var(--tabbar-h) + var(--safe-bottom) + var(--space-3));
+  z-index: 20;
+  max-inline-size: calc(var(--content-max) - 2 * var(--space-4));
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
+  font-size: var(--fs-sm);
+  background: var(--surface-2);
+  color: var(--text);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-m);
+  box-shadow: var(--elev-3);
+}
+
+.text {
+  font-weight: 600;
+}
+
+.actions {
+  display: flex;
+  flex-shrink: 0;
+  gap: var(--space-1);
+}
+
+.actions button {
+  min-block-size: var(--tap-min);
+  padding-inline: var(--space-3);
+  font-size: var(--fs-sm);
+}

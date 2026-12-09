@@ -1,0 +1,183 @@
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.heading {
+  font-size: var(--fs-lg);
+}
+
+.themes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.legend {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.themeOption {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  background: var(--bg);
+  background-image: var(--signature-bg);
+  color: var(--text);
+  border: 2px solid var(--border);
+  border-radius: var(--radius-m);
+  cursor: pointer;
+  transition:
+    border-color var(--dur-base) var(--ease-out),
+    transform var(--dur-fast) var(--ease-out);
+}
+
+.themeOption:active {
+  transform: scale(0.98);
+}
+
+.themeOption:has(input:checked) {
+  border-color: var(--primary-fg);
+  box-shadow: 0 0 0 2px var(--primary-fg);
+}
+
+.themeOption:has(input:focus-visible) {
+  outline: var(--focus-ring-w) solid var(--focus);
+  outline-offset: 3px;
+}
+
+.preview {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.miniCard {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: var(--space-3) var(--space-2);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-s);
+}
+
+.miniLine {
+  display: block;
+  block-size: 6px;
+  border-radius: 3px;
+  background: var(--text-muted);
+  opacity: 0.6;
+}
+
+.short {
+  inline-size: 60%;
+  background: var(--primary);
+  opacity: 1;
+}
+
+.themeName {
+  font-family: var(--font-display);
+  font-weight: 800;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  min-block-size: 56px;
+  padding: var(--space-3) var(--space-4);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-m);
+}
+
+.rowLabel {
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+}
+
+.hint {
+  font-size: var(--fs-sm);
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
+/* Accessible native checkbox styled as a switch (≥ 44 px hit area) */
+.switch {
+  appearance: none;
+  flex-shrink: 0;
+  position: relative;
+  inline-size: 52px;
+  block-size: 32px;
+  margin: 6px 0;
+  border-radius: var(--radius-pill);
+  background: var(--surface-2);
+  border: 1.5px solid var(--border-strong);
+  cursor: pointer;
+  transition: background-color var(--dur-base) var(--ease-out);
+}
+
+.switch::before {
+  content: '';
+  position: absolute;
+  inset-block-start: 3px;
+  inset-inline-start: 3px;
+  inline-size: 23px;
+  block-size: 23px;
+  border-radius: 50%;
+  background: var(--text-muted);
+  transition:
+    transform var(--dur-base) var(--ease-out),
+    background-color var(--dur-base) var(--ease-out);
+}
+
+.switch:checked {
+  background: var(--primary);
+  border-color: var(--primary);
+}
+
+.switch:checked::before {
+  background: var(--on-primary);
+  transform: translateX(20px);
+}
+
+:dir(rtl) .switch:checked::before {
+  transform: translateX(-20px);
+}
+
+.about {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-4);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-m);
+}
+
+.appName {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: var(--fs-lg);
+}
+
+.credits {
+  margin-block-start: var(--space-1);
+  font-family: var(--font-display);
+  font-style: italic;
+  color: var(--text-muted);
+}
