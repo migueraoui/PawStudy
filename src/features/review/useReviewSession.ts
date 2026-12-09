@@ -271,6 +271,8 @@ export function useReviewSession(config: SessionConfig) {
         xp: Math.max(0, s.xp - last.undo.xp),
       }));
       setCanUndo(historyRef.current.length > 0);
+      // the undone answer's reactions (level-up, achievement toast…) no longer apply
+      setEvent(null);
       const q = config.mode === 'study' ? computeQueues(new Date()) : null;
       if (q) setCounts(queueCounts(q));
       show(last.item);

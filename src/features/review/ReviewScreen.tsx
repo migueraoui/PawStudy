@@ -200,7 +200,15 @@ export default function ReviewScreen() {
     const onKey = (e: KeyboardEvent) => {
       if (e.target instanceof HTMLInputElement && e.target.type !== 'checkbox') return;
       if (e.metaKey || e.ctrlKey || e.altKey || infoOpen || levelUp) return;
-      if (e.key === ' ' || e.key === 'Enter') {
+      const activation = e.key === ' ' || e.key === 'Enter';
+      // a focused button, link or checkbox handles Space/Entrée itself (no double action)
+      if (
+        activation &&
+        e.target instanceof Element &&
+        e.target.closest('button, a, input, [role=button]')
+      )
+        return;
+      if (activation) {
         if (s.side === 'front') {
           e.preventDefault();
           reveal();

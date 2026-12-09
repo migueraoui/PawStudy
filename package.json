@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "PawStudy – flashcards FSRS pour étudiants en médecine",
+  "description": "PawStudy \u2013 flashcards FSRS pour \u00e9tudiants en m\u00e9decine",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
@@ -15,7 +15,8 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "icons": "node scripts/make-icons.mjs",
-    "validate:content": "node scripts/validate-content.ts"
+    "validate:content": "node scripts/validate-content.ts",
+    "e2e": "playwright test --trace off"
   },
   "dependencies": {
     "dexie": "^4.4.7",
@@ -27,6 +28,7 @@
     "ts-fsrs": "~5.4.2"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.63.0",
     "@testing-library/jest-dom": "^8.0.0",
