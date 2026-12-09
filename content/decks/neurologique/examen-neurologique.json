@@ -4,25 +4,64 @@
   "title": "L'examen neurologique",
   "source": "Sémiologie médicale – Faculté de Médecine SBA",
   "sections": [
-    { "id": "intro", "title": "Introduction" },
-    { "id": "marche", "title": "Marche" },
-    { "id": "station", "title": "Station debout" },
-    { "id": "motricite", "title": "Motricité" },
-    { "id": "sensibilite", "title": "Sensibilité" },
-    { "id": "coordination", "title": "Coordination" },
-    { "id": "reflexes", "title": "Réflexes" },
-    { "id": "nerfs", "title": "Nerfs crâniens" },
-    { "id": "syndromes", "title": "Regroupement syndromique" }
+    {
+      "id": "intro",
+      "title": "Introduction"
+    },
+    {
+      "id": "marche",
+      "title": "Marche"
+    },
+    {
+      "id": "station",
+      "title": "Station debout"
+    },
+    {
+      "id": "motricite",
+      "title": "Motricité"
+    },
+    {
+      "id": "sensibilite",
+      "title": "Sensibilité"
+    },
+    {
+      "id": "coordination",
+      "title": "Coordination"
+    },
+    {
+      "id": "reflexes",
+      "title": "Réflexes"
+    },
+    {
+      "id": "nerfs",
+      "title": "Nerfs crâniens"
+    },
+    {
+      "id": "syndromes",
+      "title": "Regroupement syndromique"
+    }
   ],
   "cards": [
     {
-      "id": "neuro.marche.cerebelleuse",
+      "id": "neuro.intro.snc-composantes",
       "type": "basic",
-      "section": "marche",
-      "tags": ["marche"],
-      "front": "Quel type de démarche observe-t-on dans une atteinte cérébelleuse ?",
-      "back": "Démarche **ébrieuse**.",
-      "source": { "page": 1 }
+      "section": "intro",
+      "tags": ["anatomie"],
+      "front": "Quelles sont les composantes du système nerveux central ?",
+      "back": "- Le **cerveau** (2 hémisphères)\n- Le **tronc cérébral**\n- Le **cervelet**\n- La **moelle épinière**",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.intro.fosse-posterieure",
+      "type": "cloze",
+      "section": "intro",
+      "tags": ["anatomie"],
+      "text": "Le tronc cérébral et le cervelet occupent la {{c1::fosse postérieure}}.",
+      "source": {
+        "page": 1
+      }
     },
     {
       "id": "neuro.intro.moelle-l2",
@@ -30,7 +69,302 @@
       "section": "intro",
       "tags": ["anatomie"],
       "text": "La moelle épinière descend jusqu'à {{c1::L2}}.",
-      "source": { "page": 1 }
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.intro.snp",
+      "type": "cloze",
+      "section": "intro",
+      "tags": ["anatomie"],
+      "text": "Le système nerveux périphérique comprend les nerfs crâniens ({{c1::12}} paires) et les {{c2::nerfs périphériques}}.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.intro.snc-qcm",
+      "type": "qcm",
+      "section": "intro",
+      "tags": ["anatomie"],
+      "question": "Font partie du système nerveux central :",
+      "options": ["Le tronc cérébral", "Les nerfs crâniens", "Le cervelet", "La moelle épinière"],
+      "answers": [0, 2, 3],
+      "explanation": "SNC : cerveau, tronc cérébral, cervelet, moelle épinière. Les **nerfs crâniens** appartiennent au système nerveux **périphérique**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.intro.objectifs",
+      "type": "basic",
+      "section": "intro",
+      "tags": ["objectifs"],
+      "front": "Quels sont les objectifs de l'examen neurologique ?",
+      "back": "1. **Reconnaître** les symptômes\n2. Les **grouper en syndromes**\n3. Faire un **diagnostic topographique** de la lésion\n4. **Orienter les examens complémentaires** à visée étiologique",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.intro.objectifs-cloze",
+      "type": "cloze",
+      "section": "intro",
+      "tags": ["objectifs"],
+      "text": "L'examen neurologique groupe les symptômes en {{c1::syndromes}} pour faire un {{c2::diagnostic topographique}} de la lésion.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.intro.visee-etiologique",
+      "type": "qcm",
+      "section": "intro",
+      "tags": ["objectifs"],
+      "question": "Les examens complémentaires orientés par l'examen neurologique ont une visée :",
+      "options": ["Étiologique", "Topographique", "Thérapeutique"],
+      "answers": [0],
+      "explanation": "L'examen clinique fait le diagnostic **topographique** ; les examens complémentaires ont une visée **étiologique**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.marche.elements",
+      "type": "basic",
+      "section": "marche",
+      "tags": ["marche"],
+      "front": "Qu'examine-t-on lors de l'examen de la marche ?",
+      "back": "- **Vitesse**, **amplitude** et **régularité** du pas\n- **Orientation** et **demi-tour**\n- **Balancement des bras**\n- Marche sur une **ligne droite**",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.marche.elements-qcm",
+      "type": "qcm",
+      "section": "marche",
+      "tags": ["marche"],
+      "question": "Lors de l'examen de la marche, on examine :",
+      "options": [
+        "Le balancement des bras",
+        "Le demi-tour",
+        "La régularité du pas",
+        "Le réflexe cutané plantaire"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Le réflexe cutané plantaire fait partie de l'examen des **réflexes**, pas de la marche.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.marche.talons",
+      "type": "basic",
+      "section": "marche",
+      "tags": ["marche", "motricite"],
+      "front": "Que teste la marche sur les talons ?",
+      "back": "La motricité des **loges antérolatérales** des jambes.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.marche.pointe",
+      "type": "basic",
+      "section": "marche",
+      "tags": ["marche", "motricite"],
+      "front": "Que teste la marche sur la pointe des pieds ?",
+      "back": "La force des muscles de la **loge postérieure** de jambe.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.marche.talons-pointe",
+      "type": "cloze",
+      "section": "marche",
+      "tags": ["marche", "motricite"],
+      "text": "La marche sur les {{c1::talons}} teste les loges antérolatérales ; la marche sur la {{c2::pointe des pieds}} teste la loge postérieure de jambe.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.marche.cerebelleuse",
+      "type": "basic",
+      "section": "marche",
+      "tags": ["marche"],
+      "front": "Quel type de démarche observe-t-on dans une atteinte cérébelleuse ?",
+      "back": "Démarche **ébrieuse**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.marche.talonnante",
+      "type": "basic",
+      "section": "marche",
+      "tags": ["marche", "sensibilite"],
+      "front": "Une démarche talonnante oriente vers quel trouble ?",
+      "back": "Un trouble de la **sensibilité proprioceptive**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.marche.talonnante-qcm",
+      "type": "qcm",
+      "section": "marche",
+      "tags": ["marche", "sensibilite"],
+      "question": "Une démarche talonnante évoque :",
+      "options": [
+        "Une atteinte cérébelleuse",
+        "Un trouble de la sensibilité proprioceptive",
+        "Une atteinte pyramidale"
+      ],
+      "answers": [1],
+      "explanation": "Talonnante = **proprioceptive** ; ébrieuse = cérébelleuse ; en fauchant = pyramidale.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.marche.fauchant",
+      "type": "basic",
+      "section": "marche",
+      "tags": ["marche"],
+      "front": "Une démarche en fauchant oriente vers quelle atteinte ?",
+      "back": "Une atteinte **pyramidale** (hémiplégie ancienne).",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.marche.fauchant-hemiplegie",
+      "type": "cloze",
+      "section": "marche",
+      "tags": ["marche"],
+      "text": "La démarche en fauchant se voit en cas d'atteinte pyramidale, comme une {{c1::hémiplégie ancienne}}.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.marche.demarches-qcm",
+      "type": "qcm",
+      "section": "marche",
+      "tags": ["marche"],
+      "question": "Quelle démarche traduit une atteinte cérébelleuse ?",
+      "options": ["Démarche ébrieuse", "Démarche en fauchant", "Démarche talonnante"],
+      "answers": [0],
+      "explanation": "Cérébelleuse = **ébrieuse**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.station.technique",
+      "type": "basic",
+      "section": "station",
+      "tags": ["station"],
+      "front": "Comment examine-t-on la station debout ?",
+      "back": "Malade debout, **pieds joints**, **bras tendus à l'horizontale**, d'abord **yeux ouverts** puis **yeux fermés**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.station.position-qcm",
+      "type": "qcm",
+      "section": "station",
+      "tags": ["station"],
+      "question": "Pour l'examen de la station debout, on demande au malade de se tenir :",
+      "options": [
+        "Pieds joints, bras tendus à l'horizontale",
+        "Pieds écartés, bras le long du corps",
+        "Sur la pointe des pieds"
+      ],
+      "answers": [0],
+      "explanation": "Pieds bien joints, bras tendus à l'horizontale, yeux ouverts puis fermés.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.station.observation",
+      "type": "basic",
+      "section": "station",
+      "tags": ["station"],
+      "front": "Qu'observe-t-on lors de l'examen de la station debout ?",
+      "back": "L'**axe du corps** avant et après occlusion des yeux : **oscillations** ou non, **déviation latéralisée** ou non.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.station.occlusion",
+      "type": "cloze",
+      "section": "station",
+      "tags": ["station"],
+      "text": "À l'examen de la station debout, on observe l'axe du corps avant et après {{c1::occlusion des yeux}}.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.station.causes",
+      "type": "cloze",
+      "section": "station",
+      "tags": ["station"],
+      "text": "Les anomalies de la station debout s'observent en cas d'atteinte {{c1::vestibulaire}}, {{c2::proprioceptive}} ou {{c3::cérébelleuse}}.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.motricite.force-recherche",
+      "type": "basic",
+      "section": "motricite",
+      "tags": ["force"],
+      "front": "Que recherche-t-on au niveau musculaire lors de l'examen de la force ?",
+      "back": "Une **douleur**, un **déficit** et une **fatigabilité**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.motricite.force-inspection",
+      "type": "basic",
+      "section": "motricite",
+      "tags": ["force"],
+      "front": "Qu'inspecte-t-on au niveau des muscles lors de l'examen de la force ?",
+      "back": "La présence ou non d'**amyotrophie**, d'**hypertrophie** et de **fasciculations**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.motricite.comparatif",
+      "type": "cloze",
+      "section": "motricite",
+      "tags": ["force"],
+      "text": "Tout examen de la force musculaire doit être {{c1::comparatif droite/gauche}}.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.motricite.tonus-evaluation",
+      "type": "basic",
+      "section": "motricite",
+      "tags": ["tonus"],
+      "front": "Comment évalue-t-on le tonus musculaire ?",
+      "back": "Par la **résistance à la mobilisation passive** des différents segments de membres.",
+      "source": {
+        "page": 1
+      }
     },
     {
       "id": "neuro.motricite.hypertonie-elastique",
@@ -41,7 +375,753 @@
       "options": ["Syndrome parkinsonien", "Syndrome pyramidal", "Syndrome cérébelleux"],
       "answers": [1],
       "explanation": "Hypertonie **spastique élastique** = syndrome pyramidal ; **rigide plastique** = syndrome parkinsonien.",
-      "source": { "page": 1 }
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.motricite.hypertonie-plastique",
+      "type": "basic",
+      "section": "motricite",
+      "tags": ["tonus"],
+      "front": "Une hypertonie rigide plastique oriente vers :",
+      "back": "Un **syndrome parkinsonien**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.motricite.hypertonies",
+      "type": "cloze",
+      "section": "motricite",
+      "tags": ["tonus"],
+      "text": "L'hypertonie {{c1::spastique élastique}} évoque un syndrome pyramidal ; l'hypertonie {{c2::rigide plastique}} évoque un syndrome parkinsonien.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.motricite.hypotonie",
+      "type": "basic",
+      "section": "motricite",
+      "tags": ["tonus"],
+      "front": "Dans quelles situations observe-t-on une hypotonie ?",
+      "back": "- **Déficits moteurs périphériques**\n- **Période initiale** d'une lésion de la voie cortico-spinale (syndrome pyramidal)\n- **Syndrome cérébelleux**",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.motricite.hypotonie-qcm",
+      "type": "qcm",
+      "section": "motricite",
+      "tags": ["tonus"],
+      "question": "Une hypotonie peut s'observer :",
+      "options": [
+        "Dans un déficit moteur périphérique",
+        "À la période initiale d'une lésion de la voie cortico-spinale",
+        "Dans un syndrome cérébelleux",
+        "Dans un syndrome parkinsonien"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Piège : le syndrome pyramidal donne une hypertonie spastique, **sauf à sa période initiale** où il donne une hypotonie. Le parkinsonien donne une hypertonie **rigide plastique**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.motricite.paresie",
+      "type": "basic",
+      "section": "motricite",
+      "tags": ["deficit"],
+      "front": "Qu'est-ce qu'une parésie ?",
+      "back": "Un **déficit moteur partiel**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.motricite.paresie-plegie",
+      "type": "cloze",
+      "section": "motricite",
+      "tags": ["deficit"],
+      "text": "La parésie est un déficit moteur {{c1::partiel}} ; la plégie est un déficit moteur {{c2::total}}.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.motricite.monoparesie",
+      "type": "basic",
+      "section": "motricite",
+      "tags": ["deficit"],
+      "front": "Que touche une monoparésie ?",
+      "back": "**Un seul membre**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.motricite.paraparesie",
+      "type": "basic",
+      "section": "motricite",
+      "tags": ["deficit"],
+      "front": "Qu'est-ce qu'une paraparésie ?",
+      "back": "Un déficit **symétrique** qui touche les **2 membres** (les membres inférieurs sur la figure « Les paralysies »).",
+      "source": {
+        "page": 1,
+        "figure": "Les paralysies (p. 6)"
+      },
+      "extra": "Le texte dit « les 2 membres » sans préciser ; la figure montre les membres inférieurs.",
+      "needsReview": true
+    },
+    {
+      "id": "neuro.motricite.hemiparesie",
+      "type": "basic",
+      "section": "motricite",
+      "tags": ["deficit"],
+      "front": "Que touche une hémiparésie ?",
+      "back": "Les **2 membres du même côté**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.motricite.tetraparesie",
+      "type": "basic",
+      "section": "motricite",
+      "tags": ["deficit"],
+      "front": "Que touche une tétraparésie ?",
+      "back": "Les **4 membres**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.motricite.tetraplegie-qcm",
+      "type": "qcm",
+      "section": "motricite",
+      "tags": ["deficit"],
+      "question": "Un déficit moteur total des 4 membres est une :",
+      "options": ["Tétraplégie", "Tétraparésie", "Paraplégie", "Hémiplégie"],
+      "answers": [0],
+      "explanation": "Déficit **total** = plégie ; **4 membres** = tétra-.",
+      "source": {
+        "page": 1
+      },
+      "needsReview": true
+    },
+    {
+      "id": "neuro.motricite.hemiparesie-qcm",
+      "type": "qcm",
+      "section": "motricite",
+      "tags": ["deficit"],
+      "question": "Un déficit moteur partiel des 2 membres du même côté est une :",
+      "options": ["Hémiparésie", "Hémiplégie", "Paraparésie", "Monoparésie"],
+      "answers": [0],
+      "explanation": "Partiel = parésie ; 2 membres du même côté = hémi-.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.motricite.figure-qcm",
+      "type": "qcm",
+      "section": "motricite",
+      "tags": ["deficit"],
+      "question": "Sur la figure « Les paralysies », la paraplégie touche :",
+      "options": ["Les 2 membres inférieurs", "Les 2 membres d'un même côté", "Les 4 membres"],
+      "answers": [0],
+      "explanation": "Paraplégie = 2 membres inférieurs ; hémiplégie = un côté ; tétraplégie (quadriplegia) = 4 membres.",
+      "source": {
+        "page": 6,
+        "figure": "Les paralysies"
+      }
+    },
+    {
+      "id": "neuro.sensibilite.superficielle",
+      "type": "basic",
+      "section": "sensibilite",
+      "tags": ["sensibilite"],
+      "front": "Quelles modalités explore la sensibilité superficielle ?",
+      "back": "La sensibilité **tactile**, **douloureuse** et **thermique** (chaud et froid).",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.sensibilite.superficielle-qcm",
+      "type": "qcm",
+      "section": "sensibilite",
+      "tags": ["sensibilite"],
+      "question": "Font partie de la sensibilité superficielle :",
+      "options": ["Tactile", "Douloureuse", "Thermique", "Vibratoire"],
+      "answers": [0, 1, 2],
+      "explanation": "La sensibilité **vibratoire** fait partie de la sensibilité **profonde**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.sensibilite.profonde-nom",
+      "type": "cloze",
+      "section": "sensibilite",
+      "tags": ["sensibilite"],
+      "text": "La sensibilité profonde est aussi appelée sensibilité {{c1::proprioceptive}}.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.sensibilite.profonde",
+      "type": "basic",
+      "section": "sensibilite",
+      "tags": ["sensibilite"],
+      "front": "Comment explore-t-on la sensibilité profonde ?",
+      "back": "- **Vibratoire** : diapason posé sur les saillies osseuses\n- **Sens de position** du gros orteil, mobilisé de haut en bas par l'examinateur",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.sensibilite.diapason",
+      "type": "cloze",
+      "section": "sensibilite",
+      "tags": ["sensibilite"],
+      "text": "La sensibilité vibratoire s'explore avec un {{c1::diapason}} posé sur les {{c2::saillies osseuses}} (rotules, tibia, coude…).",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.sensibilite.gros-orteil",
+      "type": "basic",
+      "section": "sensibilite",
+      "tags": ["sensibilite"],
+      "front": "Comment teste-t-on le sens de position ?",
+      "back": "L'examinateur mobilise le **gros orteil de haut en bas** ; le patient en apprécie le sens.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "neuro.coordination.ms",
+      "type": "basic",
+      "section": "coordination",
+      "tags": ["coordination"],
+      "front": "Quelle épreuve teste la coordination motrice aux membres supérieurs ?",
+      "back": "L'épreuve **doigt-nez**.",
+      "source": {
+        "page": 2,
+        "figure": "Épreuve doigt-nez (p. 5)"
+      }
+    },
+    {
+      "id": "neuro.coordination.doigt-nez",
+      "type": "basic",
+      "section": "coordination",
+      "tags": ["coordination"],
+      "front": "Comment réalise-t-on l'épreuve doigt-nez ?",
+      "back": "Le sujet met le **bout de son index** sur le **bout de son nez** (ou sur le **lobe de son oreille**).",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "neuro.coordination.mi",
+      "type": "cloze",
+      "section": "coordination",
+      "tags": ["coordination"],
+      "text": "Aux membres inférieurs, la coordination motrice s'explore par l'épreuve {{c1::talon-genou}}.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "neuro.coordination.talon-genou",
+      "type": "basic",
+      "section": "coordination",
+      "tags": ["coordination"],
+      "front": "Comment réalise-t-on l'épreuve talon-genou ?",
+      "back": "Sujet **allongé** : il met son talon sur le **genou opposé**, le plus vite possible, puis **descend le long de la crête tibiale**.",
+      "source": {
+        "page": 2,
+        "figure": "Épreuve talon-genou (p. 5)"
+      }
+    },
+    {
+      "id": "neuro.coordination.talon-genou-qcm",
+      "type": "qcm",
+      "section": "coordination",
+      "tags": ["coordination"],
+      "question": "Pour l'épreuve talon-genou, le sujet est :",
+      "options": ["Allongé", "Debout pieds joints", "Assis jambes pendantes"],
+      "answers": [0],
+      "explanation": "Sujet **allongé**, talon sur le genou opposé, puis le long de la crête tibiale.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "neuro.coordination.crete",
+      "type": "cloze",
+      "section": "coordination",
+      "tags": ["coordination"],
+      "text": "Dans l'épreuve talon-genou, le talon descend ensuite le long de la {{c1::crête tibiale}}.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "neuro.reflexes.rot-ms",
+      "type": "basic",
+      "section": "reflexes",
+      "tags": ["rot"],
+      "front": "Quels sont les principaux ROT du membre supérieur ?",
+      "back": "- **Bicipital**\n- **Stylo-radial**\n- **Tricipital**\n- **Cubito-pronateur**",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "neuro.reflexes.rot-mi",
+      "type": "basic",
+      "section": "reflexes",
+      "tags": ["rot"],
+      "front": "Quels sont les principaux ROT du membre inférieur ?",
+      "back": "- **Rotulien**\n- **Achilléen** (nerf tibial)",
+      "source": {
+        "page": 2
+      },
+      "extra": "Le cours écrit « Réflexe achilléen, nerf tibial ».",
+      "needsReview": true
+    },
+    {
+      "id": "neuro.reflexes.rot-etats",
+      "type": "basic",
+      "section": "reflexes",
+      "tags": ["rot"],
+      "front": "Comment peuvent être les ROT à l'examen ?",
+      "back": "**Présents et normaux**, **vifs**, ou **abolis**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "neuro.reflexes.racines-ms",
+      "type": "cloze",
+      "section": "reflexes",
+      "tags": ["rot", "racines"],
+      "text": "Niveaux radiculaires des ROT du membre supérieur : bicipital {{c1::C5}}, stylo-radial {{c2::C6}}, tricipital {{c3::C7}}, cubito-pronateur {{c4::C8}}.",
+      "source": {
+        "page": 4,
+        "figure": "ROT des membres supérieurs"
+      }
+    },
+    {
+      "id": "neuro.reflexes.racines-mi",
+      "type": "cloze",
+      "section": "reflexes",
+      "tags": ["rot", "racines"],
+      "text": "Niveaux radiculaires des ROT du membre inférieur : rotulien {{c1::L4}}, achilléen {{c2::S1}}.",
+      "source": {
+        "page": 4,
+        "figure": "ROT des membres inférieurs"
+      }
+    },
+    {
+      "id": "neuro.reflexes.s1-qcm",
+      "type": "qcm",
+      "section": "reflexes",
+      "tags": ["rot", "racines"],
+      "question": "Quel réflexe correspond à la racine S1 ?",
+      "options": ["Achilléen", "Rotulien", "Tricipital", "Bicipital"],
+      "answers": [0],
+      "explanation": "Achilléen **S1** ; rotulien **L4**.",
+      "source": {
+        "page": 4,
+        "figure": "ROT des membres inférieurs"
+      }
+    },
+    {
+      "id": "neuro.reflexes.c7-qcm",
+      "type": "qcm",
+      "section": "reflexes",
+      "tags": ["rot", "racines"],
+      "question": "Quel réflexe correspond à la racine C7 ?",
+      "options": ["Bicipital", "Stylo-radial", "Tricipital", "Cubito-pronateur"],
+      "answers": [2],
+      "explanation": "Bicipital C5, stylo-radial C6, **tricipital C7**, cubito-pronateur C8.",
+      "source": {
+        "page": 4,
+        "figure": "ROT des membres supérieurs"
+      }
+    },
+    {
+      "id": "neuro.reflexes.bicipital",
+      "type": "basic",
+      "section": "reflexes",
+      "tags": ["rot"],
+      "front": "Quelle est la réponse normale du réflexe bicipital ?",
+      "back": "**Flexion de l'avant-bras**, avec contraction visible du biceps.",
+      "source": {
+        "page": 3,
+        "figure": "Réflexe bicipital"
+      }
+    },
+    {
+      "id": "neuro.reflexes.tricipital",
+      "type": "basic",
+      "section": "reflexes",
+      "tags": ["rot"],
+      "front": "Quelle est la réponse du réflexe tricipital ?",
+      "back": "Une **extension** de l'avant-bras.",
+      "source": {
+        "page": 3,
+        "figure": "Réflexe tricipital"
+      }
+    },
+    {
+      "id": "neuro.reflexes.stylo-radial",
+      "type": "basic",
+      "section": "reflexes",
+      "tags": ["rot"],
+      "front": "Quelle est la réponse du réflexe stylo-radial ?",
+      "back": "**Flexion de l'avant-bras**, souvent avec une légère **flexion des doigts**.",
+      "source": {
+        "page": 3,
+        "figure": "Réflexe stylo-radial"
+      }
+    },
+    {
+      "id": "neuro.reflexes.cubito-pronateur",
+      "type": "basic",
+      "section": "reflexes",
+      "tags": ["rot"],
+      "front": "Quelle est la réponse du réflexe cubito-pronateur ?",
+      "back": "Une **pronation**, avec légère flexion de la main.",
+      "source": {
+        "page": 3,
+        "figure": "Réflexe cubito-pronateur"
+      }
+    },
+    {
+      "id": "neuro.reflexes.rotulien",
+      "type": "basic",
+      "section": "reflexes",
+      "tags": ["rot"],
+      "front": "Quelle est la réponse du réflexe rotulien ?",
+      "back": "**Extension de la jambe**, avec contraction visible du quadriceps.",
+      "source": {
+        "page": 3,
+        "figure": "Réflexe rotulien"
+      }
+    },
+    {
+      "id": "neuro.reflexes.achilleen",
+      "type": "basic",
+      "section": "reflexes",
+      "tags": ["rot"],
+      "front": "Quelle est la réponse du réflexe achilléen ?",
+      "back": "Une **flexion plantaire** du pied.",
+      "source": {
+        "page": 3,
+        "figure": "Réflexe achilléen"
+      }
+    },
+    {
+      "id": "neuro.reflexes.pronation-qcm",
+      "type": "qcm",
+      "section": "reflexes",
+      "tags": ["rot"],
+      "question": "Quel ROT a pour réponse une pronation ?",
+      "options": ["Cubito-pronateur", "Stylo-radial", "Bicipital"],
+      "answers": [0],
+      "explanation": "Le **cubito-pronateur** donne une pronation (et une légère flexion de la main).",
+      "source": {
+        "page": 3,
+        "figure": "Réflexe cubito-pronateur"
+      }
+    },
+    {
+      "id": "neuro.reflexes.cutane-plantaire",
+      "type": "basic",
+      "section": "reflexes",
+      "tags": ["cutanes"],
+      "front": "Quelle est la réponse normale du réflexe cutané plantaire ?",
+      "back": "Une **flexion** involontaire du **gros orteil**.",
+      "source": {
+        "page": 2,
+        "figure": "Réflexes cutanés et muqueux (p. 4)"
+      }
+    },
+    {
+      "id": "neuro.reflexes.babinski",
+      "type": "basic",
+      "section": "reflexes",
+      "tags": ["cutanes"],
+      "front": "Qu'est-ce que le signe de Babinski ?",
+      "back": "Un réflexe **pathologique** : **extension lente du gros orteil**, parfois avec un **écartement en éventail** des autres orteils. Il traduit un **syndrome pyramidal**.",
+      "source": {
+        "page": 2,
+        "figure": "Réflexes cutanés et muqueux (p. 4)"
+      }
+    },
+    {
+      "id": "neuro.reflexes.babinski-cloze",
+      "type": "cloze",
+      "section": "reflexes",
+      "tags": ["cutanes"],
+      "text": "Le signe de Babinski est une extension {{c1::lente}} du gros orteil, parfois avec un écartement {{c2::en éventail}} des autres orteils.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "neuro.reflexes.babinski-qcm",
+      "type": "qcm",
+      "section": "reflexes",
+      "tags": ["cutanes"],
+      "question": "Le signe de Babinski traduit un :",
+      "options": ["Syndrome pyramidal", "Syndrome cérébelleux", "Syndrome parkinsonien"],
+      "answers": [0],
+      "explanation": "Babinski = **syndrome pyramidal**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "neuro.reflexes.abdominaux",
+      "type": "basic",
+      "section": "reflexes",
+      "tags": ["cutanes"],
+      "front": "Comment recherche-t-on les réflexes cutanés abdominaux ?",
+      "back": "En stimulant la paroi abdominale **dans le sens transversal** avec une **pointe mousse** : les muscles sous-jacents se contractent.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "neuro.reflexes.nasopalpebral",
+      "type": "basic",
+      "section": "reflexes",
+      "tags": ["cutanes"],
+      "front": "En quoi consiste le réflexe nasopalpébral ?",
+      "back": "**Fermeture bilatérale des paupières** lors de la percussion de la **racine du nez**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "neuro.reflexes.corneen",
+      "type": "basic",
+      "section": "reflexes",
+      "tags": ["cutanes"],
+      "front": "Comment recherche-t-on le réflexe cornéen ?",
+      "back": "Par une **excitation douce de la cornée avec un coton**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "neuro.reflexes.cutaneo-muqueux-qcm",
+      "type": "qcm",
+      "section": "reflexes",
+      "tags": ["cutanes", "rot"],
+      "question": "Lesquels sont des réflexes cutanéo-muqueux ?",
+      "options": [
+        "Réflexe cutané plantaire",
+        "Réflexe cornéen",
+        "Réflexe nasopalpébral",
+        "Réflexe rotulien"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Le **rotulien** est un réflexe **ostéo-tendineux**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "neuro.nerfs.i",
+      "type": "basic",
+      "section": "nerfs",
+      "tags": ["nerfs"],
+      "front": "Qu'explore l'examen du nerf olfactif (I) ?",
+      "back": "L'**odorat**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "neuro.nerfs.ii",
+      "type": "basic",
+      "section": "nerfs",
+      "tags": ["nerfs"],
+      "front": "Qu'explore l'examen du nerf optique (II) ?",
+      "back": "L'**acuité visuelle**, la **vision des couleurs** et le **champ visuel**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "neuro.nerfs.oculomotricite",
+      "type": "basic",
+      "section": "nerfs",
+      "tags": ["nerfs"],
+      "front": "Quels nerfs crâniens assurent l'oculomotricité ?",
+      "back": "Les nerfs **III**, **IV** et **VI**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "neuro.nerfs.oculomotricite-qcm",
+      "type": "qcm",
+      "section": "nerfs",
+      "tags": ["nerfs"],
+      "question": "Quels nerfs crâniens explore-t-on pour l'oculomotricité ?",
+      "options": ["III", "IV", "V", "VI"],
+      "answers": [0, 1, 3],
+      "explanation": "Oculomotricité : **III, IV, VI**. Le **V** concerne les algies de la face.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "neuro.nerfs.v",
+      "type": "basic",
+      "section": "nerfs",
+      "tags": ["nerfs"],
+      "front": "Quel signe explore-t-on avec le nerf V ?",
+      "back": "Les **algies de la face**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "neuro.nerfs.vii",
+      "type": "basic",
+      "section": "nerfs",
+      "tags": ["nerfs"],
+      "front": "Qu'explore l'examen du nerf VII ?",
+      "back": "La **motricité de la face** : présence ou non d'une **paralysie faciale**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "neuro.nerfs.vii-qcm",
+      "type": "qcm",
+      "section": "nerfs",
+      "tags": ["nerfs"],
+      "question": "Une paralysie faciale oriente l'examen vers le nerf :",
+      "options": ["VII", "V", "VIII", "XII"],
+      "answers": [0],
+      "explanation": "Le **VII** commande la motricité de la face.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "neuro.nerfs.viii",
+      "type": "basic",
+      "section": "nerfs",
+      "tags": ["nerfs"],
+      "front": "Qu'explore le nerf vestibulo-cochléaire (VIII) ?",
+      "back": "L'**équilibre** et l'**audition**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "neuro.nerfs.viii-qcm",
+      "type": "qcm",
+      "section": "nerfs",
+      "tags": ["nerfs"],
+      "question": "Le nerf vestibulo-cochléaire est le nerf :",
+      "options": ["VIII", "VII", "V", "X"],
+      "answers": [0],
+      "explanation": "**VIII** = vestibulo-cochléaire : équilibre et audition.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "neuro.nerfs.mixtes",
+      "type": "basic",
+      "section": "nerfs",
+      "tags": ["nerfs"],
+      "front": "Quels sont les nerfs mixtes et qu'explorent-ils ?",
+      "back": "Les nerfs **IX, X et XI** : la **phonation** et la **déglutition**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "neuro.nerfs.mixtes-cloze",
+      "type": "cloze",
+      "section": "nerfs",
+      "tags": ["nerfs"],
+      "text": "Les nerfs mixtes {{c1::IX, X et XI}} interviennent dans la phonation et la déglutition.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "neuro.syndromes.definition",
+      "type": "basic",
+      "section": "syndromes",
+      "tags": ["syndromes"],
+      "front": "Qu'est-ce qu'un syndrome ?",
+      "back": "Un regroupement de **signes fonctionnels et physiques** ayant une même **signification physiopathologique** et/ou une même **valeur localisatrice anatomique**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "neuro.syndromes.signes",
+      "type": "cloze",
+      "section": "syndromes",
+      "tags": ["syndromes"],
+      "text": "Un syndrome regroupe des signes {{c1::fonctionnels}} et {{c2::physiques}}.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "neuro.syndromes.physiopathologique",
+      "type": "basic",
+      "section": "syndromes",
+      "tags": ["syndromes"],
+      "front": "Quel exemple de syndrome le cours donne-t-il pour une même signification physiopathologique ?",
+      "back": "Le **syndrome confusionnel**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "neuro.syndromes.localisateur",
+      "type": "basic",
+      "section": "syndromes",
+      "tags": ["syndromes"],
+      "front": "Citez des syndromes ayant une valeur localisatrice anatomique.",
+      "back": "Syndromes **médullaire**, **cérébelleux**, **pyramidal**, **extrapyramidal**…",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "neuro.syndromes.localisateur-qcm",
+      "type": "qcm",
+      "section": "syndromes",
+      "tags": ["syndromes"],
+      "question": "Le cours cite comme exemple de syndrome à même signification physiopathologique :",
+      "options": ["Le syndrome confusionnel", "Le syndrome médullaire", "Le syndrome cérébelleux"],
+      "answers": [0],
+      "explanation": "Confusionnel = signification **physiopathologique** ; médullaire, cérébelleux, pyramidal, extrapyramidal = valeur **localisatrice**.",
+      "source": {
+        "page": 2
+      }
     }
   ]
 }
