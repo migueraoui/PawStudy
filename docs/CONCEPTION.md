@@ -918,3 +918,20 @@ Accessibility: semantic landmarks, `aria-live="polite"` region announcing « Bie
 | **6** Polish & QA          | a11y audit, Lighthouse, Playwright e2e (first launch → theme → 5 cards → reload → progress kept), remaining transitions/play loops, real-phone pass | all budgets in §16 met, e2e green in CI                                                                           |
 
 Each phase ends with commits pushed, the Pages deploy checked, and a short "what to test on your phone" note.
+
+### 18.1 Implementation notes (Phases 2–6)
+
+- **Phase 2:** all 13 Dr. Paw states, 8 kitten poses, all 6 transitions and all 6 play loops shipped (not
+  only 3 of each). « Galerie des animations » at `#/lab` (Réglages → Voir les animations) shows every one.
+- **Phase 3:** the review screen derives per-card UI state from the card sequence number instead of
+  resetting it in effects. Space/Entrée on a focused button or QCM option is left to that control.
+  Undo also drops the undone answer's reactions. Review toasts sit at the foot of the card so Dr. Paw's
+  reactions stay visible.
+- **Phase 4:** 92 cards / 106 review items. The questions file is still missing (§14), so the card style
+  will need a pass once it arrives. 3 cards are flagged in `content/REVIEW.md`.
+- **Phase 5:** « mastered » = review state with stability ≥ 21 days (one helper, used everywhere).
+  Stats use one hue per theme; the heat-map ramps were checked with a palette validator. Every chart has
+  a « Voir les données » table.
+- **Phase 6:** the e2e suite runs on the production build (`npm run e2e`) and includes an axe WCAG 2.2 AA
+  scan of every screen in both themes. The review screen is code-split and prefetched when idle:
+  initial JS is 187 KB gzip. Not done here: Lighthouse and the real-phone pass (to do on a device).

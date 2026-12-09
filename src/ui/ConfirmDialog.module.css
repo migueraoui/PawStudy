@@ -1,0 +1,32 @@
+.dialog {
+  inline-size: min(100% - 2 * var(--space-4), 420px);
+  padding: var(--space-5);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-l);
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--elev-3);
+}
+.dialog::backdrop {
+  background: rgb(0 0 0 / 0.55);
+}
+.title {
+  font-size: var(--fs-lg);
+  margin-block-end: var(--space-2);
+}
+.body {
+  color: var(--text-muted);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2);
+  margin-block-start: var(--space-4);
+}
+.danger {
+  background: var(--again);
+  color: var(--on-rating);
+}

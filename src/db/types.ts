@@ -62,7 +62,12 @@ export interface ProfileRow {
   /** YYYY-MM-DD in local time with a 4 am day rollover */
   lastStudyDay: string | null;
   freezeTokens: number;
+  /** achievement id → ISO date unlocked */
   achievements: Record<string, string>;
+  /** study-mode reviews ever */
+  totalReviews: number;
+  /** study day on which the « queue finished » bonus was last given */
+  bonusDay: string | null;
 }
 
 export interface SettingsRow extends Settings {

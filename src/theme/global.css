@@ -68,3 +68,10 @@ a {
 #root {
   min-height: 100dvh;
 }
+
+/* blank, theme-coloured placeholder while a full-screen route loads */
+.screen-fallback {
+  min-block-size: 100dvh;
+  background: var(--bg);
+  background-image: var(--signature-bg);
+}

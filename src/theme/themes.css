@@ -36,6 +36,15 @@
   --logo-pad: var(--primary);
   --logo-tube: var(--silver);
 
+  /* charts: one hue; heat ramp validated (dataviz validator, ordinal, vs surface) */
+  --chart-bar: #e0525b;
+  --chart-ramp-1: #8a3038;
+  --chart-ramp-2: #b03e47;
+  --chart-ramp-3: #d6545d;
+  --chart-ramp-4: #f78f95;
+  --chart-empty: var(--surface-2);
+  --chart-grid: var(--border);
+
   --fur: #8c8a8a;
   --fur-stripe: #5e5c5c;
 
@@ -85,6 +94,14 @@
 
   --logo-pad: var(--primary-decor);
   --logo-tube: var(--accent-strong);
+
+  --chart-bar: #a84f68;
+  --chart-ramp-1: #e595a9;
+  --chart-ramp-2: #c96b85;
+  --chart-ramp-3: #a84f68;
+  --chart-ramp-4: #7a3247;
+  --chart-empty: var(--surface-2);
+  --chart-grid: var(--border);
 
   --fur: #f2d9b8;
   --fur-stripe: #e3a86b;

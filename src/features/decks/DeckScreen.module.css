@@ -1,0 +1,84 @@
+.back {
+  align-self: flex-start;
+  font-weight: 700;
+  text-decoration: none;
+  min-block-size: var(--tap-min);
+  display: inline-flex;
+  align-items: center;
+}
+.actionsTop {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2);
+}
+.actionsTop a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-block-size: 48px;
+  border-radius: var(--radius-m);
+  font-weight: 800;
+  font-family: var(--font-display);
+  text-decoration: none;
+  text-align: center;
+  padding-inline: var(--space-2);
+}
+.primary {
+  grid-column: 1 / -1;
+  background: var(--primary);
+  color: var(--on-primary);
+  box-shadow: var(--elev-2);
+}
+.secondary {
+  background: var(--surface-2);
+  color: var(--text);
+  border: 1.5px solid var(--border-strong);
+}
+.sections {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.section {
+  display: flex;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-m);
+}
+.sectionText {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.sectionText h2 {
+  font-size: 1.05rem;
+  font-weight: 900;
+}
+.sectionText p {
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+}
+.sectionActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  margin-block-start: var(--space-1);
+}
+.sectionActions a {
+  min-block-size: 36px;
+  display: inline-flex;
+  align-items: center;
+  padding-inline: var(--space-3);
+  border-radius: var(--radius-pill);
+  background: var(--chip-bg);
+  color: var(--chip-fg);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  text-decoration: none;
+}
