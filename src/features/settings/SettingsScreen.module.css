@@ -181,3 +181,135 @@
   font-style: italic;
   color: var(--text-muted);
 }
+
+.rowStack {
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--space-2);
+}
+.rowTitle {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+.value {
+  font-family: var(--font-display);
+  font-weight: 900;
+  color: var(--primary-fg);
+}
+.range {
+  inline-size: 100%;
+  min-block-size: var(--tap-min);
+  accent-color: var(--primary);
+}
+.stepper {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+.stepBtn {
+  inline-size: var(--tap-min);
+  block-size: var(--tap-min);
+  border-radius: 50%;
+  border: 1.5px solid var(--border-strong);
+  background: var(--surface-2);
+  color: var(--text);
+  font-size: 1.25rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+.stepBtn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.number,
+.text {
+  font: inherit;
+  font-weight: 700;
+  color: var(--text);
+  background: var(--bg);
+  border: 1.5px solid var(--border-strong);
+  border-radius: var(--radius-s);
+  min-block-size: var(--tap-min);
+  padding-inline: var(--space-2);
+}
+.number {
+  inline-size: 4.2em;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  appearance: textfield;
+}
+.number::-webkit-inner-spin-button,
+.number::-webkit-outer-spin-button {
+  appearance: none;
+  margin: 0;
+}
+.text[aria-invalid] {
+  border-color: var(--again);
+}
+.number:focus-visible,
+.text:focus-visible,
+.stepBtn:focus-visible,
+.switch:focus-visible,
+.choice:has(input:focus-visible),
+.linkRow:focus-visible {
+  outline: var(--focus-ring-w) solid var(--focus);
+  outline-offset: 2px;
+}
+.choices {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.choicesLegend {
+  font-weight: 700;
+  margin-block-end: var(--space-2);
+}
+.choice {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-block-size: 56px;
+  padding: var(--space-2) var(--space-4);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-m);
+  cursor: pointer;
+}
+.choice:has(input:checked) {
+  border-color: var(--primary-fg);
+}
+.choice input {
+  inline-size: 22px;
+  block-size: 22px;
+  accent-color: var(--primary);
+  flex-shrink: 0;
+}
+.linkRow {
+  color: var(--text);
+  text-decoration: none;
+}
+.chevron {
+  font-size: 1.6rem;
+  color: var(--text-muted);
+}
+.buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2);
+}
+.dangerRow {
+  border-color: color-mix(in srgb, var(--again) 50%, var(--border));
+}
+.dangerBtn {
+  background: var(--again);
+  color: var(--on-rating);
+}
+.row:has(.stepper) {
+  gap: var(--space-2);
+  padding-inline-end: var(--space-3);
+}
