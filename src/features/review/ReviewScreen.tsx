@@ -20,7 +20,6 @@ import {
 } from '../../mascot/transitions';
 import { formatWait } from '../../srs/format';
 import { Button } from '../../ui/Button';
-import { Toast, type ToastData } from '../../ui/Toast';
 import { LevelUpOverlay } from '../gamification/LevelUpOverlay';
 import { useProfile } from '../gamification/useProfile';
 import { CardBack, CardFront, QcmBody } from './CardFaces';
@@ -75,13 +74,16 @@ export default function ReviewScreen() {
   const [skipSignal, setSkipSignal] = useState(0);
   const lastVariant = useRef<TransitionVariant | null>(null);
   // Overlays
-  const [toast, setToast] = useState<ToastData | null>(null);
+  // after a rating, the header undo button shows « ↶ Bien » for a few seconds
+  const [undoHint, setUndoHint] = useState<{ id: number; label: string } | null>(null);
+  // short-lived bubble next to Dr. Paw (« Carte restaurée »)
+  const [notice, setNotice] = useState<{ id: number; text: string } | null>(null);
   const [live, setLive] = useState('');
   const [infoOpen, setInfoOpen] = useState(false);
   // Reactions derived from the last answer; timers only mark them as finished.
   const [expired, setExpired] = useState(0);
   const [dismissedLevel, setDismissedLevel] = useState(0);
-  const [dismissedToast, setDismissedToast] = useState(0);
+  const [expiredBubble, setExpiredBubble] = useState(0);
 
   const item = s.current;
   const isQcm = item?.card.type === 'qcm';
@@ -99,15 +101,36 @@ export default function ReviewScreen() {
           : REACTION[e.rating]
       : null;
   const levelUp = e?.levelUp && dismissedLevel !== e.seq ? e.levelUp : null;
-  const eventToast = useMemo<ToastData | null>(() => {
+  // Dr. Paw's speech bubble: news from the last answer first, else a short notice.
+  const eventBubble = useMemo(() => {
     if (!e) return null;
     const msgs: string[] = [];
-    if (e.milestone) msgs.push(fmt(t.streakToast.milestone, { n: e.milestone }));
-    e.unlocked.forEach((a) => msgs.push(fmt(t.achievements.unlocked, { name: t.achievements[a] })));
-    if (e.freezeEarned) msgs.push(t.streakToast.freeze);
-    return msgs.length ? { id: -e.seq, message: msgs.join(' · '), ms: 3500 } : null;
+    if (e.milestone) msgs.push(fmt(t.review.bubbleMilestone, { n: e.milestone }));
+    e.unlocked.forEach((a) =>
+      msgs.push(fmt(t.review.bubbleAchievement, { name: t.achievements[a] })),
+    );
+    if (e.freezeEarned) msgs.push(t.review.bubbleFreeze);
+    return msgs.length ? msgs : null;
   }, [e]);
-  const shownToast = eventToast && e && dismissedToast !== e.seq ? eventToast : toast;
+  const bubble: string[] | null =
+    eventBubble && e && expiredBubble !== e.seq ? eventBubble : notice ? [notice.text] : null;
+
+  // The bubble and the undo hint fade after a while (timers only, no state reset on render).
+  useEffect(() => {
+    if (!eventBubble || !e) return;
+    const timer = window.setTimeout(() => setExpiredBubble(e.seq), 3800);
+    return () => window.clearTimeout(timer);
+  }, [eventBubble, e]);
+  useEffect(() => {
+    if (!notice) return;
+    const timer = window.setTimeout(() => setNotice(null), 2200);
+    return () => window.clearTimeout(timer);
+  }, [notice]);
+  useEffect(() => {
+    if (!undoHint) return;
+    const timer = window.setTimeout(() => setUndoHint(null), 4000);
+    return () => window.clearTimeout(timer);
+  }, [undoHint]);
 
   // New card: play loop after 1.5 s, « curious » after 15 s.
   useEffect(() => {
@@ -168,14 +191,7 @@ export default function ReviewScreen() {
           ? fmt(t.review.rated, { rating: label, interval: s.intervals[g] })
           : fmt(t.review.ratedCram, { rating: label }),
       );
-      void s.rate(g).then(() => {
-        setToast({
-          id: Date.now(),
-          message: label,
-          action: { label: t.review.undoAction, run: () => void s.undo() },
-          ms: 5000,
-        });
-      });
+      void s.rate(g).then(() => setUndoHint({ id: Date.now(), label }));
     },
     [item, reduced, s, settings.transitions],
   );
@@ -192,7 +208,8 @@ export default function ReviewScreen() {
 
   const undo = useCallback(() => {
     if (!s.canUndo) return;
-    void s.undo().then(() => setToast({ id: Date.now(), message: t.review.undone, ms: 2000 }));
+    setUndoHint(null);
+    void s.undo().then(() => setNotice({ id: Date.now(), text: t.review.undone }));
   }, [s]);
 
   // Keyboard: Space/Enter flip (or confirm QCM suggestion), 1–4 rate, Z undo.
@@ -296,23 +313,40 @@ export default function ReviewScreen() {
           </button>
           <button
             type="button"
-            className={styles.iconBtn}
+            className={`${styles.iconBtn} ${styles.undoBtn}`}
+            data-hint={undoHint && s.canUndo ? '' : undefined}
             onClick={undo}
             disabled={!s.canUndo}
             aria-label={t.review.undo}
             aria-keyshortcuts="z"
           >
-            ↶
+            <span aria-hidden>↶</span>
+            {undoHint && s.canUndo && (
+              <span key={undoHint.id} className={styles.undoLabel} aria-hidden>
+                {undoHint.label}
+              </span>
+            )}
           </button>
         </header>
         {config.mode === 'cram' && <p className={styles.cramBadge}>{t.review.cram}</p>}
       </div>
 
-      <div className={styles.mascotZone} aria-hidden>
-        <DrPaw state={mascotState} level={profile.level} size={104} animated={mascotAnimated} />
-        {s.status === 'card' && !onBack && playing && !reaction && mascotAnimated && (
-          <PlayLoop kind={loopKind} />
-        )}
+      <div className={styles.mascotZone}>
+        <div className={styles.mascotGroup} aria-hidden>
+          <DrPaw state={mascotState} level={profile.level} size={104} animated={mascotAnimated} />
+          {s.status === 'card' && !onBack && playing && !reaction && !bubble && mascotAnimated && (
+            <PlayLoop kind={loopKind} />
+          )}
+        </div>
+        <div className={styles.bubbleSlot} role="status" aria-live="polite">
+          {bubble && (
+            <p key={bubble.join()} className={styles.bubble}>
+              {bubble.map((m) => (
+                <span key={m}>{m}</span>
+              ))}
+            </p>
+          )}
+        </div>
       </div>
 
       <div className={styles.stage}>
@@ -408,10 +442,6 @@ export default function ReviewScreen() {
       <p className="visually-hidden" aria-live="polite">
         {live}
       </p>
-      <Toast
-        toast={shownToast}
-        onClose={() => (shownToast === eventToast && e ? setDismissedToast(e.seq) : setToast(null))}
-      />
       {infoOpen && item && (
         <InfoSheet
           item={item}
