@@ -9,40 +9,54 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const pub = join(root, 'public');
 mkdirSync(join(pub, 'icons'), { recursive: true });
 
-const PADS = `
-  <ellipse cx="-30" cy="-34" rx="9" ry="12" transform="rotate(-25 -30 -34)"/>
-  <ellipse cx="-11" cy="-48" rx="9" ry="12" transform="rotate(-8 -11 -48)"/>
-  <ellipse cx="11" cy="-48" rx="9" ry="12" transform="rotate(8 11 -48)"/>
-  <ellipse cx="30" cy="-34" rx="9" ry="12" transform="rotate(25 30 -34)"/>
-  <path d="M0 26 C-30 6 -36 -12 -24 -20 C-14 -26 -4 -20 0 -12 C4 -20 14 -26 24 -20 C36 -12 30 6 0 26 Z"/>`;
-const TUBE_FULL =
-  'M-44 -6 C-50 26 -22 46 6 44 C22 43 30 38 34 32 L40 32 L44 24 L49 42 L54 18 L58 32 L66 32';
-const TUBE_COMPACT = 'M-44 -6 C-50 26 -22 46 6 44 C22 43 30 38 34 32';
+import {
+  EARPIECE,
+  PAD,
+  PAD_ROUND,
+  TOES,
+  TUBE_COMPACT,
+  TUBE_FULL,
+  TUBE_WIDTH,
+} from '../src/brand/logoShapes.ts';
 
-/** mark centred in a 256 box; `scale` = how much of the box the mark fills */
+const toes = TOES.map(([cx, cy, r]) => `<circle cx="${cx}" cy="${cy}" r="${r}"/>`).join('');
+
+/**
+ * Mark centred in a 256 box on a soft diagonal gradient tile.
+ * `scale` = how much of the box the mark fills.
+ */
 function iconSvg({ bg, pad, tube, radius, scale, compact = false }) {
   const s = (256 / 132) * scale;
+  const [from, to] = bg;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
-  ${bg ? `<rect width="256" height="256" rx="${radius}" fill="${bg}"/>` : ''}
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="${from}"/><stop offset="1" stop-color="${to}"/>
+    </linearGradient>
+    <radialGradient id="h" cx="0.25" cy="0.1" r="0.8">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" rx="${radius}" fill="url(#g)"/>
+  <rect width="256" height="256" rx="${radius}" fill="url(#h)"/>
   <g transform="translate(128 140) scale(${s}) translate(-6 -8)">
-    <g fill="${pad}">${PADS}</g>
-    <g fill="none" stroke="${tube}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-      <path d="${compact ? TUBE_COMPACT : TUBE_FULL}"/><circle cx="-44" cy="-10" r="5"/>
-    </g>
+    <g fill="${pad}">${toes}<path d="${PAD}" stroke="${pad}" stroke-width="${PAD_ROUND}" stroke-linejoin="round"/></g>
+    <path d="${compact ? TUBE_COMPACT : TUBE_FULL}" fill="none" stroke="${tube}" stroke-width="${TUBE_WIDTH}" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="${EARPIECE[0]}" cy="${EARPIECE[1]}" r="${EARPIECE[2]}" fill="${tube}"/>
   </g>
 </svg>`;
 }
 
-const DARK = '#121010';
-const RED = '#B3232B';
-const SILVER = '#C7C7C7';
+const RUBY = ['#E5484D', '#8F1720'];
+const WHITE = '#FFFFFF';
+const TUBE = 'rgba(255,255,255,0.72)';
 
 const variants = {
-  favicon: iconSvg({ bg: DARK, pad: RED, tube: SILVER, radius: 56, scale: 0.76, compact: true }),
-  app: iconSvg({ bg: DARK, pad: RED, tube: SILVER, radius: 56, scale: 0.78 }),
+  favicon: iconSvg({ bg: RUBY, pad: WHITE, tube: TUBE, radius: 64, scale: 0.8, compact: true }),
+  app: iconSvg({ bg: RUBY, pad: WHITE, tube: TUBE, radius: 64, scale: 0.74 }),
   // Maskable: full-bleed, mark kept inside the 80 % safe circle.
-  maskable: iconSvg({ bg: RED, pad: '#FFFFFF', tube: '#F2D9D9', radius: 0, scale: 0.58 }),
-  apple: iconSvg({ bg: DARK, pad: RED, tube: SILVER, radius: 0, scale: 0.72 }),
+  maskable: iconSvg({ bg: RUBY, pad: WHITE, tube: TUBE, radius: 0, scale: 0.56 }),
+  apple: iconSvg({ bg: RUBY, pad: WHITE, tube: TUBE, radius: 0, scale: 0.7 }),
 };
 
 writeFileSync(join(pub, 'favicon.svg'), variants.favicon);

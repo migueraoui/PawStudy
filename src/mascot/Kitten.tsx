@@ -44,7 +44,7 @@ export function Kitten({
         <ellipse className="kt-shadow" cx="48" cy="62" rx="30" ry="3" />
         <g className="kt-bob">
           <g className="kt-tail">
-            <path d="M22 32 C10 30 4 22 6 10" />
+            <path d="M22 33 C10 31 4 22 7 10" />
           </g>
           {/* far legs (darker) */}
           <g className="kt-leg kt-b2 kt-far">
@@ -54,8 +54,10 @@ export function Kitten({
             <rect x="63" y="36" width="8" height="22" rx="4" />
           </g>
           <g className="kt-torso">
-            <ellipse className="kt-fur" cx="46" cy="36" rx="27" ry="14" />
-            <path className="kt-stripes" d="M36 24 q2 5 0 9 M46 22 q2 6 0 10 M56 24 q2 5 0 9" />
+            <rect className="kt-fur" x="19" y="22" width="56" height="28" rx="14" />
+            <rect className="kt-stripes" x="34" y="22" width="4" height="9" rx="2" />
+            <rect className="kt-stripes" x="44" y="22" width="4" height="11" rx="2" />
+            <rect className="kt-stripes" x="54" y="22" width="4" height="9" rx="2" />
             {carry && (
               <g className="kt-card">
                 <rect x="28" y="6" width="38" height="24" rx="4" />
@@ -71,19 +73,19 @@ export function Kitten({
             <rect x="67" y="37" width="8" height="22" rx="4" />
           </g>
           <g className="kt-head">
-            <path className="kt-fur" d="M66 14 L68 -2 L78 9 Z M84 9 L92 -3 L94 14 Z" />
-            <path className="kt-ear-in" d="M69 10 L70 2 L75 9 Z M86 9 L91 2 L92 11 Z" />
-            <circle className="kt-fur" cx="80" cy="22" r="15" />
-            <ellipse className="kt-muzzle" cx="88" cy="27" rx="7" ry="5" />
+            <path className="kt-fur kt-round" d="M67 13 L69 0 L78 9 Z M84 9 L91 -1 L93 13 Z" />
+            <path className="kt-ear-in" d="M70 9 L71 3 L75 8 Z M86 8 L90 3 L91 10 Z" />
+            <rect className="kt-fur" x="65" y="7" width="31" height="29" rx="12" />
+            <circle className="kt-muzzle" cx="86.5" cy="27.5" r="4.6" />
+            <circle className="kt-muzzle" cx="92" cy="27.5" r="4.6" />
             <g className="kt-eye-open">
-              <ellipse cx="84" cy="19" rx="2.6" ry="3.4" className="kt-ink" />
-              <circle cx="85" cy="17.8" r="1" fill="#fff" />
+              <ellipse cx="85" cy="19" rx="2.8" ry="3.6" className="kt-ink" />
+              <circle cx="86" cy="17.6" r="1.1" fill="#fff" />
             </g>
             <path className="kt-eye-closed" d="M81 20 q3 2.5 6 0" />
             <path className="kt-nose" d="M93 24 l2.5 0 l-1.2 2 z" />
             <path className="kt-mouth" d="M91 28 q1.5 1.5 3 0" />
             <ellipse className="kt-blush" cx="84" cy="27" rx="3" ry="2" />
-            <path className="kt-whisk" d="M92 27 l9 -2 M92 29 l9 1" />
           </g>
           {steth && (
             <g className="kt-steth">

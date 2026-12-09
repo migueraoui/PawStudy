@@ -33,15 +33,17 @@
   filter: brightness(0.8);
 }
 .kitten .kt-stripes {
-  fill: none;
-  stroke: var(--kt-stripe);
-  stroke-width: 2.4;
-  stroke-linecap: round;
+  fill: var(--kt-stripe);
+}
+.kitten .kt-round {
+  stroke: var(--kt-fur);
+  stroke-width: 4;
+  stroke-linejoin: round;
 }
 .kitten .kt-tail path {
   fill: none;
   stroke: var(--kt-fur);
-  stroke-width: 6;
+  stroke-width: 7;
   stroke-linecap: round;
 }
 .kitten .kt-ear-in {
@@ -49,7 +51,7 @@
 }
 .kitten .kt-muzzle {
   fill: #fff;
-  opacity: 0.55;
+  opacity: 0.5;
 }
 .kitten .kt-ink {
   fill: #2b1d1d;

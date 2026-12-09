@@ -69,9 +69,8 @@ function Eye({ cx, kind, mirror }: { cx: number; kind: Eyes; mirror: boolean }) 
       const r = kind === 'wide' ? 1.15 : 1;
       return (
         <g className="dp-eye">
-          <ellipse cx={cx} cy={cy} rx={7.5 * r} ry={9.5 * r} fill="#2b1d1d" />
-          <circle cx={cx + 2.5 + dx} cy={cy - 3 + dy} r={2.8} fill="#fff" />
-          <circle cx={cx - 2 + dx} cy={cy + 3 + dy} r={1.2} fill="#fff" opacity={0.8} />
+          <ellipse cx={cx} cy={cy} rx={7 * r} ry={9 * r} className="dp-ink" />
+          <circle cx={cx + 2.4 + dx} cy={cy - 3 + dy} r={2.6} fill="#fff" />
           {kind === 'sad' && (
             <path
               className="dp-line"
@@ -112,7 +111,7 @@ function MouthShape({ kind }: { kind: Mouth }) {
 }
 
 /**
- * Dr. Paw, the cat doctor. Original SVG character built from named groups so
+ * Dr. Paw, the cat doctor: flat geometric SVG (no outlines) built from named groups so
  * each state only animates transform/opacity (see drpaw.css).
  */
 export function DrPaw({
@@ -146,127 +145,123 @@ export function DrPaw({
       aria-hidden={label ? undefined : true}
     >
       <g className="dp-root">
-        <ellipse className="dp-shadow" cx="100" cy="203" rx="52" ry="6" />
+        <ellipse className="dp-shadow" cx="100" cy="204" rx="46" ry="5" />
         <g className="dp-jump">
-          {/* tail */}
+          {/* tail: one thick rounded stroke */}
           <g className="dp-tail">
             <path
-              d="M138 182 C176 182 186 150 172 120 C166 108 170 96 178 92"
+              d="M136 188 C168 188 180 162 172 134 C168 122 171 110 179 105"
               className="dp-tail-path"
             />
           </g>
 
-          {/* body */}
+          {/* body: a capsule */}
           <g className="dp-body">
-            <ellipse cx="100" cy="162" rx="46" ry="38" className="dp-fur" />
-            <ellipse cx="100" cy="166" rx="26" ry="24" className="dp-belly" />
+            <rect x="56" y="122" width="88" height="84" rx="42" className="dp-fur" />
+            <circle cx="100" cy="170" r="24" className="dp-belly" />
             {hasCoat && (
               <g className="dp-coat">
-                <path d="M56 160 Q56 132 82 124 L96 150 L94 198 Q70 198 56 190 Z" />
-                <path d="M144 160 Q144 132 118 124 L104 150 L106 198 Q130 198 144 190 Z" />
+                <path d="M57 152 Q58 127 84 122 L98 150 L98 205 L76 205 Q57 201 57 184 Z" />
+                <path d="M143 152 Q142 127 116 122 L102 150 L102 205 L124 205 Q143 201 143 184 Z" />
                 <path
-                  className="dp-coat-line"
-                  d="M82 124 L90 142 L84 146 M118 124 L110 142 L116 146"
+                  className="dp-lapel"
+                  d="M84 122 L98 150 L86 150 Z M116 122 L102 150 L114 150 Z"
                 />
-                <circle cx="96" cy="172" r="1.8" className="dp-button" />
-                <circle cx="96" cy="184" r="1.8" className="dp-button" />
+                <circle cx="94" cy="172" r="2.2" className="dp-button" />
+                <circle cx="94" cy="186" r="2.2" className="dp-button" />
               </g>
             )}
             {hasBadge && (
               <g className="dp-badge">
-                <rect x="112" y="152" width="26" height="12" rx="3" />
-                <text x="125" y="160.5" textAnchor="middle">
+                <rect x="82" y="139" width="26" height="10" rx="5" />
+                <text x="95" y="146.1" textAnchor="middle">
                   Dr. Paw
                 </text>
               </g>
             )}
             {/* feet */}
-            <ellipse cx="80" cy="198" rx="15" ry="8" className="dp-fur" />
-            <ellipse cx="120" cy="198" rx="15" ry="8" className="dp-fur" />
-            <path className="dp-toe" d="M76 196 v4 M84 196 v4 M116 196 v4 M124 196 v4" />
+            <rect x="64" y="193" width="30" height="15" rx="7.5" className="dp-fur dp-foot" />
+            <rect x="106" y="193" width="30" height="15" rx="7.5" className="dp-fur dp-foot" />
           </g>
 
           {/* stethoscope */}
           <g className={`dp-steth ${golden ? 'is-golden' : ''}`}>
-            <path d="M78 126 Q74 150 90 160 Q100 166 104 156" className="dp-steth-tube" />
-            <path d="M122 126 Q128 146 116 152" className="dp-steth-tube" />
-            <circle cx="104" cy="158" r="6" className="dp-steth-head" />
-            <circle cx="104" cy="158" r="2.5" className="dp-steth-inner" />
+            <path d="M80 127 Q74 152 92 160 Q101 164 104 157" className="dp-steth-tube" />
+            <path d="M120 127 Q128 147 116 153" className="dp-steth-tube" />
+            <circle cx="104" cy="159" r="7" className="dp-steth-head" />
+            <circle cx="104" cy="159" r="2.8" className="dp-steth-inner" />
           </g>
 
-          {/* head */}
+          {/* head: rounded square, rounded-triangle ears */}
           <g className="dp-head">
             <g className="dp-ear-l">
-              <path d="M54 76 L60 26 L94 56 Z" className="dp-fur" />
-              <path d="M61 66 L64 40 L84 58 Z" className="dp-ear-in" />
+              <path d="M58 76 L63 32 L94 58 Z" className="dp-fur dp-round" />
+              <path d="M66 64 L68 46 L83 58 Z" className="dp-ear-in dp-round-sm" />
             </g>
             <g className="dp-ear-r">
-              <path d="M146 76 L140 26 L106 56 Z" className="dp-fur" />
-              <path d="M139 66 L136 40 L116 58 Z" className="dp-ear-in" />
+              <path d="M142 76 L137 32 L106 58 Z" className="dp-fur dp-round" />
+              <path d="M134 64 L132 46 L117 58 Z" className="dp-ear-in dp-round-sm" />
             </g>
-            <ellipse cx="100" cy="90" rx="54" ry="44" className="dp-fur" />
-            <path
-              d="M58 104 Q48 112 52 120 Q62 118 66 112 Z M142 104 Q152 112 148 120 Q138 118 134 112 Z"
-              className="dp-fur"
-            />
-            <path className="dp-stripe" d="M100 48 v12 M88 50 l3 10 M112 50 l-3 10" />
-            <ellipse cx="100" cy="108" rx="18" ry="12" className="dp-muzzle" />
-            <ellipse cx="70" cy="106" rx="8" ry="5" className="dp-blush" />
-            <ellipse cx="130" cy="106" rx="8" ry="5" className="dp-blush" />
+            <rect x="44" y="48" width="112" height="88" rx="40" className="dp-fur" />
+            <rect x="96.5" y="51" width="7" height="13" rx="3.5" className="dp-stripe" />
+            <rect x="84" y="54" width="6" height="10" rx="3" className="dp-stripe" />
+            <rect x="110" y="54" width="6" height="10" rx="3" className="dp-stripe" />
+            <circle cx="92" cy="111" r="10" className="dp-muzzle" />
+            <circle cx="108" cy="111" r="10" className="dp-muzzle" />
+            <circle cx="66" cy="108" r="6.5" className="dp-blush" />
+            <circle cx="134" cy="108" r="6.5" className="dp-blush" />
             <g className="dp-eyes">
               <Eye cx={78} kind={face.eyes} mirror={false} />
               <Eye cx={122} kind={face.eyes} mirror={true} />
             </g>
-            <path d="M96 100 L104 100 L100 105 Z" className="dp-nose" />
+            <path d="M96 101 L104 101 L100 105.5 Z" className="dp-nose dp-round-sm" />
             <MouthShape kind={face.mouth} />
-            <path
-              className="dp-whisker"
-              d="M74 104 L48 100 M74 109 L48 112 M126 104 L152 100 M126 109 L152 112"
-            />
             {hasGlasses && (
               <g className="dp-glasses">
-                <circle cx="78" cy="90" r="13" />
-                <circle cx="122" cy="90" r="13" />
-                <path d="M91 89 Q100 84 109 89" />
+                <rect x="64" y="78" width="28" height="24" rx="9" />
+                <rect x="108" y="78" width="28" height="24" rx="9" />
+                <path d="M92 88 Q100 84 108 88" />
               </g>
             )}
             {hasMirror && (
               <g className="dp-mirror">
-                <path d="M50 70 Q100 52 150 70" />
-                <circle cx="100" cy="58" r="10" />
-                <circle cx="100" cy="58" r="3" className="dp-mirror-hole" />
+                <path d="M48 72 Q100 54 152 72" />
+                <circle cx="100" cy="59" r="10" />
+                <circle cx="100" cy="59" r="3" className="dp-mirror-hole" />
               </g>
             )}
             {hasCap && (
               <g className="dp-cap">
-                <path d="M54 66 Q58 34 100 32 Q142 34 146 66 Q100 54 54 66 Z" />
-                <path d="M146 64 Q158 70 156 82 M146 64 Q160 64 164 74" className="dp-cap-tie" />
+                <path d="M48 70 Q50 34 100 32 Q150 34 152 70 Q100 58 48 70 Z" />
+                <path d="M150 66 Q160 72 158 84 M150 66 Q163 66 166 76" className="dp-cap-tie" />
               </g>
             )}
           </g>
-          {/* arms */}
+          {/* arms: capsules with round paws */}
           <g className="dp-arm-l">
-            <ellipse
-              cx="66"
-              cy="172"
+            <rect
+              x="55"
+              y="155"
+              width="22"
+              height="34"
               rx="11"
-              ry="16"
               className={hasCoat ? 'dp-sleeve' : 'dp-fur'}
             />
-            <ellipse cx="68" cy="186" rx="10" ry="8" className="dp-fur" />
+            <circle cx="67" cy="188" r="10" className="dp-fur dp-paw" />
           </g>
           <g className="dp-arm-r">
-            <ellipse
-              cx="134"
-              cy="172"
+            <rect
+              x="123"
+              y="155"
+              width="22"
+              height="34"
               rx="11"
-              ry="16"
               className={hasCoat ? 'dp-sleeve' : 'dp-fur'}
             />
-            <ellipse cx="132" cy="186" rx="10" ry="8" className="dp-fur" />
+            <circle cx="133" cy="188" r="10" className="dp-fur dp-paw" />
             <g className="dp-hammer">
-              <path d="M132 186 L150 150" className="dp-hammer-handle" />
-              <path d="M142 146 L158 154 L152 140 Z" className="dp-hammer-head" />
+              <path d="M133 186 L150 150" className="dp-hammer-handle" />
+              <path d="M142 146 L158 154 L152 140 Z" className="dp-hammer-head dp-round-sm" />
             </g>
           </g>
         </g>

@@ -1,14 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
-  <rect width="256" height="256" rx="56" fill="#121010"/>
-  <g transform="translate(128 140) scale(1.473939393939394) translate(-6 -8)">
-    <g fill="#B3232B">
-  <ellipse cx="-30" cy="-34" rx="9" ry="12" transform="rotate(-25 -30 -34)"/>
-  <ellipse cx="-11" cy="-48" rx="9" ry="12" transform="rotate(-8 -11 -48)"/>
-  <ellipse cx="11" cy="-48" rx="9" ry="12" transform="rotate(8 11 -48)"/>
-  <ellipse cx="30" cy="-34" rx="9" ry="12" transform="rotate(25 30 -34)"/>
-  <path d="M0 26 C-30 6 -36 -12 -24 -20 C-14 -26 -4 -20 0 -12 C4 -20 14 -26 24 -20 C36 -12 30 6 0 26 Z"/></g>
-    <g fill="none" stroke="#C7C7C7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M-44 -6 C-50 26 -22 46 6 44 C22 43 30 38 34 32"/><circle cx="-44" cy="-10" r="5"/>
-    </g>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E5484D"/><stop offset="1" stop-color="#8F1720"/>
+    </linearGradient>
+    <radialGradient id="h" cx="0.25" cy="0.1" r="0.8">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" rx="64" fill="url(#g)"/>
+  <rect width="256" height="256" rx="64" fill="url(#h)"/>
+  <g transform="translate(128 140) scale(1.5515151515151517) translate(-6 -8)">
+    <g fill="#FFFFFF"><circle cx="-32" cy="-28" r="10"/><circle cx="-12" cy="-45" r="10.5"/><circle cx="12" cy="-45" r="10.5"/><circle cx="32" cy="-28" r="10"/><path d="M-16 9 L0 -13 L16 9 Z" stroke="#FFFFFF" stroke-width="24" stroke-linejoin="round"/></g>
+    <path d="M-46 -6 C-52 24 -26 44 2 42 C18 41 28 36 32 30" fill="none" stroke="rgba(255,255,255,0.72)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="-46" cy="-11" r="5.5" fill="rgba(255,255,255,0.72)"/>
   </g>
 </svg>
