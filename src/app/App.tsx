@@ -1,8 +1,7 @@
-import { lazy, useCallback, useEffect, useRef, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react';
 import { HashRouter, Route, Routes, useLocation, useNavigate } from 'react-router';
 import { domMax, LazyMotion, MotionConfig } from 'motion/react';
 import HomeScreen from '../features/home/HomeScreen';
-import ReviewScreen from '../features/review/ReviewScreen';
 import DecksScreen from '../features/decks/DecksScreen';
 import { Splash } from '../features/splash/Splash';
 import { DEFAULT_DECK_ID, loadDeck } from '../content/loader';
@@ -20,12 +19,34 @@ const StatsScreen = lazy(() => import('../features/stats/StatsScreen'));
 const SettingsScreen = lazy(() => import('../features/settings/SettingsScreen'));
 const LabScreen = lazy(() => import('../features/lab/LabScreen'));
 const WelcomeScreen = lazy(() => import('../features/welcome/WelcomeScreen'));
+const loadReview = () => import('../features/review/ReviewScreen');
+const ReviewScreen = lazy(loadReview);
+// The review screen is the next thing most people open: fetch it once the app is idle.
+if (typeof window !== 'undefined') {
+  const prefetch = () => void loadReview();
+  if ('requestIdleCallback' in window) window.requestIdleCallback(prefetch, { timeout: 3000 });
+  else setTimeout(prefetch, 1500);
+}
 
 export function AppRoutes() {
   return (
     <Routes>
-      <Route path="welcome" element={<WelcomeScreen />} />
-      <Route path="review" element={<ReviewScreen />} />
+      <Route
+        path="welcome"
+        element={
+          <Suspense fallback={<div className="screen-fallback" aria-busy="true" />}>
+            <WelcomeScreen />
+          </Suspense>
+        }
+      />
+      <Route
+        path="review"
+        element={
+          <Suspense fallback={<div className="screen-fallback" aria-busy="true" />}>
+            <ReviewScreen />
+          </Suspense>
+        }
+      />
       <Route element={<AppLayout />}>
         <Route index element={<HomeScreen />} />
         <Route path="decks" element={<DecksScreen />} />
