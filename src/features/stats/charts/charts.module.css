@@ -189,7 +189,7 @@
 }
 .cell[data-active] {
   box-shadow:
-    0 0 0 2px var(--surface),
+    0 0 0 2px var(--surface-solid),
     0 0 0 3.5px var(--text);
 }
 .heatLegend {

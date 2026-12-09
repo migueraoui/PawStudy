@@ -5,7 +5,7 @@
   max-inline-size: var(--content-max);
   margin: 0 auto;
   padding-block: calc(var(--space-4) + var(--safe-top))
-    calc(var(--tabbar-h) + var(--safe-bottom) + var(--space-6));
+    calc(var(--tabbar-h) + 12px + var(--space-3) + var(--safe-bottom) + var(--space-5));
   padding-inline: calc(var(--space-4) + var(--safe-left)) calc(var(--space-4) + var(--safe-right));
 }
 

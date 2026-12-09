@@ -28,8 +28,8 @@ export default defineConfig({
         scope: BASE,
         display: 'standalone',
         orientation: 'portrait',
-        background_color: '#121010',
-        theme_color: '#121010',
+        background_color: '#0f0b0c',
+        theme_color: '#0f0b0c',
         categories: ['education', 'medical'],
         icons: [
           { src: 'icons/pwa-192.png', sizes: '192x192', type: 'image/png' },

@@ -26,6 +26,17 @@ body {
   overscroll-behavior-y: none;
 }
 
+/* the signature mesh sits fixed behind every screen; glass layers float over it */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: var(--bg);
+  background-image: var(--signature-bg);
+  pointer-events: none;
+}
+
 h1,
 h2,
 h3 {
@@ -72,6 +83,5 @@ a {
 /* blank, theme-coloured placeholder while a full-screen route loads */
 .screen-fallback {
   min-block-size: 100dvh;
-  background: var(--bg);
-  background-image: var(--signature-bg);
+  background: transparent;
 }
