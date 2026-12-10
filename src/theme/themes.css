@@ -36,6 +36,7 @@
   --focus: var(--primary-fg);
   --paw: var(--primary);
   --paw-bean: var(--silver);
+  --tap-paw: #ffffff;
   --xp-fill: linear-gradient(90deg, var(--primary), var(--primary-fg));
   --xp-track: var(--surface-2);
 
@@ -100,6 +101,7 @@
   --focus: var(--primary);
   --paw: var(--primary-decor);
   --paw-bean: var(--accent);
+  --tap-paw: #000000;
   --xp-fill: linear-gradient(90deg, var(--accent), #f0c95a);
   --xp-track: var(--accent-soft);
 

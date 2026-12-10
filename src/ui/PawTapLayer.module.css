@@ -15,14 +15,10 @@
   pointer-events: none;
 }
 
-.paw :global(.pad) ellipse {
-  fill: var(--paw-bean, var(--paw));
-}
-.paw :global(.pad) path {
-  fill: var(--paw);
-}
-.paw[data-small='true'] :global(.pad) ellipse {
-  fill: var(--paw);
+/* one flat colour: black on the light theme, white on the dark one */
+.paw :global(.pad) {
+  fill: var(--tap-paw);
+  stroke: var(--tap-paw);
 }
 
 /* the layer positions with physical left/top; keep LTR maths in RTL too */
