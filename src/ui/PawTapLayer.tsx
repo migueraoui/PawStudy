@@ -1,18 +1,17 @@
 import { useEffect, useRef } from 'react';
 import { prefersReducedMotion } from '../lib/motionPrefs';
+import { PAD, PAD_ROUND, TOES } from '../brand/logoShapes';
 import styles from './PawTapLayer.module.css';
 
 const POOL_SIZE = 8;
 const TRAIL_STEP = 40;
 
+// Simple one-colour paw: four round toes and a rounded pad (same shapes as the logo).
 const PAW_SVG = `
-<svg viewBox="-40 -56 80 86" width="34" height="36" aria-hidden="true">
-  <g class="${'pad'}">
-    <ellipse cx="-26" cy="-26" rx="8" ry="10.5" transform="rotate(-25 -26 -26)"/>
-    <ellipse cx="-9" cy="-40" rx="8" ry="10.5" transform="rotate(-8 -9 -40)"/>
-    <ellipse cx="9" cy="-40" rx="8" ry="10.5" transform="rotate(8 9 -40)"/>
-    <ellipse cx="26" cy="-26" rx="8" ry="10.5" transform="rotate(25 26 -26)"/>
-    <path d="M0 24 C-28 6 -32 -10 -21 -17 C-12 -22 -4 -17 0 -10 C4 -17 12 -22 21 -17 C32 -10 28 6 0 24 Z"/>
+<svg viewBox="-44 -58 88 82" width="34" height="32" aria-hidden="true">
+  <g class="pad">
+    ${TOES.map(([cx, cy, r]) => `<circle cx="${cx}" cy="${cy}" r="${r}"/>`).join('')}
+    <path d="${PAD}" stroke-width="${PAD_ROUND}" stroke-linejoin="round"/>
   </g>
 </svg>`;
 
