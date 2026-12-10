@@ -14,8 +14,8 @@ interface SplashProps {
   onDone: () => void;
 }
 
-const FIRST_MS = 2800;
-const LATER_MS = 1150;
+const FIRST_MS = 3900;
+const LATER_MS = 2500;
 
 /**
  * Launch animation: paws walk across, the last one becomes the logo, the
@@ -46,7 +46,7 @@ export function Splash({ firstLaunch, progress, ready, onDone }: SplashProps) {
     return () => window.clearTimeout(timer);
   }, [minElapsed, ready, onDone, reduced]);
 
-  const paws = firstLaunch ? 5 : 2;
+  const paws = firstLaunch ? 5 : 4;
   const letters = t.app.name.split('');
 
   return (

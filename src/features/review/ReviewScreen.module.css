@@ -210,12 +210,29 @@
 .faceBack {
   transform: rotateY(180deg);
 }
+/*
+ * iOS Safari ignores backface-visibility on scrolling faces, so the turned-away
+ * face would show through the glass mirrored. Hide it outright at mid-flip
+ * (visibility switches as the card passes edge-on, in both directions).
+ */
+.flipper .face {
+  /* the flip easing passes 90° at ~21 % of its duration */
+  transition: visibility 0s linear calc(var(--dur-slow) * 0.21);
+}
+.flipper .faceBack,
+.flipper[data-flipped='true'] .faceFront {
+  visibility: hidden;
+}
+.flipper[data-flipped='true'] .faceBack {
+  visibility: visible;
+}
 /* reduced motion: cross-fade instead of 3D flip */
 .flipper[data-reduced='true'],
 .flipper[data-reduced='true'][data-flipped='true'] {
   transform: none;
 }
 .flipper[data-reduced='true'] .face {
+  visibility: visible; /* no rotation here: the cross-fade alone hides a face */
   transition: opacity 150ms linear;
 }
 .flipper[data-reduced='true'] .faceBack {
