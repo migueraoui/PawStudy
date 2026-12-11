@@ -33,7 +33,11 @@ test('the name is used across the app', async ({ page }) => {
   await page.getByRole('button', { name: /Modifier mon prénom/ }).click();
   await page.getByLabel('Ton prénom').fill('Dr Ilhem');
   await page.getByRole('button', { name: 'Continuer' }).click();
-  await page.goto('./');
+  await expect(page.getByText('Dr Ilhem', { exact: true })).toBeVisible(); // saved
+  await page.getByRole('link', { name: 'Accueil' }).click();
+  await expect(page.getByText(/(Bonjour|Bonsoir) Dr Ilhem/)).toBeVisible();
+  // and it survives a reload
+  await page.reload();
   await expect(page.getByText(/(Bonjour|Bonsoir) Dr Ilhem/)).toBeVisible();
 });
 
