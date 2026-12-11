@@ -3,6 +3,8 @@ import { Link, Navigate, useNavigate, useSearchParams } from 'react-router';
 import { AnimatePresence } from 'motion/react';
 import type { Grade } from 'ts-fsrs';
 import { useSettings } from '../../app/settingsContext';
+import { findDeckEntry } from '../../content/loader';
+import { useCatalog } from '../../content/useContent';
 import { fmt, t } from '../../i18n';
 import { haptic } from '../../lib/haptics';
 import { prefersReducedMotion } from '../../lib/motionPrefs';
@@ -76,6 +78,7 @@ function ReviewSession() {
   const reduced = settings.reduceMotion || prefersReducedMotion();
   const mascotAnimated = settings.mascotAnimated && !reduced;
   const name = useProfileName();
+  const catalogEntry = findDeckEntry(useCatalog(), config.deckId);
   // Intro before the first question (skipped with reduced motion)
   const [introDone, setIntroDone] = useState(false);
   const endIntro = useCallback(() => setIntroDone(true), []);
@@ -303,7 +306,9 @@ function ReviewSession() {
   const sectionTitle = config.section
     ? s.deck?.sections.find((x) => x.id === config.section)?.title
     : s.deck?.title;
-  const itemSection = item ? s.deck?.sections.find((x) => x.id === item.section)?.title : null;
+  // header: the module as title, the course (deck) as subtitle
+  const moduleTitle = catalogEntry?.module.title ?? t.review.title;
+  const courseTitle = catalogEntry?.deck.title ?? s.deck?.title;
 
   return (
     <div className={styles.review} data-mode={config.mode}>
@@ -312,7 +317,10 @@ function ReviewSession() {
           <Link to="/" className={styles.iconBtn} aria-label={t.review.close}>
             ✕
           </Link>
-          <span className={styles.chip}>{itemSection ?? sectionTitle ?? t.review.title}</span>
+          <div className={styles.heading}>
+            <p className={styles.moduleTitle}>{moduleTitle}</p>
+            {courseTitle && <p className={styles.courseTitle}>{courseTitle}</p>}
+          </div>
           <span
             className={styles.counts}
             aria-label={fmt(t.review.countsLabel, {
