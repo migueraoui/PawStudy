@@ -1,4 +1,4 @@
-import { DATE_FIELDS, revive } from '../db/backup';
+import { DATE_FIELDS, revive } from '../db/revive';
 import { db as defaultDb, type PawDb } from '../db/db';
 import { DEFAULT_PROFILE } from '../db/defaults';
 import { getProfile } from '../db/profile';
@@ -23,7 +23,7 @@ import {
  *   users/{uid}/days/{date}   → that day's review history
  *
  * A sync reads 1 document, plus only the days whose stamp differs, and writes
- * only what changed. Nothing is ever deleted except by replaceRemote().
+ * only what changed. Nothing is ever deleted.
  */
 
 type Json = Record<string, unknown>;
@@ -41,8 +41,8 @@ export interface RemoteMain {
 export interface RemoteStore {
   getMain(): Promise<RemoteMain | null>;
   getDay(day: string): Promise<Json[]>;
-  /** Write the main document and the given days (and delete `deleteDays`), atomically where possible. */
-  write(main: RemoteMain, days: Record<string, Json[]>, deleteDays?: string[]): Promise<void>;
+  /** Write the given days, then the main document. */
+  write(main: RemoteMain, days: Record<string, Json[]>): Promise<void>;
 }
 
 export interface SyncResult {
@@ -152,10 +152,18 @@ export async function syncOnce(store: RemoteStore, db: PawDb = defaultDb): Promi
     }
   }
 
-  // ── settings: a fresh install takes the cloud's ──
-  const freshDevice =
-    !local.settings.hasSeenWelcome || (local.progress.length === 0 && local.revlog.length === 0);
-  const adoptedSettings = !!remote?.settings && freshDevice;
+  // ── settings: the most recently changed copy wins. Never-changed defaults
+  //    (settingsAt 0) never replace a choice, e.g. the theme picked at first launch.
+  //    Accounts saved before settingsAt existed are restored onto a new phone. ──
+  const localAt = local.settings.settingsAt ?? 0;
+  const remoteAt = remote?.settings?.settingsAt ?? 0;
+  const adoptedSettings =
+    !!remote?.settings &&
+    (remoteAt > localAt ||
+      (remoteAt === 0 &&
+        localAt === 0 &&
+        !!remote.settings.hasSeenWelcome &&
+        !local.settings.hasSeenWelcome));
 
   // ── apply on this device (re-checked inside the transaction: the student may
   //    have answered a card while we were talking to the cloud) ──
@@ -179,7 +187,14 @@ export async function syncOnce(store: RemoteStore, db: PawDb = defaultDb): Promi
       await db.profile.put(mergeProfile(cur, { ...DEFAULT_PROFILE, ...remote.profile }));
     }
     if (adoptedSettings && remote?.settings) {
-      await db.settings.put({ ...remote.settings, hasSeenWelcome: true, key: 'app' });
+      const mine = await getSettings(db);
+      if ((mine.settingsAt ?? 0) <= remoteAt)
+        await db.settings.put({
+          ...mine,
+          ...remote.settings,
+          hasSeenWelcome: mine.hasSeenWelcome || !!remote.settings.hasSeenWelcome,
+          key: 'app',
+        });
     }
   });
   if (adoptedSettings) mirrorToLocalStorage(await getSettings(db));
@@ -189,19 +204,4 @@ export async function syncOnce(store: RemoteStore, db: PawDb = defaultDb): Promi
   const pushed = !sameMain(main, remote) || Object.keys(pushDays).length > 0;
   if (pushed) await store.write(main, pushDays);
   return { pulledCards, pulledReviews, pushed, adoptedSettings };
-}
-
-/** Make the cloud an exact copy of this device (after « Réinitialiser » or an import). */
-export async function replaceRemote(store: RemoteStore, db: PawDb = defaultDb): Promise<void> {
-  const remote = await store.getMain();
-  const local = await readLocal(db);
-  const grouped = groupByDay(local.revlog);
-  const days: Record<string, string> = {};
-  const pushDays: Record<string, Json[]> = {};
-  for (const [day, rows] of grouped) {
-    days[day] = dayStamp(rows);
-    pushDays[day] = rows.map(serializeRevlog);
-  }
-  const deleteDays = Object.keys(remote?.days ?? {}).filter((d) => !grouped.has(d));
-  await store.write(buildMain(local, days), pushDays, deleteDays);
 }

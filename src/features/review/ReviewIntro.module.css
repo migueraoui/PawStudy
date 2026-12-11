@@ -1,0 +1,196 @@
+.intro {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  padding: var(--space-6) var(--space-4);
+  background-color: var(--bg);
+  background-image: var(--signature-bg);
+  animation: in-fade 0.35s ease-out both;
+  text-align: center;
+}
+.intro[data-phase='out'] {
+  animation: out-fade 0.45s ease-in both;
+}
+
+.cat {
+  animation: cat-drop 0.6s cubic-bezier(0.2, 1.4, 0.4, 1) both;
+}
+
+/* three cards: stack → fan → shuffle → fly up */
+.cards {
+  position: relative;
+  inline-size: 120px;
+  block-size: 150px;
+  margin-block: var(--space-2);
+}
+.card {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 18px;
+  background: var(--surface-solid);
+  border: 1.5px solid var(--glass-edge);
+  box-shadow: var(--glass-shadow);
+  transform-origin: 50% 90%;
+}
+.card[data-i='0'] {
+  background: var(--primary-soft);
+  animation: fan-left 1.6s cubic-bezier(0.3, 0, 0.2, 1) 0.15s both;
+}
+.card[data-i='1'] {
+  background: var(--chip-bg);
+  animation: fan-right 1.6s cubic-bezier(0.3, 0, 0.2, 1) 0.15s both;
+}
+.card[data-i='2'] {
+  animation: shuffle 1.6s cubic-bezier(0.3, 0, 0.2, 1) 0.15s both;
+}
+.cardPaw {
+  font-size: 2.4rem;
+}
+.intro[data-phase='out'] .cards {
+  animation: fly-up 0.45s cubic-bezier(0.5, 0, 0.8, 0.4) both;
+}
+
+.say {
+  margin: 0;
+  min-block-size: 2.6rem;
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 2rem;
+  line-height: 1.2;
+}
+.sayText {
+  display: inline-block;
+  animation: pop 0.45s cubic-bezier(0.2, 1.6, 0.4, 1) both;
+}
+.intro[data-phase='go'] .sayText,
+.intro[data-phase='out'] .sayText {
+  color: var(--primary-fg);
+}
+
+.deck {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 0;
+  animation: in-up 0.5s ease-out 0.25s both;
+}
+.deck strong {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+}
+.deck span {
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+}
+.skip {
+  position: absolute;
+  inset-block-end: calc(var(--space-6) + env(safe-area-inset-bottom));
+  margin: 0;
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+  animation: in-fade 0.4s ease-out 0.8s both;
+}
+
+@keyframes in-fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes out-fade {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes in-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+@keyframes cat-drop {
+  from {
+    opacity: 0;
+    transform: translateY(-40px) scale(0.7);
+  }
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+}
+@keyframes fan-left {
+  0% {
+    opacity: 0;
+    transform: translateY(30px) scale(0.8);
+  }
+  20% {
+    opacity: 1;
+    transform: none;
+  }
+  45% {
+    transform: translateX(-46px) rotate(-14deg);
+  }
+  65% {
+    transform: translateX(-46px) rotate(-14deg);
+  }
+  85%,
+  100% {
+    transform: translateX(-6px) rotate(-5deg);
+  }
+}
+@keyframes fan-right {
+  0% {
+    opacity: 0;
+    transform: translateY(30px) scale(0.8);
+  }
+  20% {
+    opacity: 1;
+    transform: none;
+  }
+  45% {
+    transform: translateX(46px) rotate(14deg);
+  }
+  65% {
+    transform: translateX(46px) rotate(14deg);
+  }
+  85%,
+  100% {
+    transform: translateX(6px) rotate(5deg);
+  }
+}
+@keyframes shuffle {
+  0% {
+    opacity: 0;
+    transform: translateY(30px) scale(0.8);
+  }
+  20% {
+    opacity: 1;
+    transform: none;
+  }
+  45% {
+    transform: translateY(-8px);
+  }
+  60% {
+    transform: translateY(-70px) rotate(8deg) scale(1.05);
+  }
+  80% {
+    transform: translateY(-4px) rotate(-2deg) scale(1.08);
+  }
+  100% {
+    transform: scale(1.08);
+  }
+}
+@keyframes fly-up {
+  to {
+    opacity: 0;
+    transform: translateY(-60px) scale(1.2);
+  }
+}

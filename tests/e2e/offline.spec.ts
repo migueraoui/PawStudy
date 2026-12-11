@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { onboard } from './helpers';
+import { onboard, startReview } from './helpers';
 
 test('works offline once installed', async ({ page, context }) => {
   await onboard(page);
@@ -12,6 +12,6 @@ test('works offline once installed', async ({ page, context }) => {
   await context.setOffline(true);
   await page.reload();
   await expect(page.getByRole('link', { name: 'Réviser maintenant' })).toBeVisible();
-  await page.getByRole('link', { name: 'Réviser maintenant' }).click();
+  await startReview(page);
   await expect(page.getByRole('button', { name: /Afficher la réponse|Valider/ })).toBeVisible();
 });

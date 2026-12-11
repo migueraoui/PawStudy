@@ -150,14 +150,11 @@ export default function HomeScreen() {
       </div>
 
       {nothingDue ? (
-        <Link
-          to={`/review?deck=${DEFAULT_DECK_ID}&mode=cram`}
-          className={`${styles.cta} ${styles.ctaSecondary}`}
-        >
+        <Link to="/study?mode=cram" className={`${styles.cta} ${styles.ctaSecondary}`}>
           {t.home.cram}
         </Link>
       ) : (
-        <Link to={`/review?deck=${DEFAULT_DECK_ID}`} className={styles.cta}>
+        <Link to="/study" className={styles.cta}>
           {t.home.reviewNow}
         </Link>
       )}

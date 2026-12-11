@@ -18,8 +18,6 @@ const offlineCloud: CloudApi = {
   syncError: null,
   signInGoogle: async () => undefined,
   signOut: async () => undefined,
-  syncNow: async () => undefined,
-  replaceRemote: async () => undefined,
 };
 
 function renderAt(path: string) {

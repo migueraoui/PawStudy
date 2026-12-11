@@ -6,7 +6,7 @@ import { clearLocalProgress } from '../db/profile';
 import { CloudContext, OFFLINE, UNSAVED, type CloudApi, type CloudStatus } from './cloudContext';
 import { cloudErrorText } from './errors';
 import type { CloudUser } from './firebase';
-import { replaceRemote, syncOnce, type RemoteStore } from './sync';
+import { syncOnce, type RemoteStore } from './sync';
 
 type Backend = typeof import('./firebase');
 
@@ -225,18 +225,6 @@ export function CloudProvider({ children }: { children: ReactNode }) {
         lastPrint.current = '';
         setLastSyncAt(null);
         setSyncError(null);
-      },
-      syncNow: async () => {
-        await runSync();
-      },
-      replaceRemote: async () => {
-        if (!store.current) return;
-        try {
-          await replaceRemote(store.current);
-          lastPrint.current = await fingerprint();
-        } catch (e) {
-          throw friendly(e);
-        }
       },
     };
   }, [status, user, restoring, syncing, lastSyncAt, syncCount, syncError, load, runSync]);

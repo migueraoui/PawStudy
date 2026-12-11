@@ -98,6 +98,40 @@
   display: flex;
   align-items: flex-end;
   gap: var(--space-2);
+  transform-origin: 50% 100%;
+  transition: transform 0.4s cubic-bezier(0.3, 1.4, 0.5, 1);
+}
+/* Dr. Paw steps forward while he reacts to an answer, so it is hard to miss */
+.mascotGroup[data-reacting] {
+  transform: scale(1.18);
+}
+/* reaction bubble: tinted with the rating colour, pops in */
+.bubble.reactBubble {
+  font-weight: 800;
+  border-width: 2px;
+  border-color: var(--react, var(--border-strong));
+  animation: react-pop 0.4s cubic-bezier(0.2, 1.6, 0.4, 1) both;
+}
+.bubble.reactBubble::before {
+  border-color: var(--react, var(--border-strong));
+}
+.reactBubble[data-rating='again'] {
+  --react: var(--again);
+}
+.reactBubble[data-rating='hard'] {
+  --react: var(--hard);
+}
+.reactBubble[data-rating='good'] {
+  --react: var(--good);
+}
+.reactBubble[data-rating='easy'] {
+  --react: var(--easy);
+}
+@keyframes react-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.6) translateX(-12px);
+  }
 }
 
 /* Dr. Paw's speech bubble, right of him, never over the card */

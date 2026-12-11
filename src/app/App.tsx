@@ -22,6 +22,7 @@ const BrowseScreen = lazy(() => import('../features/decks/BrowseScreen'));
 const StatsScreen = lazy(() => import('../features/stats/StatsScreen'));
 const SettingsScreen = lazy(() => import('../features/settings/SettingsScreen'));
 const LabScreen = lazy(() => import('../features/lab/LabScreen'));
+const ReviewPicker = lazy(() => import('../features/review/ReviewPicker'));
 const WelcomeScreen = lazy(() => import('../features/welcome/WelcomeScreen'));
 const LoginScreen = lazy(() => import('../features/login/LoginScreen'));
 const RestoringScreen = lazy(() =>
@@ -49,6 +50,7 @@ export function AppRoutes() {
       />
       <Route element={<AppLayout />}>
         <Route index element={<HomeScreen />} />
+        <Route path="study" element={<ReviewPicker />} />
         <Route path="decks" element={<DecksScreen />} />
         <Route path="decks/:deckId" element={<DeckScreen />} />
         <Route path="decks/:deckId/browse" element={<BrowseScreen />} />

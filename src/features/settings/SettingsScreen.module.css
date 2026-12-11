@@ -301,18 +301,6 @@
   font-size: 1.6rem;
   color: var(--text-muted);
 }
-.buttons {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: var(--space-2);
-}
-.dangerRow {
-  border-color: color-mix(in srgb, var(--again) 50%, var(--border));
-}
-.dangerBtn {
-  background: var(--again);
-  color: var(--on-rating);
-}
 .row:has(.stepper) {
   gap: var(--space-2);
   padding-inline-end: var(--space-3);

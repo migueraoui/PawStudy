@@ -22,9 +22,6 @@ export interface CloudApi {
    * answers could not be saved (offline): pass `force` to sign out anyway.
    */
   signOut(force?: boolean): Promise<void>;
-  syncNow(): Promise<void>;
-  /** after a reset or an import: make the cloud an exact copy of this phone */
-  replaceRemote(): Promise<void>;
 }
 
 export const OFFLINE = 'offline';

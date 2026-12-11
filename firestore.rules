@@ -1,6 +1,6 @@
 rules_version = '2';
 
-// Deployed by CI on every merge to main (firebase deploy --only firestore:rules).
+// Published by CI on every merge to main (scripts/deploy-rules.ts).
 service cloud.firestore {
   match /databases/{database}/documents {
     // Each signed-in account can read and write only its own data:

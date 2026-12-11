@@ -39,3 +39,16 @@ export async function answerGood(page: Page) {
   // wait for the next card (or the summary) to settle
   await expect(good).toBeHidden();
 }
+
+/** The « C'est parti ! » intro plays before the first question; wait until it has gone. */
+export async function waitForIntro(page: Page) {
+  await expect(page.getByRole('status', { name: 'C’est parti !' })).toBeHidden({ timeout: 6000 });
+}
+
+/** Home → Réviser maintenant → pick the neurology deck → intro → first card. */
+export async function startReview(page: Page) {
+  await page.getByRole('link', { name: 'Réviser maintenant' }).click();
+  await expect(page.getByRole('heading', { name: 'Réviser', exact: true })).toBeVisible();
+  await page.getByRole('link', { name: /examen neurologique/ }).click();
+  await waitForIntro(page);
+}

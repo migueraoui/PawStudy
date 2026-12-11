@@ -56,11 +56,8 @@ export function storeFor(uid: string): RemoteStore {
   return {
     getMain: async () => get().main,
     getDay: async (day) => get().days[day] ?? [],
-    write: async (main, days, deleteDays = []) => {
-      const cur = get();
-      const next = { main, days: { ...cur.days, ...days } };
-      for (const d of deleteDays) delete next.days[d];
-      put(next);
+    write: async (main, days) => {
+      put({ main, days: { ...get().days, ...days } });
     },
   };
 }

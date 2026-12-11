@@ -18,6 +18,8 @@ export interface Settings {
   sound: boolean;
   haptics: boolean;
   hasSeenWelcome: boolean;
+  /** when the student last changed a setting (ms; 0 = never): the newest settings win in sync */
+  settingsAt?: number;
 }
 
 /** Scheduling state of one reviewable item (a basic/QCM card, or one cloze deletion). */
