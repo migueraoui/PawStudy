@@ -68,6 +68,10 @@ export interface ProfileRow {
   totalReviews: number;
   /** study day on which the « queue finished » bonus was last given */
   bonusDay: string | null;
+  /** first name shown across the app (« Bonsoir Ilhem ») */
+  name?: string | null;
+  /** when the name was last changed (ms): the newest name wins when phones sync */
+  nameAt?: number;
 }
 
 export interface SettingsRow extends Settings {

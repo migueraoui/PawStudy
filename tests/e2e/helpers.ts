@@ -1,10 +1,22 @@
 import { expect, type Page } from '@playwright/test';
 
-/** Skip the splash (it has its own test) and finish onboarding with the given theme. */
-export async function onboard(page: Page, theme: 'Nuit Rubis' | 'Douceur Pastel' = 'Nuit Rubis') {
+/** Skip the splash (it has its own test), sign in with (fake) Google and type a name. */
+export async function signIn(page: Page, name = 'Ilhem') {
   await page.addInitScript(() => sessionStorage.setItem('ps.skipSplash', '1'));
   await page.goto('./');
-  await expect(page).toHaveURL(/#\/welcome/);
+  await expect(page.getByRole('heading', { name: 'Bienvenue sur PawStudy' })).toBeVisible();
+  await page.getByRole('button', { name: 'Continuer avec Google' }).click();
+  const input = page.getByLabel('Ton prénom');
+  await expect(input).toBeVisible();
+  await expect(input).toHaveValue('Ilhem'); // prefilled from the Google account
+  await input.fill(name);
+  await page.getByRole('button', { name: 'Continuer' }).click();
+}
+
+/** First launch: sign in, name, theme, tour → home. */
+export async function onboard(page: Page, theme: 'Nuit Rubis' | 'Douceur Pastel' = 'Nuit Rubis') {
+  await signIn(page);
+  await expect(page.getByRole('heading', { name: 'Choisis ton ambiance' })).toBeVisible();
   await page.getByText(theme, { exact: true }).click();
   await page.getByRole('button', { name: /Commencer/ }).click();
   await page.getByRole('button', { name: 'Suivant' }).click();

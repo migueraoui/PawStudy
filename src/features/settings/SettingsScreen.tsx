@@ -3,7 +3,7 @@ import { Link, useNavigate } from 'react-router';
 import { useSettings } from '../../app/settingsContext';
 import { LogoMark } from '../../brand/Logo';
 import { useCloud } from '../../cloud/cloudContext';
-import { AccountPanel } from '../account/AccountPanel';
+import { AccountCard } from '../account/AccountCard';
 import {
   backupFileName,
   BackupError,
@@ -109,7 +109,7 @@ export default function SettingsScreen() {
         <h2 id="account" className={styles.heading}>
           {t.account.heading}
         </h2>
-        <AccountPanel />
+        <AccountCard />
       </section>
 
       <section className={styles.section} aria-labelledby="appearance">

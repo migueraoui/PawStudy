@@ -237,3 +237,24 @@ describe('syncOnce', () => {
     expect(store.days.size).toBe(0);
   });
 });
+
+describe('name', () => {
+  it('keeps the most recently chosen name when phones merge', () => {
+    const a: ProfileRow = { ...DEFAULT_PROFILE, name: 'Ilhem', nameAt: 100 };
+    const b: ProfileRow = { ...DEFAULT_PROFILE, name: 'Dr Ilhem', nameAt: 200 };
+    expect(mergeProfile(a, b).name).toBe('Dr Ilhem');
+    expect(mergeProfile(b, a).name).toBe('Dr Ilhem');
+    expect(mergeProfile(a, DEFAULT_PROFILE).name).toBe('Ilhem');
+  });
+
+  it('travels to a new phone with the rest of the profile', async () => {
+    const store = new FakeStore();
+    const p1 = fresh();
+    await studied(p1, [['a', '2026-12-09T10:00:00Z']], 100);
+    await p1.profile.update('me', { name: 'Ilhem', nameAt: 5 });
+    await syncOnce(store, p1);
+    const p2 = fresh();
+    await syncOnce(store, p2);
+    expect((await getProfile(p2)).name).toBe('Ilhem');
+  });
+});

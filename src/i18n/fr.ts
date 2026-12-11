@@ -53,6 +53,7 @@ export const fr = {
   home: {
     greetingMorning: 'Bonjour',
     greetingEvening: 'Bonsoir',
+    allDoneName: 'Tout est révisé pour aujourd’hui. Bravo {name} ! 🐾',
     today: "Aujourd'hui",
     newCards: 'nouvelles',
     learning: 'en cours',
@@ -108,6 +109,7 @@ export const fr = {
   },
   summary: {
     title: 'Séance terminée !',
+    titleName: 'Séance terminée, {name} !',
     cards: 'cartes',
     accuracy: 'réussite',
     time: 'temps',
@@ -136,6 +138,7 @@ export const fr = {
   },
   levelUp: {
     title: 'Niveau supérieur !',
+    titleName: 'Bravo {name}, niveau supérieur !',
     body: 'Tu es maintenant **{level}**.',
     unlock: 'Nouvelle tenue : {item}',
     items: [
@@ -332,13 +335,29 @@ export const fr = {
     syncError: 'Sauvegarde impossible : {reason}',
     syncNow: 'Sauvegarder maintenant',
     signOut: 'Se déconnecter',
-    signOutNote: 'Ta progression reste aussi sur ce téléphone.',
     signedOut: 'Déconnecté',
     restored: 'Progression récupérée ✓',
-    welcomeLink: 'J’ai déjà un compte',
-    welcomeTitle: 'Retrouve ta progression',
-    welcomeSub: 'Connecte-toi : tes cartes, ton XP et ta série reviennent sur ce téléphone.',
-    welcomeSkip: 'Continuer sans compte',
+    useEmail: 'Continuer avec un e-mail',
+    loginTitle: 'Bienvenue sur PawStudy',
+    loginSub:
+      'Connecte-toi pour réviser avec Dr. Paw. Ta progression est sauvegardée en ligne et te suit sur tous tes appareils.',
+    loginOffline: 'Une connexion internet est nécessaire pour te connecter la première fois.',
+    restoring: 'Récupération de ta progression…',
+    nameTitle: 'Enchanté ! Comment tu t’appelles ?',
+    nameSub: 'Dr. Paw utilisera ton prénom pour te saluer.',
+    nameLabel: 'Ton prénom',
+    nameSave: 'Continuer',
+    nameEdit: 'Modifier mon prénom',
+    nameSaved: 'Prénom enregistré ✓',
+    logoutTitle: 'Se déconnecter ?',
+    logoutBody:
+      'Ta progression est sauvegardée en ligne : elle reviendra quand tu te reconnecteras. Ce téléphone sera vidé.',
+    unsavedTitle: 'Pas encore sauvegardé',
+    unsavedBody:
+      'Tu es hors ligne : tes dernières réponses ne sont pas encore en ligne et seront perdues si tu te déconnectes maintenant.',
+    logoutAnyway: 'Se déconnecter quand même',
+    cancel: 'Annuler',
+    avatarLabel: 'Mon compte',
     resetCloudNote: 'Ta sauvegarde en ligne sera aussi effacée.',
     errors: {
       credentials: 'E-mail ou mot de passe incorrect.',

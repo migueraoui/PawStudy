@@ -1,16 +1,22 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { liveQuery } from 'dexie';
 import { db } from '../db/db';
-import { CloudContext, OFFLINE, type CloudApi, type CloudStatus } from './cloudContext';
+import { clearLocalProgress } from '../db/profile';
+import { CloudContext, OFFLINE, UNSAVED, type CloudApi, type CloudStatus } from './cloudContext';
 import { cloudErrorText } from './errors';
 import type { CloudUser } from './firebase';
 import { replaceRemote, syncOnce, type RemoteStore } from './sync';
 
 type Backend = typeof import('./firebase');
 
-/** set once signed in: Firebase is then loaded at launch to restore the session */
-const FLAG = 'ps.cloud';
+/** The real Firebase, or (end-to-end test build only) an in-browser stand-in. */
+const loadBackend = (): Promise<Backend> =>
+  import.meta.env.VITE_E2E === '1' ? import('./fakeBackend') : import('./firebase');
+
+/** time of the last successful save (ms) */
 const LAST = 'ps.cloudLastSync';
+/** account whose data this phone holds: another account never sees or merges it */
+const UID = 'ps.cloudUid';
 /** wait this long after the last change before saving (answers come in bursts) */
 const DEBOUNCE_MS = 4000;
 
@@ -44,11 +50,15 @@ const fingerprint = async () =>
 /** Wrap a Firebase failure as an Error whose message is ready to show ('' = cancelled). */
 const friendly = (e: unknown) => new Error(cloudErrorText(e));
 
+/**
+ * Account + cloud save. Firebase loads at launch (the app needs an account);
+ * the phone's IndexedDB stays the copy the app reads, so a signed-in student
+ * keeps working offline and is saved when the network comes back.
+ */
 export function CloudProvider({ children }: { children: ReactNode }) {
-  const [status, setStatus] = useState<CloudStatus>(() =>
-    readLS(FLAG) === '1' ? 'loading' : 'off',
-  );
+  const [status, setStatus] = useState<CloudStatus>('loading');
   const [user, setUser] = useState<CloudUser | null>(null);
+  const [restoring, setRestoring] = useState(false);
   const [syncing, setSyncing] = useState(false);
   const [syncCount, setSyncCount] = useState(0);
   const [syncError, setSyncError] = useState<string | null>(null);
@@ -56,79 +66,96 @@ export function CloudProvider({ children }: { children: ReactNode }) {
 
   const backend = useRef<Promise<Backend> | null>(null);
   const store = useRef<RemoteStore | null>(null);
-  const running = useRef(false);
+  const running = useRef<Promise<boolean> | null>(null);
   const again = useRef(false);
   const timer = useRef<number | undefined>(undefined);
   const lastPrint = useRef('');
 
-  const runSync = useCallback(async () => {
-    const s = store.current;
-    if (!s) return;
+  /** Save now (merging both ways). Resolves true when everything is in the cloud. */
+  const runSync = useCallback((): Promise<boolean> => {
     if (running.current) {
       again.current = true;
-      return;
+      return running.current;
     }
-    running.current = true;
+    const s = store.current;
+    if (!s) return Promise.resolve(false);
+    window.clearTimeout(timer.current);
+    timer.current = undefined;
     setSyncing(true);
-    try {
-      do {
-        again.current = false;
-        await syncOnce(s);
-        lastPrint.current = await fingerprint();
-      } while (again.current);
-      const now = Date.now();
-      writeLS(LAST, String(now));
-      setLastSyncAt(now);
-      setSyncCount((c) => c + 1);
-      setSyncError(null);
-    } catch (e) {
-      setSyncError(navigator.onLine === false ? OFFLINE : cloudErrorText(e) || OFFLINE);
-    } finally {
-      running.current = false;
-      setSyncing(false);
-    }
+    const job = (async () => {
+      try {
+        do {
+          again.current = false;
+          await syncOnce(s);
+          lastPrint.current = await fingerprint();
+        } while (again.current);
+        const now = Date.now();
+        writeLS(LAST, String(now));
+        setLastSyncAt(now);
+        setSyncCount((c) => c + 1);
+        setSyncError(null);
+        return true;
+      } catch (e) {
+        setSyncError(navigator.onLine === false ? OFFLINE : cloudErrorText(e) || OFFLINE);
+        return false;
+      } finally {
+        running.current = null;
+        setSyncing(false);
+      }
+    })();
+    running.current = job;
+    return job;
   }, []);
 
   const load = useCallback((): Promise<Backend> => {
     if (!backend.current) {
-      const p = import('./firebase');
+      const p = loadBackend();
       backend.current = p;
       p.then((b) => {
         b.onUser((u) => {
-          setUser(u);
-          setStatus(u ? 'signedIn' : 'signedOut');
-          store.current = u ? b.storeFor(u.uid) : null;
-          if (u) {
-            writeLS(FLAG, '1');
-            void runSync();
-          }
+          void (async () => {
+            if (!u) {
+              store.current = null;
+              setUser(null);
+              setRestoring(false);
+              setStatus('signedOut');
+              return;
+            }
+            const previous = readLS(UID);
+            // another account's progress must never mix with this one
+            if (previous && previous !== u.uid) await clearLocalProgress();
+            const fresh = previous !== u.uid;
+            writeLS(UID, u.uid);
+            store.current = b.storeFor(u.uid);
+            setUser(u);
+            setRestoring(fresh);
+            setStatus('signedIn');
+            await runSync();
+            setRestoring(false);
+          })();
         });
         b.finishRedirect().catch((e: unknown) => {
           const msg = cloudErrorText(e);
           if (msg) setSyncError(msg);
         });
       }).catch(() => {
+        // first launch with no network: the sign-in screen explains it
         backend.current = null;
-        setStatus('signedOut');
         setSyncError(OFFLINE);
+        setStatus('signedOut');
       });
     }
     return backend.current;
   }, [runSync]);
 
-  // Signed in before: restore the session at launch.
   useEffect(() => {
-    if (readLS(FLAG) === '1') void load();
+    void load().catch(() => undefined);
   }, [load]);
 
   // While signed in: save a few seconds after changes, when the app is hidden, and when back online.
   useEffect(() => {
     if (status !== 'signedIn') return;
-    const fire = () => {
-      window.clearTimeout(timer.current);
-      timer.current = undefined;
-      void runSync();
-    };
+    const fire = () => void runSync();
     const sub = liveQuery(fingerprint).subscribe({
       next: (fp) => {
         if (fp === lastPrint.current) return;
@@ -152,7 +179,12 @@ export function CloudProvider({ children }: { children: ReactNode }) {
 
   const api = useMemo<CloudApi>(() => {
     const act = async (fn: (b: Backend) => Promise<void>) => {
-      const b = await load();
+      let b: Backend;
+      try {
+        b = await load();
+      } catch {
+        throw new Error(cloudErrorText({ code: 'auth/network-request-failed' }));
+      }
       try {
         await fn(b);
       } catch (e) {
@@ -162,22 +194,29 @@ export function CloudProvider({ children }: { children: ReactNode }) {
     return {
       status,
       user,
+      restoring,
       syncing,
       lastSyncAt,
       syncCount,
       syncError,
-      enable: () => void load().catch(() => undefined),
       signInGoogle: () => act((b) => b.signInGoogle()),
       signInEmail: (email, pw) => act((b) => b.signInEmail(email.trim(), pw)),
       signUpEmail: (email, pw) => act((b) => b.signUpEmail(email.trim(), pw)),
       resetPassword: (email) => act((b) => b.resetPassword(email.trim())),
-      signOut: () =>
-        act(async (b) => {
-          await b.logOut();
-          store.current = null;
-          writeLS(FLAG, null);
-        }),
-      syncNow: runSync,
+      signOut: async (force = false) => {
+        if (!force && store.current && !(await runSync())) throw new Error(UNSAVED);
+        await act((b) => b.logOut());
+        store.current = null;
+        await clearLocalProgress();
+        writeLS(UID, null);
+        writeLS(LAST, null);
+        lastPrint.current = '';
+        setLastSyncAt(null);
+        setSyncError(null);
+      },
+      syncNow: async () => {
+        await runSync();
+      },
       replaceRemote: async () => {
         if (!store.current) return;
         try {
@@ -188,7 +227,7 @@ export function CloudProvider({ children }: { children: ReactNode }) {
         }
       },
     };
-  }, [status, user, syncing, lastSyncAt, syncCount, syncError, load, runSync]);
+  }, [status, user, restoring, syncing, lastSyncAt, syncCount, syncError, load, runSync]);
 
   return <CloudContext.Provider value={api}>{children}</CloudContext.Provider>;
 }

@@ -1,9 +1,10 @@
 import { Link } from 'react-router';
+import { useProfileName } from '../account/useProfileName';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useSettings } from '../../app/settingsContext';
 import { DEFAULT_DECK_ID } from '../../content/loader';
 import { db } from '../../db/db';
-import { plural, t } from '../../i18n';
+import { fmt, plural, t } from '../../i18n';
 import { addDaysKey, studyDayKey, studyDayStart } from '../../lib/date';
 import { prefersReducedMotion } from '../../lib/motionPrefs';
 import { DrPaw } from '../../mascot/DrPaw';
@@ -22,6 +23,7 @@ function greeting(now = new Date()): string {
 const weekdayFmt = new Intl.DateTimeFormat('fr-FR', { weekday: 'narrow' });
 
 export default function HomeScreen() {
+  const name = useProfileName();
   const { settings } = useSettings();
   const profile = useProfile();
   const counts = useDueCounts(DEFAULT_DECK_ID);
@@ -56,7 +58,8 @@ export default function HomeScreen() {
       <header className={styles.hero}>
         <div className={styles.heroTop}>
           <p className={styles.hello}>
-            {greeting()} <span aria-hidden>👋</span>
+            {greeting()}
+            {name && <span className={styles.helloName}> {name}</span>} <span aria-hidden>👋</span>
           </p>
           <p className={styles.streak} aria-label={plural(streak, t.home.streakLabel)}>
             <span aria-hidden>🔥</span> {streak} {t.home.days}
@@ -70,6 +73,9 @@ export default function HomeScreen() {
               </span>
             )}
           </p>
+          <Link to="/settings" className={styles.avatar} aria-label={t.account.avatarLabel}>
+            {(name[0] ?? '?').toUpperCase()}
+          </Link>
         </div>
         <DrPaw
           state={nothingDue ? 'sleep' : 'idle'}
@@ -117,7 +123,9 @@ export default function HomeScreen() {
             <dd className={styles.review}>{counts?.review ?? '–'}</dd>
           </div>
         </dl>
-        {nothingDue && <p className={styles.note}>{t.home.allDone}</p>}
+        {nothingDue && (
+          <p className={styles.note}>{name ? fmt(t.home.allDoneName, { name }) : t.home.allDone}</p>
+        )}
         <ol className={styles.week} aria-label={t.home.weekLabel}>
           {(week ?? []).map((d) => {
             const [y, m, dd] = d.key.split('-').map(Number);

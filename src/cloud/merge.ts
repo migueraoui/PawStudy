@@ -46,8 +46,12 @@ export function mergeProfile(a: ProfileRow, b: ProfileRow): ProfileRow {
   const lb = b.lastStudyDay ?? '';
   const fromB = lb > la || (lb === la && (b.streak > a.streak || b.freezeTokens > a.freezeTokens));
   const day = fromB ? b : a;
+  // the most recently chosen name wins
+  const named = (b.nameAt ?? 0) > (a.nameAt ?? 0) ? b : a;
   return {
     key: 'me',
+    name: named.name ?? null,
+    nameAt: named.nameAt ?? 0,
     xp,
     level: Math.max(levelForXp(xp), a.level, b.level),
     streak: day.streak,

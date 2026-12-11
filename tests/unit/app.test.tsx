@@ -7,15 +7,15 @@ import { SettingsProvider } from '../../src/app/SettingsProvider';
 import { db } from '../../src/db/db';
 import { CloudContext, type CloudApi } from '../../src/cloud/cloudContext';
 
-/** Signed-out cloud stand-in: unit tests never talk to Firebase. */
+/** Signed-in cloud stand-in: unit tests never talk to Firebase. */
 const offlineCloud: CloudApi = {
-  status: 'signedOut',
-  user: null,
+  status: 'signedIn',
+  user: { uid: 'u1', email: 'ilhem@example.com', name: 'Ilhem' },
+  restoring: false,
   syncing: false,
   lastSyncAt: null,
   syncCount: 0,
   syncError: null,
-  enable: () => undefined,
   signInGoogle: async () => undefined,
   signInEmail: async () => undefined,
   signUpEmail: async () => undefined,
