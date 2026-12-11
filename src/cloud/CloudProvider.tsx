@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { liveQuery } from 'dexie';
+import { refreshContent } from '../content/remote';
 import { db } from '../db/db';
 import { clearLocalProgress } from '../db/profile';
 import { CloudContext, OFFLINE, UNSAVED, type CloudApi, type CloudStatus } from './cloudContext';
@@ -107,6 +108,15 @@ export function CloudProvider({ children }: { children: ReactNode }) {
     return job;
   }, []);
 
+  /** Download new courses and questions, if any (failures keep the current copy). */
+  const updateContent = useCallback(async (b: Backend) => {
+    try {
+      await refreshContent(b.contentSource());
+    } catch (e) {
+      console.warn('[content] not updated', e);
+    }
+  }, []);
+
   const load = useCallback((): Promise<Backend> => {
     if (!backend.current) {
       const p = loadBackend();
@@ -132,6 +142,7 @@ export function CloudProvider({ children }: { children: ReactNode }) {
             setStatus('signedIn');
             await runSync();
             setRestoring(false);
+            void updateContent(b);
           })();
         });
         b.finishRedirect().catch((e: unknown) => {
@@ -146,7 +157,7 @@ export function CloudProvider({ children }: { children: ReactNode }) {
       });
     }
     return backend.current;
-  }, [runSync]);
+  }, [runSync, updateContent]);
 
   useEffect(() => {
     void load().catch(() => undefined);
@@ -167,15 +178,19 @@ export function CloudProvider({ children }: { children: ReactNode }) {
       if (document.visibilityState === 'hidden' && timer.current !== undefined) fire();
     };
     document.addEventListener('visibilitychange', onHide);
-    window.addEventListener('online', fire);
+    const onOnline = () => {
+      fire();
+      void backend.current?.then(updateContent);
+    };
+    window.addEventListener('online', onOnline);
     return () => {
       sub.unsubscribe();
       window.clearTimeout(timer.current);
       timer.current = undefined;
       document.removeEventListener('visibilitychange', onHide);
-      window.removeEventListener('online', fire);
+      window.removeEventListener('online', onOnline);
     };
-  }, [status, runSync]);
+  }, [status, runSync, updateContent]);
 
   const api = useMemo<CloudApi>(() => {
     const act = async (fn: (b: Backend) => Promise<void>) => {

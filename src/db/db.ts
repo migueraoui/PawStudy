@@ -1,5 +1,12 @@
 import Dexie, { type EntityTable } from 'dexie';
-import type { ProfileRow, ProgressRow, RevlogRow, SessionRow, SettingsRow } from './types';
+import type {
+  ContentRow,
+  ProfileRow,
+  ProgressRow,
+  RevlogRow,
+  SessionRow,
+  SettingsRow,
+} from './types';
 
 /**
  * Device-local database, always the copy the app reads. It leaves the phone
@@ -15,6 +22,7 @@ export class PawDb extends Dexie {
   sessions!: EntityTable<SessionRow, 'id'>;
   profile!: EntityTable<ProfileRow, 'key'>;
   settings!: EntityTable<SettingsRow, 'key'>;
+  content!: EntityTable<ContentRow, 'id'>;
 
   constructor(name = 'pawstudy') {
     super(name);
@@ -25,6 +33,8 @@ export class PawDb extends Dexie {
       profile: '&key',
       settings: '&key',
     });
+    // v2: course content downloaded from Firestore (src/content/remote.ts)
+    this.version(2).stores({ content: '&id' });
   }
 }
 

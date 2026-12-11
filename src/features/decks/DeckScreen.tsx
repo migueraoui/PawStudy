@@ -4,6 +4,7 @@ import { useLiveQuery } from 'dexie-react-hooks';
 
 import { deckItems } from '../../content/items';
 import { findDeckEntry } from '../../content/loader';
+import { useCatalog } from '../../content/useContent';
 import { db } from '../../db/db';
 import { t } from '../../i18n';
 import { Page } from '../../ui/Page';
@@ -14,7 +15,7 @@ import styles from './DeckScreen.module.css';
 
 export default function DeckScreen() {
   const { deckId = '' } = useParams();
-  const entry = findDeckEntry(deckId);
+  const entry = findDeckEntry(useCatalog(), deckId);
   const counts = useDueCounts(deckId);
   const deck = counts?.deck ?? null;
 

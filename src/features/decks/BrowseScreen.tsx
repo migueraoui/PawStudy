@@ -1,8 +1,7 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useMemo, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router';
 import { deckItems, itemText } from '../../content/items';
-import { loadDeck } from '../../content/loader';
-import type { DeckFile } from '../../content/types';
+import { useDeck } from '../../content/useContent';
 import { t } from '../../i18n';
 import { Markdown } from '../../ui/Markdown';
 import { Page } from '../../ui/Page';
@@ -14,12 +13,9 @@ const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCa
 export default function BrowseScreen() {
   const { deckId = '' } = useParams();
   const [params, setParams] = useSearchParams();
-  const [deck, setDeck] = useState<DeckFile | null>(null);
+  const deck = useDeck(deckId);
   const [query, setQuery] = useState('');
   const section = params.get('section') ?? '';
-  useEffect(() => {
-    void loadDeck(deckId).then(setDeck);
-  }, [deckId]);
 
   const items = useMemo(() => {
     if (!deck) return [];

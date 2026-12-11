@@ -31,6 +31,7 @@ jobs:
       - run: npm run lint
       - run: npm run format:check
       - run: npm run validate:content
+      - run: node scripts/upload-content.ts --dry-run
       - run: npm test
       - run: npm run build
 
@@ -89,6 +90,25 @@ jobs:
 
       - run: npm ci
       - run: npm run build:firebase
+
+      # main only: PR runs never touch the live database
+      - name: Deploy Firestore rules
+        if: github.event_name != 'pull_request'
+        continue-on-error: true # the app falls back to its bundled courses if this fails
+        run: |
+          trap 'rm -f "$RUNNER_TEMP/sa.json"' EXIT
+          printf '%s' "$KEY" > "$RUNNER_TEMP/sa.json"
+          GOOGLE_APPLICATION_CREDENTIALS="$RUNNER_TEMP/sa.json" \
+            npx --yes firebase-tools@15 deploy --only firestore:rules --project pawstudy0107 --non-interactive
+        env:
+          KEY: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+
+      # Courses and questions → Firestore (content/catalog), before the site that reads them
+      - name: Upload courses and questions
+        if: github.event_name != 'pull_request'
+        run: node scripts/upload-content.ts
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
 
       - uses: FirebaseExtended/action-hosting-deploy@v0
         with:

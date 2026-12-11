@@ -17,6 +17,7 @@ import {
   type User,
 } from 'firebase/auth';
 import { doc, getDoc, getFirestore, writeBatch } from 'firebase/firestore/lite';
+import type { ContentSource, RemoteCatalog, RemoteDeck } from '../content/remote';
 import { firebaseConfig } from './config';
 import type { RemoteMain, RemoteStore } from './sync';
 
@@ -67,6 +68,21 @@ export async function signInGoogle(): Promise<void> {
 
 export async function logOut(): Promise<void> {
   await signOut(auth);
+}
+
+/** Course content (read-only for students; see src/content/remote.ts). */
+export function contentSource(): ContentSource {
+  const catalogRef = doc(fs, 'content', 'catalog');
+  return {
+    async catalog() {
+      const snap = await getDoc(catalogRef);
+      return snap.exists() ? (snap.data() as RemoteCatalog) : null;
+    },
+    async deck(id) {
+      const snap = await getDoc(doc(catalogRef, 'decks', id));
+      return snap.exists() ? (snap.data() as RemoteDeck) : null;
+    },
+  };
 }
 
 /** Firestore batches hold at most 500 writes; keep a margin. */

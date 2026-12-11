@@ -1,5 +1,5 @@
 import { Link } from 'react-router';
-import { deckIndex } from '../../content/loader';
+import { useCatalog } from '../../content/useContent';
 import { t } from '../../i18n';
 import { BrainIcon, HeartIcon, LungsIcon } from '../../ui/icons';
 import { Page } from '../../ui/Page';
@@ -33,7 +33,7 @@ function DeckRow({ deckId, title }: { deckId: string; title: string }) {
 }
 
 export default function DecksScreen() {
-  const modules = [...deckIndex.modules].sort((a, b) => a.order - b.order);
+  const modules = [...useCatalog().modules].sort((a, b) => a.order - b.order);
   return (
     <Page title={t.decks.title}>
       <ul className={styles.list}>

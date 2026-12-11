@@ -1,10 +1,8 @@
-import { useEffect, useState } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { State } from 'ts-fsrs';
 import { useSettings } from '../../app/settingsContext';
 import { deckItems } from '../../content/items';
-import { loadDeck } from '../../content/loader';
-import type { DeckFile } from '../../content/types';
+import { useDeck } from '../../content/useContent';
 import { db } from '../../db/db';
 import { studyDayEnd, studyDayStart } from '../../lib/date';
 import { buildQueues, queueCounts } from '../../srs/queue';
@@ -13,10 +11,7 @@ import { isMastered } from '../gamification/engine';
 /** Today's due counts for a deck (same queue logic as the review screen). Live-updates. */
 export function useDueCounts(deckId: string) {
   const { settings } = useSettings();
-  const [deck, setDeck] = useState<DeckFile | null>(null);
-  useEffect(() => {
-    void loadDeck(deckId).then(setDeck);
-  }, [deckId]);
+  const deck = useDeck(deckId);
 
   return useLiveQuery(async () => {
     if (!deck) return null;

@@ -77,3 +77,16 @@ export interface ProfileRow {
 export interface SettingsRow extends Settings {
   key: 'app';
 }
+
+/**
+ * Course content downloaded from Firestore (`content/catalog` and its `decks`):
+ * id 'catalog' holds the module list, any other id one deck. Not personal data:
+ * kept on logout, never synced back.
+ */
+export interface ContentRow {
+  id: string;
+  /** deck: sha-256 of its JSON, set by scripts/upload-content.mjs; catalog: '' */
+  hash: string;
+  json: string;
+  savedAt: number;
+}
