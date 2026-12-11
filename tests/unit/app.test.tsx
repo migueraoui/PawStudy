@@ -5,13 +5,34 @@ import { MemoryRouter } from 'react-router';
 import { AppRoutes } from '../../src/app/App';
 import { SettingsProvider } from '../../src/app/SettingsProvider';
 import { db } from '../../src/db/db';
+import { CloudContext, type CloudApi } from '../../src/cloud/cloudContext';
+
+/** Signed-out cloud stand-in: unit tests never talk to Firebase. */
+const offlineCloud: CloudApi = {
+  status: 'signedOut',
+  user: null,
+  syncing: false,
+  lastSyncAt: null,
+  syncCount: 0,
+  syncError: null,
+  enable: () => undefined,
+  signInGoogle: async () => undefined,
+  signInEmail: async () => undefined,
+  signUpEmail: async () => undefined,
+  resetPassword: async () => undefined,
+  signOut: async () => undefined,
+  syncNow: async () => undefined,
+  replaceRemote: async () => undefined,
+};
 
 function renderAt(path: string) {
   return render(
     <SettingsProvider>
-      <MemoryRouter initialEntries={[path]}>
-        <AppRoutes />
-      </MemoryRouter>
+      <CloudContext.Provider value={offlineCloud}>
+        <MemoryRouter initialEntries={[path]}>
+          <AppRoutes />
+        </MemoryRouter>
+      </CloudContext.Provider>
     </SettingsProvider>,
   );
 }

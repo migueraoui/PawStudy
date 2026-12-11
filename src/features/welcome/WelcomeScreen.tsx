@@ -1,7 +1,9 @@
-import { useId, useState } from 'react';
+import { useEffect, useId, useState } from 'react';
 import { useNavigate } from 'react-router';
 import { AnimatePresence, m } from 'motion/react';
 import { useSettings } from '../../app/settingsContext';
+import { useCloud } from '../../cloud/cloudContext';
+import { AccountPanel } from '../account/AccountPanel';
 import { DrPaw } from '../../mascot/DrPaw';
 import { Kitten } from '../../mascot/Kitten';
 import type { ThemeId } from '../../db/types';
@@ -10,7 +12,7 @@ import { THEMES } from '../../theme/resolveTheme';
 import { Button } from '../../ui/Button';
 import styles from './WelcomeScreen.module.css';
 
-type Step = 'theme' | 0 | 1 | 2;
+type Step = 'theme' | 'account' | 0 | 1 | 2;
 
 /** First launch: « Choisis ton ambiance » then a 3-step skippable onboarding. */
 export default function WelcomeScreen() {
@@ -19,6 +21,7 @@ export default function WelcomeScreen() {
   const [step, setStep] = useState<Step>('theme');
   const [dir, setDir] = useState(1);
   const followId = useId();
+  const cloud = useCloud();
 
   const finish = async () => {
     await update({ hasSeenWelcome: true });
@@ -29,6 +32,27 @@ export default function WelcomeScreen() {
     setStep(next);
   };
   const choose = (theme: ThemeId) => void update({ theme, followSystem: false });
+
+  // Signed in from « J'ai déjà un compte » and the first sync brought the progress back: go home.
+  const restored = step === 'account' && cloud.status === 'signedIn' && cloud.syncCount > 0;
+  useEffect(() => {
+    if (restored) void finish();
+    // finish only navigates and saves a flag; run once when restored flips on
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [restored]);
+
+  if (step === 'account') {
+    return (
+      <main className={styles.screen}>
+        <h1 className={styles.title}>{t.account.welcomeTitle}</h1>
+        <p className={styles.sub}>{t.account.welcomeSub}</p>
+        <AccountPanel />
+        <Button variant="ghost" block onClick={() => go(0)}>
+          {t.account.welcomeSkip}
+        </Button>
+      </main>
+    );
+  }
 
   if (step === 'theme') {
     return (
@@ -71,6 +95,9 @@ export default function WelcomeScreen() {
           <span className={styles.pawPress} aria-hidden>
             🐾
           </span>
+        </Button>
+        <Button variant="ghost" block onClick={() => go('account')}>
+          {t.account.welcomeLink}
         </Button>
       </main>
     );

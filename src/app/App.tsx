@@ -10,6 +10,7 @@ import { setSoundEnabled } from '../lib/sound';
 import { PawTapLayer } from '../ui/PawTapLayer';
 import { AppLayout } from './AppLayout';
 import { SettingsProvider } from './SettingsProvider';
+import { CloudProvider } from '../cloud/CloudProvider';
 import { useSettings } from './settingsContext';
 
 // Secondary screens are code-split to keep the initial bundle small.
@@ -143,14 +144,16 @@ function MotionSettings({ children }: { children: React.ReactNode }) {
 export function App() {
   return (
     <SettingsProvider>
-      <LazyMotion features={domMax} strict>
-        <MotionSettings>
-          {/* HashRouter: deep links (/#/review) work on GitHub Pages without a server. */}
-          <HashRouter>
-            <Shell />
-          </HashRouter>
-        </MotionSettings>
-      </LazyMotion>
+      <CloudProvider>
+        <LazyMotion features={domMax} strict>
+          <MotionSettings>
+            {/* HashRouter: deep links (/#/review) work on GitHub Pages without a server. */}
+            <HashRouter>
+              <Shell />
+            </HashRouter>
+          </MotionSettings>
+        </LazyMotion>
+      </CloudProvider>
     </SettingsProvider>
   );
 }

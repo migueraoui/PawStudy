@@ -1,4 +1,4 @@
-name: Build & deploy to GitHub Pages
+name: Build & deploy (GitHub Pages + Firebase Hosting)
 
 on:
   push:
@@ -67,3 +67,33 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # Firebase Hosting: live site on main, a temporary preview URL on each pull request.
+  # Needs the FIREBASE_SERVICE_ACCOUNT repository secret (Firebase → Project settings →
+  # Service accounts → Generate new private key).
+  firebase:
+    needs: [build, e2e]
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      checks: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - run: npm ci
+      - run: npm run build:firebase
+
+      - uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          projectId: pawstudy0107
+          channelId: ${{ github.event_name == 'pull_request' && '' || 'live' }}
+          expires: 7d

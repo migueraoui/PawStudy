@@ -22,7 +22,7 @@ export interface BackupFile {
 }
 
 /** Date fields per table: JSON turns them into ISO strings, import turns them back. */
-const DATE_FIELDS = {
+export const DATE_FIELDS = {
   progress: ['due', 'last_review'],
   revlog: ['review', 'due', 'last_review'],
   sessions: ['startedAt', 'endedAt'],
@@ -54,7 +54,7 @@ export function backupFileName(now = new Date()): string {
 
 export class BackupError extends Error {}
 
-function revive<T>(rows: unknown, fields: readonly string[]): T[] {
+export function revive<T>(rows: unknown, fields: readonly string[]): T[] {
   if (!Array.isArray(rows)) throw new BackupError('table manquante');
   return rows.map((r) => {
     if (!r || typeof r !== 'object') throw new BackupError('ligne invalide');

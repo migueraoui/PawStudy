@@ -1,0 +1,122 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  background: var(--surface);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--radius-l);
+  box-shadow: var(--glass-shadow);
+}
+
+.muted {
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+}
+
+.google {
+  gap: var(--space-3);
+}
+
+.or {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+}
+.or::before,
+.or::after {
+  content: '';
+  flex: 1;
+  border-block-start: 1px solid var(--border);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.label {
+  font-weight: 700;
+  font-size: var(--fs-sm);
+}
+
+.input {
+  min-block-size: 48px;
+  padding-inline: var(--space-4);
+  border: 1.5px solid var(--border-strong);
+  border-radius: var(--radius-m);
+  background: var(--surface-solid);
+  color: var(--text);
+  font-size: 1rem; /* ≥ 16px: iOS does not zoom into the field */
+}
+.input:focus-visible {
+  outline: var(--focus-ring-w) solid var(--focus);
+  outline-offset: 1px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-block-start: var(--space-2);
+}
+.row > * {
+  flex: 1 1 130px;
+  padding-inline: var(--space-3);
+  white-space: nowrap;
+}
+
+.error {
+  color: var(--again);
+  font-weight: 600;
+  font-size: var(--fs-sm);
+}
+.info {
+  color: var(--good);
+  font-weight: 600;
+  font-size: var(--fs-sm);
+}
+
+.who {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.avatar {
+  display: grid;
+  place-items: center;
+  flex: none;
+  inline-size: 44px;
+  block-size: 44px;
+  border-radius: 50%;
+  background: var(--primary);
+  background-image: var(--primary-grad);
+  color: var(--on-primary);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.25rem;
+}
+.whoText {
+  display: flex;
+  flex-direction: column;
+  min-inline-size: 0;
+}
+.email {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.on {
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+}
+.status {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}
+.status[data-error='true'] {
+  color: var(--again);
+}

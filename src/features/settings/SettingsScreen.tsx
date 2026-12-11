@@ -2,6 +2,8 @@ import { useCallback, useId, useRef, useState, type ChangeEvent } from 'react';
 import { Link, useNavigate } from 'react-router';
 import { useSettings } from '../../app/settingsContext';
 import { LogoMark } from '../../brand/Logo';
+import { useCloud } from '../../cloud/cloudContext';
+import { AccountPanel } from '../account/AccountPanel';
 import {
   backupFileName,
   BackupError,
@@ -37,6 +39,8 @@ export default function SettingsScreen() {
   const [toast, setToast] = useState<ToastData | null>(null);
   const [pendingImport, setPendingImport] = useState<BackupFile | null>(null);
   const [confirmReset, setConfirmReset] = useState(false);
+  const cloud = useCloud();
+  const signedIn = cloud.status === 'signedIn';
   const closeToast = useCallback(() => setToast(null), []);
   const say = (message: string) => setToast({ id: Date.now(), message });
   const systemReduced = prefersReducedMotion();
@@ -78,6 +82,7 @@ export default function SettingsScreen() {
     setPendingImport(null);
     try {
       await importBackup(b);
+      if (signedIn) await cloud.replaceRemote();
       say(t.settings.imported);
     } catch {
       say(fmt(t.settings.importError, { reason: 'écriture impossible' }));
@@ -87,11 +92,26 @@ export default function SettingsScreen() {
   async function doReset() {
     setConfirmReset(false);
     await resetProgress();
+    if (signedIn) {
+      try {
+        await cloud.replaceRemote();
+      } catch (e) {
+        say(fmt(t.account.syncError, { reason: (e as Error).message }));
+        return;
+      }
+    }
     say(t.settings.resetDone);
   }
 
   return (
     <Page title={t.settings.title}>
+      <section className={styles.section} aria-labelledby="account">
+        <h2 id="account" className={styles.heading}>
+          {t.account.heading}
+        </h2>
+        <AccountPanel />
+      </section>
+
       <section className={styles.section} aria-labelledby="appearance">
         <h2 id="appearance" className={styles.heading}>
           {t.settings.appearance}
@@ -334,6 +354,7 @@ export default function SettingsScreen() {
           onCancel={() => setConfirmReset(false)}
         >
           <p>{t.settings.resetBody}</p>
+          {signedIn && <p>{t.account.resetCloudNote}</p>}
         </ConfirmDialog>
       )}
       <Toast toast={toast} onClose={closeToast} />

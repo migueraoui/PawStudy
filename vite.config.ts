@@ -3,8 +3,9 @@ import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 import pkg from './package.json' with { type: 'json' };
 
-// GitHub Pages serves the app from https://migueraoui.github.io/PawStudy/
-const BASE = '/PawStudy/';
+// GitHub Pages serves the app from https://migueraoui.github.io/PawStudy/ (default);
+// Firebase Hosting serves it from the domain root: build with PAWSTUDY_BASE=/
+const BASE = process.env.PAWSTUDY_BASE ?? '/PawStudy/';
 
 export default defineConfig({
   base: BASE,
@@ -45,6 +46,8 @@ export default defineConfig({
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,ico,woff2,json}'],
         navigateFallback: `${BASE}index.html`,
+        // Firebase Hosting's reserved /__/ URLs (Google sign-in handler) must reach the network
+        navigateFallbackDenylist: [/^\/__\//],
         cleanupOutdatedCaches: true,
       },
     }),
