@@ -6,6 +6,7 @@ import { DrPaw } from '../../mascot/DrPaw';
 import { Button } from '../../ui/Button';
 import { levelProgress } from '../gamification/engine';
 import { useProfile } from '../gamification/useProfile';
+import { useProfileName } from '../account/useProfileName';
 import type { SessionStats } from './useReviewSession';
 import styles from './ReviewScreen.module.css';
 
@@ -22,6 +23,7 @@ export function SessionSummary({ stats, mode, deckId, section }: Props) {
   const navigate = useNavigate();
   const { settings } = useSettings();
   const profile = useProfile();
+  const name = useProfileName();
   const minutes = Math.max(1, Math.round((stats.endedAt - stats.startedAt) / 60000));
   const accuracy = stats.count ? Math.round((stats.correct / stats.count) * 100) : 0;
   const lp = levelProgress(profile.xp);
@@ -31,7 +33,7 @@ export function SessionSummary({ stats, mode, deckId, section }: Props) {
   return (
     <main className={styles.summary}>
       <DrPaw state="streak" level={profile.level} size={150} animated={animated} />
-      <h1>{t.summary.title}</h1>
+      <h1>{name ? fmt(t.summary.titleName, { name }) : t.summary.title}</h1>
       <dl className={styles.summaryStats}>
         <div>
           <dd>{stats.count}</dd>

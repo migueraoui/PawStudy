@@ -1,7 +1,8 @@
-import { useId, useState } from 'react';
-import { useNavigate } from 'react-router';
+import { useId, useState, type FormEvent } from 'react';
 import { AnimatePresence, m } from 'motion/react';
 import { useSettings } from '../../app/settingsContext';
+import { firstName, useCloud } from '../../cloud/cloudContext';
+import { setProfileName } from '../../db/profile';
 import { DrPaw } from '../../mascot/DrPaw';
 import { Kitten } from '../../mascot/Kitten';
 import type { ThemeId } from '../../db/types';
@@ -10,25 +11,76 @@ import { THEMES } from '../../theme/resolveTheme';
 import { Button } from '../../ui/Button';
 import styles from './WelcomeScreen.module.css';
 
-type Step = 'theme' | 0 | 1 | 2;
+type Step = 'name' | 'theme' | 0 | 1 | 2;
 
-/** First launch: « Choisis ton ambiance » then a 3-step skippable onboarding. */
-export default function WelcomeScreen() {
+/**
+ * After the first sign-in: « Comment tu t'appelles ? », then « Choisis ton
+ * ambiance » and a 3-step skippable tour. `needIntro` is false when only the
+ * name is missing (the rest was already seen, or came back from the cloud).
+ */
+export default function WelcomeScreen({
+  needName,
+  needIntro,
+}: {
+  needName: boolean;
+  needIntro: boolean;
+}) {
   const { settings, update, activeTheme } = useSettings();
-  const navigate = useNavigate();
-  const [step, setStep] = useState<Step>('theme');
+  const cloud = useCloud();
+  const [step, setStep] = useState<Step>(needName ? 'name' : 'theme');
   const [dir, setDir] = useState(1);
+  const [name, setName] = useState(() => firstName(cloud.user?.name));
   const followId = useId();
+  const nameId = useId();
 
+  // The app shell shows the app as soon as the name is set and the intro seen.
   const finish = async () => {
     await update({ hasSeenWelcome: true });
-    navigate('/', { replace: true });
   };
   const go = (next: Step, d = 1) => {
     setDir(d);
     setStep(next);
   };
   const choose = (theme: ThemeId) => void update({ theme, followSystem: false });
+
+  const saveName = async (e: FormEvent) => {
+    e.preventDefault();
+    if (!name.trim()) return;
+    // the intro comes first so the shell does not switch away mid-way
+    if (needIntro) go('theme');
+    await setProfileName(name);
+  };
+
+  if (step === 'name') {
+    return (
+      <main className={styles.screen}>
+        <div className={styles.nameArt} aria-hidden>
+          <DrPaw state="wink" level={2} size={150} />
+        </div>
+        <h1 className={styles.title}>{t.account.nameTitle}</h1>
+        <p className={styles.sub}>{t.account.nameSub}</p>
+        <form className={styles.nameForm} onSubmit={(e) => void saveName(e)}>
+          <label htmlFor={nameId} className="visually-hidden">
+            {t.account.nameLabel}
+          </label>
+          <input
+            id={nameId}
+            className={styles.nameInput}
+            placeholder={t.account.nameLabel}
+            autoComplete="given-name"
+            autoCapitalize="words"
+            maxLength={40}
+            required
+            value={name}
+            onChange={(e) => setName(e.currentTarget.value)}
+          />
+          <Button type="submit" block disabled={!name.trim()}>
+            {t.account.nameSave}
+          </Button>
+        </form>
+      </main>
+    );
+  }
 
   if (step === 'theme') {
     return (

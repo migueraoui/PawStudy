@@ -47,13 +47,24 @@ export interface DeckFile {
   cards: ContentCard[];
 }
 
+export interface DeckEntry {
+  id: string;
+  title: string;
+  /** bundled copy: path under content/decks/ (absent in the Firestore catalog) */
+  file?: string;
+  /** Firestore copy: sha-256 of the deck JSON */
+  hash?: string;
+  /** number of cards (Firestore catalog only) */
+  cards?: number;
+}
+
 export interface ModuleEntry {
   id: string;
   title: string;
   icon: 'brain' | 'heart' | 'lungs';
   order: number;
   comingSoon?: boolean;
-  decks: { id: string; title: string; file: string }[];
+  decks: DeckEntry[];
 }
 
 export interface DeckIndex {

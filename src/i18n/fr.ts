@@ -53,6 +53,7 @@ export const fr = {
   home: {
     greetingMorning: 'Bonjour',
     greetingEvening: 'Bonsoir',
+    allDoneName: 'Tout est révisé pour aujourd’hui. Bravo {name} ! 🐾',
     today: "Aujourd'hui",
     newCards: 'nouvelles',
     learning: 'en cours',
@@ -108,6 +109,7 @@ export const fr = {
   },
   summary: {
     title: 'Séance terminée !',
+    titleName: 'Séance terminée, {name} !',
     cards: 'cartes',
     accuracy: 'réussite',
     time: 'temps',
@@ -136,6 +138,7 @@ export const fr = {
   },
   levelUp: {
     title: 'Niveau supérieur !',
+    titleName: 'Bravo {name}, niveau supérieur !',
     body: 'Tu es maintenant **{level}**.',
     unlock: 'Nouvelle tenue : {item}',
     items: [
@@ -288,7 +291,7 @@ export const fr = {
     hapticsHint: 'Sur les téléphones compatibles',
     backup: 'Sauvegarde',
     backupHint:
-      'Ta progression reste sur cet appareil. Exporte-la pour la garder ou la transférer.',
+      'Ta progression est gardée sur cet appareil (et en ligne avec un compte). Exporte-la pour en garder une copie.',
     export: 'Exporter',
     import: 'Importer',
     exported: 'Sauvegarde exportée 🐾',
@@ -309,6 +312,52 @@ export const fr = {
     cancel: 'Annuler',
     replayIntro: "Revoir l'introduction",
     about: 'À propos',
+  },
+  account: {
+    heading: 'Compte',
+    pitch:
+      'Connecte-toi pour sauvegarder ta progression en ligne et la retrouver sur tous tes appareils.',
+    google: 'Continuer avec Google',
+    loading: 'Connexion…',
+    cloudOn: 'Sauvegarde en ligne activée',
+    syncing: 'Sauvegarde…',
+    synced: 'Sauvegardé à {time}',
+    never: 'Pas encore sauvegardé',
+    offline: 'Hors ligne : la sauvegarde partira au retour du réseau.',
+    syncError: 'Sauvegarde impossible : {reason}',
+    syncNow: 'Sauvegarder maintenant',
+    signOut: 'Se déconnecter',
+    signedOut: 'Déconnecté',
+    restored: 'Progression récupérée ✓',
+    loginTitle: 'Bienvenue sur PawStudy',
+    loginSub:
+      'Connecte-toi pour réviser avec Dr. Paw. Ta progression est sauvegardée en ligne et te suit sur tous tes appareils.',
+    loginOffline: 'Une connexion internet est nécessaire pour te connecter la première fois.',
+    restoring: 'Récupération de ta progression…',
+    nameTitle: 'Enchanté ! Comment tu t’appelles ?',
+    nameSub: 'Dr. Paw utilisera ton prénom pour te saluer.',
+    nameLabel: 'Ton prénom',
+    nameSave: 'Continuer',
+    nameEdit: 'Modifier mon prénom',
+    nameSaved: 'Prénom enregistré ✓',
+    logoutTitle: 'Se déconnecter ?',
+    logoutBody:
+      'Ta progression est sauvegardée en ligne : elle reviendra quand tu te reconnecteras. Ce téléphone sera vidé.',
+    unsavedTitle: 'Pas encore sauvegardé',
+    unsavedBody:
+      'Tu es hors ligne : tes dernières réponses ne sont pas encore en ligne et seront perdues si tu te déconnectes maintenant.',
+    logoutAnyway: 'Se déconnecter quand même',
+    cancel: 'Annuler',
+    avatarLabel: 'Mon compte',
+    resetCloudNote: 'Ta sauvegarde en ligne sera aussi effacée.',
+    errors: {
+      popupBlocked: 'La fenêtre Google a été bloquée. Autorise les fenêtres pop-up et réessaie.',
+      network: 'Pas de connexion internet.',
+      tooMany: 'Trop d’essais. Réessaie dans quelques minutes.',
+      domain: 'Ce site n’est pas autorisé dans Firebase (domaines autorisés).',
+      permission: 'Accès refusé par la base de données (règles Firestore).',
+      unknown: 'Une erreur est survenue ({code}).',
+    },
   },
   themes: {
     'nuit-rubis': 'Nuit Rubis',

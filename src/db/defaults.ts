@@ -27,4 +27,6 @@ export const DEFAULT_PROFILE: ProfileRow = {
   achievements: {},
   totalReviews: 0,
   bonusDay: null,
+  name: null,
+  nameAt: 0,
 };

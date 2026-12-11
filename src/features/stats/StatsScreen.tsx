@@ -1,10 +1,10 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useMemo } from 'react';
 import { Link } from 'react-router';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useSettings } from '../../app/settingsContext';
 import { deckItems } from '../../content/items';
-import { DEFAULT_DECK_ID, loadDeck } from '../../content/loader';
-import type { DeckFile } from '../../content/types';
+import { DEFAULT_DECK_ID } from '../../content/loader';
+import { useDeck } from '../../content/useContent';
 import { db } from '../../db/db';
 import { fmt, t } from '../../i18n';
 import { studyDayKey, studyDayStart } from '../../lib/date';
@@ -53,10 +53,7 @@ const pct = (x: number) => `${Math.round(x * 100)} %`;
 export default function StatsScreen() {
   const { settings } = useSettings();
   const profile = useProfile();
-  const [deck, setDeck] = useState<DeckFile | null>(null);
-  useEffect(() => {
-    void loadDeck(DEFAULT_DECK_ID).then(setDeck);
-  }, []);
+  const deck = useDeck(DEFAULT_DECK_ID);
 
   const todayKey = studyDayKey();
   const logs = useLiveQuery(() => {

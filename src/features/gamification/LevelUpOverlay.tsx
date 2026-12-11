@@ -6,10 +6,12 @@ import { DrPaw } from '../../mascot/DrPaw';
 import { Button } from '../../ui/Button';
 import { Markdown } from '../../ui/Markdown';
 import styles from './LevelUpOverlay.module.css';
+import { useProfileName } from '../account/useProfileName';
 
 /** Full-screen, skippable celebration when a new career level is reached. */
 export function LevelUpOverlay({ level, onClose }: { level: number; onClose: () => void }) {
   const { settings } = useSettings();
+  const firstName = useProfileName();
   const btn = useRef<HTMLButtonElement>(null);
   const animated = settings.mascotAnimated && !settings.reduceMotion && !prefersReducedMotion();
   useEffect(() => {
@@ -38,7 +40,7 @@ export function LevelUpOverlay({ level, onClose }: { level: number; onClose: () 
       <div className={styles.panel} onClick={(e) => e.stopPropagation()}>
         <DrPaw state="levelUp" level={level} size={170} animated={animated} />
         <h2 id="lvl-title" className={styles.title}>
-          {t.levelUp.title}
+          {firstName ? fmt(t.levelUp.titleName, { name: firstName }) : t.levelUp.title}
         </h2>
         <div id="lvl-body">
           <Markdown className={styles.body} text={fmt(t.levelUp.body, { level: name })} />

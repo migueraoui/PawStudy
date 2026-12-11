@@ -1,0 +1,22 @@
+rules_version = '2';
+
+// Deployed by CI on every merge to main (firebase deploy --only firestore:rules).
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Each signed-in account can read and write only its own data:
+    //   users/{uid}             profile, settings, card states
+    //   users/{uid}/days/{day}  that day's review history
+    match /users/{uid}/{document=**} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+
+    // Courses and questions: any signed-in student can read them; only
+    // scripts/upload-content.mjs (admin key, which bypasses these rules) writes them.
+    //   content/catalog             module and deck list
+    //   content/catalog/decks/{id}  one deck
+    match /content/{document=**} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+  }
+}

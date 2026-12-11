@@ -22,7 +22,7 @@ export interface BackupFile {
 }
 
 /** Date fields per table: JSON turns them into ISO strings, import turns them back. */
-const DATE_FIELDS = {
+export const DATE_FIELDS = {
   progress: ['due', 'last_review'],
   revlog: ['review', 'due', 'last_review'],
   sessions: ['startedAt', 'endedAt'],
@@ -54,7 +54,7 @@ export function backupFileName(now = new Date()): string {
 
 export class BackupError extends Error {}
 
-function revive<T>(rows: unknown, fields: readonly string[]): T[] {
+export function revive<T>(rows: unknown, fields: readonly string[]): T[] {
   if (!Array.isArray(rows)) throw new BackupError('table manquante');
   return rows.map((r) => {
     if (!r || typeof r !== 'object') throw new BackupError('ligne invalide');
@@ -124,14 +124,17 @@ export async function importBackup(backup: BackupFile, db: PawDb = defaultDb): P
   mirrorToLocalStorage(await getSettings(db));
 }
 
-/** Erase study progress, history and profile. Settings (theme, limits…) are kept. */
+/** Erase study progress, history and profile. Settings (theme, limits…) and the name are kept. */
 export async function resetProgress(db: PawDb = defaultDb): Promise<void> {
   await db.transaction('rw', [db.progress, db.revlog, db.sessions, db.profile], async () => {
+    const before = await db.profile.get('me');
     await Promise.all([
       db.progress.clear(),
       db.revlog.clear(),
       db.sessions.clear(),
       db.profile.clear(),
     ]);
+    if (before?.name)
+      await db.profile.put({ ...DEFAULT_PROFILE, name: before.name, nameAt: before.nameAt ?? 0 });
   });
 }

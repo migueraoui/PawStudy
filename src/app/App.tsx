@@ -1,5 +1,5 @@
-import { lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react';
-import { HashRouter, Route, Routes, useLocation, useNavigate } from 'react-router';
+import { lazy, Suspense, useCallback, useEffect, useState } from 'react';
+import { HashRouter, Route, Routes } from 'react-router';
 import { domMax, LazyMotion, MotionConfig } from 'motion/react';
 import HomeScreen from '../features/home/HomeScreen';
 import DecksScreen from '../features/decks/DecksScreen';
@@ -10,7 +10,11 @@ import { setSoundEnabled } from '../lib/sound';
 import { PawTapLayer } from '../ui/PawTapLayer';
 import { AppLayout } from './AppLayout';
 import { SettingsProvider } from './SettingsProvider';
+import { CloudProvider } from '../cloud/CloudProvider';
 import { useSettings } from './settingsContext';
+import { useCloud } from '../cloud/cloudContext';
+import { useLiveQuery } from 'dexie-react-hooks';
+import { db } from '../db/db';
 
 // Secondary screens are code-split to keep the initial bundle small.
 const DeckScreen = lazy(() => import('../features/decks/DeckScreen'));
@@ -19,6 +23,10 @@ const StatsScreen = lazy(() => import('../features/stats/StatsScreen'));
 const SettingsScreen = lazy(() => import('../features/settings/SettingsScreen'));
 const LabScreen = lazy(() => import('../features/lab/LabScreen'));
 const WelcomeScreen = lazy(() => import('../features/welcome/WelcomeScreen'));
+const LoginScreen = lazy(() => import('../features/login/LoginScreen'));
+const RestoringScreen = lazy(() =>
+  import('../features/login/LoginScreen').then((m) => ({ default: m.RestoringScreen })),
+);
 const loadReview = () => import('../features/review/ReviewScreen');
 const ReviewScreen = lazy(loadReview);
 // The review screen is the next thing most people open: fetch it once the app is idle.
@@ -31,14 +39,6 @@ if (typeof window !== 'undefined') {
 export function AppRoutes() {
   return (
     <Routes>
-      <Route
-        path="welcome"
-        element={
-          <Suspense fallback={<div className="screen-fallback" aria-busy="true" />}>
-            <WelcomeScreen />
-          </Suspense>
-        }
-      />
       <Route
         path="review"
         element={
@@ -69,20 +69,28 @@ function readFlag(storage: 'local' | 'session', key: string): boolean {
   }
 }
 
-/** Sends first-time users to the theme picker once the splash is gone. */
-function FirstLaunchGate({ active }: { active: boolean }) {
+type View = 'loading' | 'login' | 'restoring' | 'welcome' | 'app';
+
+/**
+ * What the whole screen shows. The app needs an account: nobody signed in →
+ * login; just signed in on this phone → wait for the progress to come back;
+ * no name yet or intro not seen → welcome; otherwise the app.
+ */
+function useView(): { view: View; needName: boolean; needIntro: boolean } {
   const { settings, loaded } = useSettings();
-  const navigate = useNavigate();
-  const location = useLocation();
-  const done = useRef(false);
-  useEffect(() => {
-    if (!active || !loaded || done.current) return;
-    done.current = true; // decide once per launch
-    if (!settings.hasSeenWelcome && location.pathname !== '/welcome')
-      navigate('/welcome', { replace: true });
-  }, [active, loaded, settings.hasSeenWelcome, location.pathname, navigate]);
-  return null;
+  const cloud = useCloud();
+  const name = useLiveQuery(async () => (await db.profile.get('me'))?.name ?? '', []);
+  const needName = !name;
+  const needIntro = !settings.hasSeenWelcome;
+  let view: View = 'app';
+  if (!loaded || cloud.status === 'loading' || name === undefined) view = 'loading';
+  else if (cloud.status !== 'signedIn') view = 'login';
+  else if (cloud.restoring) view = 'restoring';
+  else if (needName || needIntro) view = 'welcome';
+  return { view, needName, needIntro };
 }
+
+const fallback = <div className="screen-fallback" aria-busy="true" />;
 
 function Shell() {
   const { settings, loaded } = useSettings();
@@ -111,19 +119,25 @@ function Shell() {
     return () => document.removeEventListener('visibilitychange', onVis);
   }, []);
 
-  const done = [loaded, tasks.deck, tasks.fonts].filter(Boolean).length;
+  const { view, needName, needIntro } = useView();
+  const done = [loaded, tasks.deck, tasks.fonts, view !== 'loading'].filter(Boolean).length;
   const onSplashDone = useCallback(() => setSplashDone(true), []);
 
   return (
     <>
-      <AppRoutes />
-      <FirstLaunchGate active={splashDone} />
+      <Suspense fallback={fallback}>
+        {view === 'loading' && fallback}
+        {view === 'login' && <LoginScreen />}
+        {view === 'restoring' && <RestoringScreen />}
+        {view === 'welcome' && <WelcomeScreen needName={needName} needIntro={needIntro} />}
+        {view === 'app' && <AppRoutes />}
+      </Suspense>
       <PawTapLayer enabled={!settings.reduceMotion} />
       {!splashDone && (
         <Splash
           firstLaunch={firstLaunch}
-          progress={done / 3}
-          ready={done === 3}
+          progress={done / 4}
+          ready={done === 4}
           onDone={onSplashDone}
         />
       )}
@@ -143,14 +157,16 @@ function MotionSettings({ children }: { children: React.ReactNode }) {
 export function App() {
   return (
     <SettingsProvider>
-      <LazyMotion features={domMax} strict>
-        <MotionSettings>
-          {/* HashRouter: deep links (/#/review) work on GitHub Pages without a server. */}
-          <HashRouter>
-            <Shell />
-          </HashRouter>
-        </MotionSettings>
-      </LazyMotion>
+      <CloudProvider>
+        <LazyMotion features={domMax} strict>
+          <MotionSettings>
+            {/* HashRouter: deep links (/#/review) work on GitHub Pages without a server. */}
+            <HashRouter>
+              <Shell />
+            </HashRouter>
+          </MotionSettings>
+        </LazyMotion>
+      </CloudProvider>
     </SettingsProvider>
   );
 }

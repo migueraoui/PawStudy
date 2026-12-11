@@ -268,3 +268,37 @@
     animation: none;
   }
 }
+
+/* « Comment tu t'appelles ? » */
+.nameArt {
+  display: grid;
+  place-items: center;
+  margin-block-start: var(--space-5);
+}
+.nameForm {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-block-start: var(--space-3);
+}
+.nameInput {
+  min-block-size: 56px;
+  padding-inline: var(--space-5);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  box-shadow: var(--glass-shadow);
+  color: var(--text);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.25rem;
+  text-align: center;
+}
+.nameInput::placeholder {
+  color: var(--text-muted);
+  font-weight: 600;
+}
+.nameInput:focus-visible {
+  outline: var(--focus-ring-w) solid var(--focus);
+  outline-offset: 2px;
+}

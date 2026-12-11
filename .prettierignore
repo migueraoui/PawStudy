@@ -1,4 +1,6 @@
 dist
+dist-firebase
+.firebase
 dev-dist
 node_modules
 package-lock.json
