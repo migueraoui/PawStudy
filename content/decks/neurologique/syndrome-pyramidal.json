@@ -1,0 +1,1539 @@
+{
+  "schemaVersion": 1,
+  "id": "neuro.pyramidal",
+  "title": "Cours 2 · Le syndrome pyramidal",
+  "source": "Cours externat 3e année – Sémiologie – Dr Nadji Z., Faculté de Médecine SBA",
+  "sections": [
+    {
+      "id": "def",
+      "title": "Définition"
+    },
+    {
+      "id": "voie",
+      "title": "Motricité volontaire"
+    },
+    {
+      "id": "deficit",
+      "title": "Déficit moteur central"
+    },
+    {
+      "id": "hemi",
+      "title": "Hémiplégie : diagnostic positif"
+    },
+    {
+      "id": "topo",
+      "title": "Hémiplégie : topographie"
+    },
+    {
+      "id": "para",
+      "title": "Paraplégie"
+    },
+    {
+      "id": "tonus",
+      "title": "Tonus et réflexes"
+    },
+    {
+      "id": "etio",
+      "title": "Étiologies"
+    },
+    {
+      "id": "cas",
+      "title": "Cas cliniques"
+    }
+  ],
+  "cards": [
+    {
+      "id": "pyr.def.composantes",
+      "type": "qcm",
+      "section": "def",
+      "tags": [],
+      "question": "Le syndrome pyramidal se caractérise par l'association de :",
+      "options": [
+        "Signes déficitaires (paralysie)",
+        "Signes d'anomalie du tonus (spasticité)",
+        "Modification des réflexes",
+        "Hypotonie permanente",
+        "Abolition définitive des réflexes ostéo-tendineux"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Définition : association de **signes déficitaires** (paralysie), d'une **anomalie du tonus** (spasticité) et d'une **modification des réflexes**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "pyr.def.chronologie",
+      "type": "qcm",
+      "section": "def",
+      "tags": [],
+      "question": "Concernant la survenue du déficit et de la spasticité dans le syndrome pyramidal :",
+      "options": [
+        "Elle peut être synchrone en cas d'atteinte lentement progressive",
+        "Elle peut être décalée dans le temps en cas d'atteinte aiguë",
+        "Elle est toujours synchrone",
+        "Elle est synchrone en cas d'atteinte aiguë",
+        "Elle est toujours décalée dans le temps"
+      ],
+      "answers": [0, 1],
+      "explanation": "Les 2 premières composantes surviennent de façon **synchrone** si l'atteinte est **lentement progressive**, et **décalée dans le temps** si l'atteinte est **aiguë**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "pyr.def.chronologie-cloze",
+      "type": "cloze",
+      "section": "def",
+      "tags": [],
+      "text": "Dans le syndrome pyramidal, déficit et spasticité apparaissent de façon {{c1::synchrone}} si l'atteinte est lentement progressive, et de façon {{c2::décalée dans le temps}} si l'atteinte est aiguë.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "pyr.def.spasticite-terme",
+      "type": "qcm",
+      "section": "def",
+      "tags": [],
+      "question": "Dans la définition du syndrome pyramidal, l'anomalie du tonus correspond à :",
+      "options": [
+        "La spasticité",
+        "La rigidité plastique",
+        "L'hypotonie",
+        "La dystonie",
+        "Les fasciculations"
+      ],
+      "answers": [0],
+      "explanation": "Le cours définit l'anomalie du tonus du syndrome pyramidal comme une **spasticité**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "pyr.voie.faisceau-trajet",
+      "type": "qcm",
+      "section": "voie",
+      "tags": [],
+      "question": "Concernant le faisceau pyramidal :",
+      "options": [
+        "Ses fibres naissent dans différentes aires corticales",
+        "Il traverse la capsule interne",
+        "Il subit une décussation au niveau bulbaire",
+        "Il subit une décussation au niveau pédonculaire",
+        "Il descend jusqu'à la moelle en réalisant le faisceau pyramidal croisé"
+      ],
+      "answers": [0, 1, 2, 4],
+      "explanation": "Les fibres naissent dans **différentes aires corticales**, forment un faisceau qui traverse la **capsule interne**, croisent au niveau **bulbaire** puis descendent dans la moelle (**faisceau pyramidal croisé**).",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "pyr.voie.decussation",
+      "type": "qcm",
+      "section": "voie",
+      "tags": [],
+      "question": "La décussation du faisceau pyramidal se fait au niveau :",
+      "options": [
+        "Bulbaire",
+        "Protubérantiel",
+        "Pédonculaire",
+        "De la capsule interne",
+        "Médullaire lombaire"
+      ],
+      "answers": [0],
+      "explanation": "La décussation des fibres pyramidales est **bulbaire**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "pyr.voie.faisceau-direct",
+      "type": "qcm",
+      "section": "voie",
+      "tags": [],
+      "question": "Le faisceau pyramidal direct :",
+      "options": [
+        "Est formé d'une petite partie des fibres pyramidales",
+        "Descend directement dans la corne antérieure sans se croiser",
+        "Croise la ligne médiane au niveau bulbaire",
+        "Représente la majorité des fibres pyramidales"
+      ],
+      "answers": [0, 1],
+      "explanation": "Une **petite partie** des fibres descend directement dans la corne antérieure **sans se croiser** : c'est le faisceau pyramidal direct.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "pyr.voie.croise-direct",
+      "type": "cloze",
+      "section": "voie",
+      "tags": [],
+      "text": "Les fibres pyramidales qui croisent au niveau bulbaire forment le faisceau pyramidal {{c1::croisé}} ; celles qui descendent sans se croiser forment le faisceau pyramidal {{c2::direct}}.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "pyr.voie.motoneurones",
+      "type": "qcm",
+      "section": "voie",
+      "tags": [],
+      "question": "Concernant les motoneurones et les nerfs périphériques :",
+      "options": [
+        "Les motoneurones prennent naissance au niveau de la corne antérieure",
+        "Ils rejoignent la corne postérieure pour constituer le nerf rachidien",
+        "L'anastomose de plusieurs nerfs rachidiens constitue des plexus",
+        "Les nerfs périphériques naissent des plexus",
+        "Les motoneurones prennent naissance dans la corne postérieure"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Les motoneurones naissent dans la **corne antérieure**, rejoignent la corne postérieure pour former le **nerf rachidien** ; plusieurs nerfs rachidiens s'anastomosent en **plexus**, d'où naissent les **nerfs périphériques**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "pyr.voie.intervenants",
+      "type": "qcm",
+      "section": "voie",
+      "tags": [],
+      "question": "Les intervenants de la motricité volontaire décrits dans le cours sont :",
+      "options": [
+        "Les faisceaux pyramidaux",
+        "Les motoneurones",
+        "Les muscles",
+        "Les cordons postérieurs de la moelle",
+        "Les ganglions spinaux"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Trois intervenants : **faisceaux pyramidaux**, **motoneurones**, **muscles**. Une atteinte de l'un d'eux peut donner un déficit moteur.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "pyr.voie.cause-peripherique",
+      "type": "qcm",
+      "section": "voie",
+      "tags": [],
+      "question": "Un déficit moteur de cause périphérique peut relever d'une atteinte :",
+      "options": [
+        "De la jonction neuromusculaire",
+        "Des motoneurones",
+        "Des muscles",
+        "Du faisceau pyramidal",
+        "De la capsule interne"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Cause **centrale** = atteinte pyramidale. Cause **périphérique** = jonction neuromusculaire, motoneurones, muscles.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "pyr.voie.cause-centrale",
+      "type": "qcm",
+      "section": "voie",
+      "tags": [],
+      "question": "Une cause centrale de déficit moteur correspond à :",
+      "options": [
+        "Une atteinte pyramidale",
+        "Une atteinte de la jonction neuromusculaire",
+        "Une myopathie",
+        "Une atteinte des plexus",
+        "Une atteinte des nerfs périphériques"
+      ],
+      "answers": [0],
+      "explanation": "Le cours oppose la cause **centrale (atteinte pyramidale)** aux causes périphériques (jonction, motoneurones, muscles).",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "pyr.voie.muscle",
+      "type": "qcm",
+      "section": "voie",
+      "tags": [],
+      "question": "Concernant le muscle dans la motricité volontaire :",
+      "options": [
+        "Une atteinte musculaire, quelle que soit sa nature, peut entraver la motricité",
+        "Seule une atteinte inflammatoire du muscle entrave la motricité",
+        "Le muscle n'intervient pas dans la motricité volontaire",
+        "Une atteinte musculaire réalise un syndrome pyramidal"
+      ],
+      "answers": [0],
+      "explanation": "« Une atteinte musculaire **quelle que soit sa nature** peut entraver la motricité » ; c'est une cause **périphérique**, pas pyramidale.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "pyr.deficit.trois-groupements",
+      "type": "qcm",
+      "section": "deficit",
+      "tags": [],
+      "question": "Le diagnostic du syndrome pyramidal repose sur des groupements symptomatiques observés simultanément ou dissociés :",
+      "options": [
+        "Déficit moteur central",
+        "Anomalies du tonus",
+        "Modifications des réflexes",
+        "Troubles de la coordination",
+        "Mouvements anormaux involontaires"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Trois groupements, **simultanés ou dissociés** : déficit moteur central, anomalies du tonus, modifications des réflexes.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "pyr.deficit.etage",
+      "type": "qcm",
+      "section": "deficit",
+      "tags": [],
+      "question": "Le déficit moteur central peut être en rapport avec une lésion :",
+      "options": [
+        "À l'étage cérébral",
+        "À l'étage médullaire",
+        "Du nerf périphérique",
+        "De la jonction neuromusculaire",
+        "Du muscle"
+      ],
+      "answers": [0, 1],
+      "explanation": "Le déficit moteur **central** est lié à une lésion **cérébrale** ou **médullaire**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "pyr.deficit.terminologie",
+      "type": "qcm",
+      "section": "deficit",
+      "tags": [],
+      "question": "Concernant la terminologie du déficit moteur central :",
+      "options": [
+        "L'hémiplégie est un déficit total d'un hémicorps",
+        "L'hémiparésie est un déficit partiel d'un hémicorps",
+        "La monoplégie intéresse un seul segment (membre supérieur ou inférieur)",
+        "La tétraplégie touche les 4 segments",
+        "La paraplégie intéresse un hémicorps"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Hémicorps : hémi**plégie** (total) / hémi**parésie** (partiel). Un segment : mono-. Deux segments bilatéraux : para-. Quatre segments : tétra-.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "pyr.deficit.hemiparesie",
+      "type": "qcm",
+      "section": "deficit",
+      "tags": [],
+      "question": "Un déficit moteur **partiel** intéressant un hémicorps est appelé :",
+      "options": ["Hémiparésie", "Hémiplégie", "Monoparésie", "Paraparésie", "Tétraparésie"],
+      "answers": [0],
+      "explanation": "Déficit d'un hémicorps : **hémiplégie** s'il est total, **hémiparésie** s'il est partiel.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "pyr.deficit.paraplegie-terme",
+      "type": "qcm",
+      "section": "deficit",
+      "tags": [],
+      "question": "Un déficit moteur bilatéral et complet touchant les deux membres inférieurs est :",
+      "options": [
+        "Une paraplégie",
+        "Une paraparésie",
+        "Une hémiplégie",
+        "Une tétraplégie",
+        "Une monoplégie"
+      ],
+      "answers": [0],
+      "explanation": "Déficit **bilatéral** de 2 segments : **paraplégie** (complet) ou **paraparésie** (incomplet).",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "pyr.deficit.tetra",
+      "type": "cloze",
+      "section": "deficit",
+      "tags": [],
+      "text": "Un déficit touchant les 4 segments à la fois est une {{c1::tétraparésie}} s'il est partiel ou une {{c2::tétraplégie}} s'il est total.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "pyr.deficit.mono",
+      "type": "cloze",
+      "section": "deficit",
+      "tags": [],
+      "text": "Une paralysie centrale intéressant un seul segment est une {{c1::monoparésie}} ou une {{c2::monoplégie}}.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "pyr.hemi.barre",
+      "type": "qcm",
+      "section": "hemi",
+      "tags": [],
+      "question": "L'épreuve de Barré :",
+      "options": [
+        "Se réalise en décubitus ventral",
+        "Se fait jambes fléchies à 90 degrés",
+        "Montre une chute progressive ou rapide du segment déficitaire",
+        "Se réalise en décubitus dorsal",
+        "Se fait bras tendus à l'horizontale"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Barré : patient en **décubitus ventral**, **jambes fléchies à 90°** ; on observe une **chute** progressive ou rapide du segment déficitaire.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.hemi.mingazzini",
+      "type": "qcm",
+      "section": "hemi",
+      "tags": [],
+      "question": "L'épreuve de Mingazzini :",
+      "options": [
+        "Se réalise en décubitus dorsal",
+        "Se fait cuisses fléchies à 90 degrés",
+        "Montre une chute progressive ou brusque du côté déficitaire",
+        "Se réalise en décubitus ventral",
+        "N'explore que le membre supérieur"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Mingazzini : **décubitus dorsal**, **cuisses fléchies à 90°** ; chute progressive ou brusque du côté déficitaire.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.hemi.serment",
+      "type": "qcm",
+      "section": "hemi",
+      "tags": [],
+      "question": "L'épreuve du serment :",
+      "options": [
+        "Se fait bras tendus à l'horizontale",
+        "Mains en extension",
+        "Doigts écartés",
+        "Montre une chute du membre en cas de déficit",
+        "Explore le déficit des membres inférieurs"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Serment : **bras tendus à l'horizontale, mains en extension, doigts écartés** ; en cas de déficit, le membre chute. Elle explore les **membres supérieurs**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.hemi.barre-qcs",
+      "type": "qcm",
+      "section": "hemi",
+      "tags": [],
+      "question": "Quelle épreuve se réalise en décubitus ventral, jambes fléchies à 90° ?",
+      "options": [
+        "Épreuve de Barré",
+        "Épreuve de Mingazzini",
+        "Épreuve du serment",
+        "Signe de Hoffmann",
+        "Signe de Pierre Marie et Foix"
+      ],
+      "answers": [0],
+      "explanation": "**Barré** = décubitus **ventral**, jambes fléchies. **Mingazzini** = décubitus **dorsal**, cuisses fléchies.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.hemi.mingazzini-qcs",
+      "type": "qcm",
+      "section": "hemi",
+      "tags": [],
+      "question": "Quelle épreuve se réalise en décubitus dorsal, cuisses fléchies à 90° ?",
+      "options": [
+        "Épreuve de Mingazzini",
+        "Épreuve de Barré",
+        "Épreuve du serment",
+        "Signe de la pipe",
+        "Signe de Babinski"
+      ],
+      "answers": [0],
+      "explanation": "**Mingazzini** = décubitus **dorsal**, cuisses fléchies à 90°.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.hemi.conscient",
+      "type": "qcm",
+      "section": "hemi",
+      "tags": [],
+      "question": "Chez le malade conscient, le déficit moteur est mis en évidence par :",
+      "options": [
+        "L'épreuve de Barré",
+        "L'épreuve de Mingazzini",
+        "L'épreuve du serment",
+        "Le signe de Pierre Marie et Foix",
+        "La déviation conjuguée de la tête et des yeux"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Sans troubles de conscience, on utilise des **manœuvres** (Barré, Mingazzini, serment). Pierre Marie et Foix et la déviation conjuguée sont recherchés chez le **comateux**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.hemi.comateux",
+      "type": "qcm",
+      "section": "hemi",
+      "tags": [],
+      "question": "Chez le malade comateux, les signes attestant d'une hémiplégie sont :",
+      "options": [
+        "Le signe de Pierre Marie et Foix",
+        "Le signe de la pipe",
+        "La chute lourde du membre paralysé soulevé puis relâché",
+        "La déviation conjuguée de la tête et des yeux",
+        "L'épreuve de Barré"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Chez le comateux : Pierre Marie et Foix, signe de la pipe, chute lourde du membre paralysé, réponse controlatérale à un stimulus proprioceptif, déviation conjuguée de la tête et des yeux. Barré demande la **coopération** du patient.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.hemi.pmf",
+      "type": "qcm",
+      "section": "hemi",
+      "tags": [],
+      "question": "Le signe de Pierre Marie et Foix :",
+      "options": [
+        "Est recherché chez le malade comateux",
+        "Consiste en une grimace du côté sain",
+        "Est obtenu par compression du nerf facial en arrière de la branche montante du maxillaire inférieur",
+        "Consiste en une grimace du côté paralysé",
+        "Est obtenu par compression du nerf trijumeau"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Grimace du **côté sain** lors de la compression du **nerf facial** en arrière de la branche montante du maxillaire inférieur.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.hemi.pipe",
+      "type": "qcm",
+      "section": "hemi",
+      "tags": [],
+      "question": "Le signe de la pipe correspond à :",
+      "options": [
+        "Un soulèvement expiratoire de la joue",
+        "Un soulèvement inspiratoire de la joue",
+        "Une grimace du côté sain",
+        "Une déviation de la langue",
+        "Une chute de la paupière"
+      ],
+      "answers": [0],
+      "explanation": "Signe de la pipe : **soulèvement expiratoire de la joue**, mimant les fumeurs de pipe.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.hemi.deviation",
+      "type": "qcm",
+      "section": "hemi",
+      "tags": [],
+      "question": "La déviation conjuguée de la tête et des yeux chez le comateux hémiplégique :",
+      "options": [
+        "Fait dire que le malade regarde sa lésion",
+        "Atteste d'une atteinte grave",
+        "Fait dire que le malade regarde son hémiplégie",
+        "Est un signe sans gravité",
+        "N'est observée que chez le malade conscient"
+      ],
+      "answers": [0, 1],
+      "explanation": "On dit que le malade **regarde sa lésion** ; ce signe atteste d'une **atteinte grave**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.hemi.deviation-cloze",
+      "type": "cloze",
+      "section": "hemi",
+      "tags": [],
+      "text": "Lors d'une déviation conjuguée de la tête et des yeux, on dit que le malade {{c1::regarde sa lésion}} ; ce signe atteste d'une atteinte {{c2::grave}}.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.hemi.pmf-cloze",
+      "type": "cloze",
+      "section": "hemi",
+      "tags": [],
+      "text": "Le signe de Pierre Marie et Foix est une grimace du côté {{c1::sain}} lors de la compression du nerf {{c2::facial}} en arrière de la branche montante du maxillaire inférieur.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.hemi.proprio",
+      "type": "qcm",
+      "section": "hemi",
+      "tags": [],
+      "question": "Parmi les signes recherchés chez le comateux pour mettre en évidence une hémiplégie, on trouve :",
+      "options": [
+        "Une réponse controlatérale à un stimulus proprioceptif",
+        "Une chute lourde du membre paralysé",
+        "Le signe de Hoffmann",
+        "L'épreuve du serment"
+      ],
+      "answers": [0, 1],
+      "explanation": "Le cours cite la **réponse controlatérale à un stimulus proprioceptif** et la **chute lourde du membre paralysé** parmi les signes du comateux.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.topo.topo-elements",
+      "type": "qcm",
+      "section": "topo",
+      "tags": [],
+      "question": "Le diagnostic topographique d'une hémiplégie repose sur :",
+      "options": [
+        "Le caractère complet ou partiel de l'hémiplégie",
+        "Son accompagnement par d'autres signes cliniques",
+        "L'âge du patient",
+        "Le sexe du patient"
+      ],
+      "answers": [0, 1],
+      "explanation": "Le **caractère complet ou partiel** et les **signes associés** permettent le diagnostic topographique.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.topo.corticale",
+      "type": "qcm",
+      "section": "topo",
+      "tags": [],
+      "question": "L'hémiplégie corticale :",
+      "options": [
+        "Est partielle ou incomplète",
+        "Réalise un déficit localisé (facial, brachial, facio-brachial ou crural)",
+        "S'explique par l'étalement des fibres pyramidales au niveau du cortex",
+        "Est proportionnelle et complète",
+        "S'accompagne d'une hémianopsie latérale homonyme"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Au cortex les fibres sont **étalées** (plusieurs aires) : une lésion ne les atteint que partiellement, d'où un déficit **incomplet et localisé**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.topo.capsulaire",
+      "type": "qcm",
+      "section": "topo",
+      "tags": [],
+      "question": "L'hémiplégie capsulaire :",
+      "options": [
+        "Est proportionnelle",
+        "Est complète",
+        "S'explique par le passage du faisceau pyramidal dans sa globalité dans la capsule interne",
+        "Est partielle et localisée",
+        "S'accompagne d'une paralysie du III"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Le faisceau pyramidal traverse **dans sa globalité** la capsule interne : hémiplégie **proportionnelle et complète**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.topo.capsulaire-qcs",
+      "type": "qcm",
+      "section": "topo",
+      "tags": [],
+      "question": "Une hémiplégie proportionnelle et complète oriente vers une lésion :",
+      "options": ["Capsulaire", "Corticale", "Spinale", "Bulbaire", "Pédonculaire"],
+      "answers": [0],
+      "explanation": "**Proportionnelle et complète** = **capsulaire**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.topo.corticale-qcs",
+      "type": "qcm",
+      "section": "topo",
+      "tags": [],
+      "question": "Une hémiplégie à prédominance facio-brachiale, incomplète, oriente vers une lésion :",
+      "options": ["Corticale", "Capsulaire", "Spinale", "Protubérantielle", "Médullaire cervicale"],
+      "answers": [0],
+      "explanation": "Déficit **partiel et localisé** (facial, brachial, facio-brachial, crural) = hémiplégie **corticale**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.topo.capsulo-thalamique",
+      "type": "qcm",
+      "section": "topo",
+      "tags": [],
+      "question": "L'hémiplégie capsulo-thalamique associe au déficit :",
+      "options": [
+        "Une hémianopsie latérale homonyme",
+        "Une atteinte de la sensibilité superficielle thermo-algésique (hyperpathique)",
+        "Une atteinte de la sensibilité profonde",
+        "Une paralysie du III du côté de la lésion",
+        "Une paralysie des IX, X, XI, XII"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Capsulo-thalamique : déficit + **hémianopsie latérale homonyme** + atteinte de la sensibilité **superficielle** (thermo-algésique, hyperpathique) et **profonde**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.topo.alterne",
+      "type": "qcm",
+      "section": "topo",
+      "tags": [],
+      "question": "L'hémiplégie avec syndrome alterne :",
+      "options": [
+        "Traduit une atteinte du tronc cérébral",
+        "Associe au déficit des signes en rapport avec une lésion des nerfs crâniens",
+        "Traduit une atteinte de la capsule interne",
+        "Traduit une atteinte médullaire",
+        "Est toujours incomplète et localisée"
+      ],
+      "answers": [0, 1],
+      "explanation": "Syndrome alterne = atteinte du **tronc cérébral** : déficit + atteinte de **nerfs crâniens**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.topo.pedonculaire",
+      "type": "qcm",
+      "section": "topo",
+      "tags": [],
+      "question": "L'hémiplégie pédonculaire s'accompagne :",
+      "options": [
+        "D'une paralysie du III du côté de la lésion",
+        "D'une paralysie du VI du côté opposé",
+        "D'une paralysie des IX, X, XI, XII",
+        "D'une paralysie faciale périphérique",
+        "D'une hémianopsie latérale homonyme"
+      ],
+      "answers": [0],
+      "explanation": "Pédonculaire : paralysie du **III** du **côté de la lésion**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.topo.protuberantielle",
+      "type": "qcm",
+      "section": "topo",
+      "tags": [],
+      "question": "L'hémiplégie protubérantielle s'accompagne :",
+      "options": [
+        "D'une paralysie faciale périphérique",
+        "Éventuellement d'une paralysie du VI",
+        "D'une paralysie du III",
+        "D'une paralysie des IX, X, XI, XII",
+        "D'une hémianopsie latérale homonyme"
+      ],
+      "answers": [0, 1],
+      "explanation": "Protubérantielle : **paralysie faciale périphérique**, accompagnée **ou non** d'une paralysie du **VI**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.topo.bulbaire",
+      "type": "qcm",
+      "section": "topo",
+      "tags": [],
+      "question": "L'hémiplégie bulbaire s'accompagne d'une paralysie des nerfs :",
+      "options": ["IX", "X", "XI", "XII", "III"],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Bulbaire : paralysie des **IX, X, XI, XII**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.topo.alterne-associations",
+      "type": "qcm",
+      "section": "topo",
+      "tags": [],
+      "question": "Associations exactes (topographie de l'hémiplégie alterne → nerfs crâniens atteints) :",
+      "options": [
+        "Pédonculaire → III",
+        "Protubérantielle → VII périphérique ± VI",
+        "Bulbaire → IX, X, XI, XII",
+        "Pédonculaire → XII",
+        "Bulbaire → III"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Pédoncule : **III**. Protubérance : **VII périphérique ± VI**. Bulbe : **IX, X, XI, XII**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.topo.alterne-cloze",
+      "type": "cloze",
+      "section": "topo",
+      "tags": [],
+      "text": "Hémiplégie alterne : pédonculaire → paralysie du {{c1::III}} ; protubérantielle → paralysie faciale {{c2::périphérique}} ± VI ; bulbaire → paralysie des {{c3::IX, X, XI, XII}}.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.topo.spinale",
+      "type": "qcm",
+      "section": "topo",
+      "tags": [],
+      "question": "L'hémiplégie spinale s'accompagne :",
+      "options": [
+        "De troubles de la sensibilité proprioceptive (profonde) du côté de la lésion",
+        "De troubles de la sensibilité thermo-algésique du côté opposé à la lésion",
+        "De troubles de la sensibilité thermo-algésique du côté de la lésion",
+        "De troubles de la sensibilité profonde du côté opposé",
+        "D'une paralysie du III"
+      ],
+      "answers": [0, 1],
+      "explanation": "Spinale : sensibilité **profonde** atteinte du **côté de la lésion**, **thermo-algésique** du **côté opposé**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.topo.spinale-cloze",
+      "type": "cloze",
+      "section": "topo",
+      "tags": [],
+      "text": "Dans l'hémiplégie spinale, la sensibilité proprioceptive est atteinte du côté {{c1::de la lésion}} et la sensibilité thermo-algésique du côté {{c2::opposé}}.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.topo.topo-associations",
+      "type": "qcm",
+      "section": "topo",
+      "tags": [],
+      "question": "Associations exactes (type d'hémiplégie → caractéristique) :",
+      "options": [
+        "Corticale → incomplète, localisée",
+        "Capsulaire → proportionnelle et complète",
+        "Capsulo-thalamique → hémianopsie latérale homonyme et troubles sensitifs",
+        "Spinale → atteinte des nerfs crâniens",
+        "Corticale → proportionnelle et complète"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Corticale : partielle. Capsulaire : proportionnelle et complète. Capsulo-thalamique : + HLH et troubles sensitifs. Les nerfs crâniens signent le **tronc cérébral** (syndrome alterne), pas la moelle.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.para.para-positif",
+      "type": "qcm",
+      "section": "para",
+      "tags": [],
+      "question": "Concernant le diagnostic positif de la paraplégie / paraparésie :",
+      "options": [
+        "Le déficit est bilatéral et intéresse les deux membres",
+        "Barré et Mingazzini mettent en évidence le déficit des membres inférieurs",
+        "L'épreuve du serment explore le déficit des membres supérieurs",
+        "Le déficit est unilatéral",
+        "L'épreuve du serment explore les membres inférieurs"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Déficit **bilatéral**. Barré et Mingazzini pour les **membres inférieurs**, le serment pour les **membres supérieurs**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "pyr.para.flasque",
+      "type": "qcm",
+      "section": "para",
+      "tags": [],
+      "question": "La paraplégie flasque :",
+      "options": [
+        "S'observe au début de l'installation du déficit",
+        "Se voit surtout dans les sections médullaires traumatiques",
+        "S'accompagne d'une hypotonie",
+        "S'accompagne d'une aréflexie ostéo-tendineuse",
+        "S'accompagne de réflexes vifs et polycinétiques"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Au début, surtout dans les **sections médullaires traumatiques**, la paraplégie est **flasque** : **hypotonie** et **aréflexie** ostéo-tendineuse.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "pyr.para.spasmodique",
+      "type": "qcm",
+      "section": "para",
+      "tags": [],
+      "question": "La paraplégie spasmodique :",
+      "options": [
+        "S'observe dans les processus médullaires chroniques",
+        "S'accompagne d'une hypertonie",
+        "S'accompagne d'une vivacité des réflexes ostéo-tendineux",
+        "S'accompagne d'une aréflexie",
+        "Est la forme habituelle du début d'une section médullaire traumatique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Processus médullaires **chroniques** : paraplégie **spasmodique**, avec **hypertonie** et **ROT vifs**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "pyr.para.flexion",
+      "type": "qcm",
+      "section": "para",
+      "tags": [],
+      "question": "La paraplégie en flexion :",
+      "options": [
+        "S'observe dans les processus médullaires graves et très avancés",
+        "S'accompagne d'une abolition des ROT",
+        "S'accompagne d'un Babinski bilatéral",
+        "S'accompagne de ROT vifs",
+        "Est la forme du début d'une compression lente"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Processus médullaires **graves et très avancés** : paraplégie **en flexion**, **abolition des ROT**, **Babinski bilatéral**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "pyr.para.formes-associations",
+      "type": "qcm",
+      "section": "para",
+      "tags": [],
+      "question": "Associations exactes (forme de paraplégie → contexte) :",
+      "options": [
+        "Flasque → début, section médullaire traumatique",
+        "Spasmodique → processus médullaire chronique",
+        "En flexion → processus médullaire grave et très avancé",
+        "Flasque → processus médullaire chronique",
+        "Spasmodique → début d'une section traumatique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Flasque au début (traumatisme), spasmodique dans les formes chroniques, en flexion dans les formes graves et très avancées.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "pyr.para.cervical",
+      "type": "qcm",
+      "section": "para",
+      "tags": [],
+      "question": "Une lésion de la moelle cervicale donne :",
+      "options": [
+        "Un déficit bilatéral des quatre membres",
+        "Une tétraplégie si le déficit est complet",
+        "Une tétraparésie si le déficit est incomplet",
+        "Un déficit des seuls membres inférieurs",
+        "Une hémiplégie proportionnelle"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Moelle **cervicale** : déficit des **4 membres** : tétraplégie (complet) ou tétraparésie (incomplet).",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "pyr.para.sous-c8",
+      "type": "qcm",
+      "section": "para",
+      "tags": [],
+      "question": "Une lésion médullaire dorsale ou lombaire, en dessous de C8, donne :",
+      "options": [
+        "Une paraplégie ou une paraparésie",
+        "Une tétraplégie",
+        "Une hémiplégie alterne",
+        "Une monoplégie du membre supérieur",
+        "Un déficit des quatre membres"
+      ],
+      "answers": [0],
+      "explanation": "En dessous de **C8**, le déficit est bilatéral mais limité aux **membres inférieurs** : paraplégie ou paraparésie selon l'intensité.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "pyr.para.c8",
+      "type": "cloze",
+      "section": "para",
+      "tags": [],
+      "text": "Une atteinte médullaire située en dessous de {{c1::C8}} donne un déficit bilatéral limité aux {{c2::membres inférieurs}}.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "pyr.para.origine-centrale",
+      "type": "qcm",
+      "section": "para",
+      "tags": [],
+      "question": "Devant un déficit bilatéral, les signes attestant d'une origine centrale sont :",
+      "options": [
+        "Le signe de Babinski",
+        "L'hypertonie",
+        "Les ROT vifs",
+        "L'aréflexie",
+        "L'hypotonie"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Un déficit bilatéral peut être **périphérique** : on recherche **Babinski, hypertonie, ROT vifs** pour affirmer l'origine centrale.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "pyr.para.topo-medullaire",
+      "type": "qcm",
+      "section": "para",
+      "tags": [],
+      "question": "En cas de paraplégie, deux signes permettent le diagnostic topographique de l'atteinte médullaire :",
+      "options": [
+        "Les troubles sphinctériens",
+        "Les troubles sensitifs, dont le niveau supérieur",
+        "Le signe de Hoffmann",
+        "Le signe de la pipe",
+        "La déviation conjuguée de la tête et des yeux"
+      ],
+      "answers": [0, 1],
+      "explanation": "**Troubles sphinctériens** (atteinte médullaire **basse**) et **troubles sensitifs** dont le **niveau supérieur** situe la lésion.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "pyr.para.sphincter",
+      "type": "cloze",
+      "section": "para",
+      "tags": [],
+      "text": "En cas de paraplégie, les troubles {{c1::sphinctériens}} orientent vers une atteinte médullaire basse, et le {{c2::niveau supérieur}} des troubles sensitifs situe la lésion.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "pyr.tonus.spastique",
+      "type": "qcm",
+      "section": "tonus",
+      "tags": [],
+      "question": "L'hypertonie spastique :",
+      "options": [
+        "Est la caractéristique fondamentale du syndrome pyramidal",
+        "Oppose une résistance dont l'intensité s'accroît avec le degré d'étirement",
+        "A un caractère élastique",
+        "Le membre reprend sa position initiale dès qu'il est abandonné",
+        "Oppose une résistance constante, indépendante de l'étirement"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Hypertonie **spastique** = caractéristique fondamentale : résistance croissante avec l'**étirement**, caractère **élastique**, retour du membre à sa **position initiale**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "pyr.tonus.elastique-qcs",
+      "type": "qcm",
+      "section": "tonus",
+      "tags": [],
+      "question": "« Le membre reprend sa position initiale dès qu'il est abandonné » caractérise :",
+      "options": [
+        "L'hypertonie spastique",
+        "L'hypotonie",
+        "La paralysie flasque",
+        "L'aréflexie",
+        "Le déficit périphérique"
+      ],
+      "answers": [0],
+      "explanation": "C'est le **caractère élastique** de l'hypertonie **spastique** pyramidale.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "pyr.tonus.spastique-cloze",
+      "type": "cloze",
+      "section": "tonus",
+      "tags": [],
+      "text": "Dans l'hypertonie spastique, la résistance s'accroît avec le degré d'{{c1::étirement}}, ce qui lui confère un caractère {{c2::élastique}}.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "pyr.tonus.rot",
+      "type": "qcm",
+      "section": "tonus",
+      "tags": [],
+      "question": "Dans le syndrome pyramidal, les réflexes ostéo-tendineux sont :",
+      "options": [
+        "Vifs",
+        "Diffusés",
+        "Polycinétiques",
+        "Accompagnés d'un élargissement de la zone réflexogène",
+        "Abolis de façon définitive"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "ROT **vifs, diffusés, polycinétiques**, avec **élargissement de la zone réflexogène**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "pyr.tonus.hoffmann",
+      "type": "qcm",
+      "section": "tonus",
+      "tags": [],
+      "question": "Le signe de Hoffmann :",
+      "options": [
+        "Est une flexion des doigts et du pouce",
+        "Est obtenu par le relâchement brusque d'une flexion forcée de l'index",
+        "Est pathognomonique du syndrome pyramidal selon le cours",
+        "Est une dorsiflexion des orteils",
+        "Est recherché au membre inférieur"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Hoffmann : **flexion des doigts et du pouce** lors du **relâchement brusque d'une flexion forcée de l'index** ; signe **pathognomonique** du syndrome pyramidal (cours).",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "pyr.tonus.babinski",
+      "type": "qcm",
+      "section": "tonus",
+      "tags": [],
+      "question": "Concernant le réflexe cutané plantaire :",
+      "options": [
+        "La réponse normale est une flexion des orteils",
+        "Le signe de Babinski est une dorsiflexion",
+        "Le signe de Babinski est un signe pyramidal",
+        "La réponse normale est une dorsiflexion des orteils",
+        "Le signe de Babinski est une flexion des orteils"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Normale : **flexion** des orteils. Babinski : **dorsiflexion** (extension) du gros orteil, signe pyramidal.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "pyr.tonus.babinski-cloze",
+      "type": "cloze",
+      "section": "tonus",
+      "tags": [],
+      "text": "La réponse normale du réflexe cutané plantaire est une {{c1::flexion}} des orteils ; dans le signe de Babinski, on observe une {{c2::dorsiflexion}}.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "pyr.tonus.hoffmann-cloze",
+      "type": "cloze",
+      "section": "tonus",
+      "tags": [],
+      "text": "Le signe de {{c1::Hoffmann}} est une flexion des doigts et du pouce obtenue par le relâchement brusque d'une flexion forcée de l'{{c2::index}}.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "pyr.tonus.pyramidal-vs-flasque",
+      "type": "qcm",
+      "section": "tonus",
+      "tags": [],
+      "question": "Sont des arguments en faveur d'une atteinte pyramidale :",
+      "options": [
+        "Réflexes ostéo-tendineux polycinétiques",
+        "Signe de Babinski",
+        "Hypertonie élastique",
+        "Réflexe cutané plantaire en flexion",
+        "Hypotonie avec aréflexie chronique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "ROT vifs polycinétiques, Babinski et hypertonie spastique (élastique) signent l'atteinte pyramidale. Le RCP en **flexion** est **normal**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "pyr.etio.siege",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Le syndrome pyramidal traduit une atteinte des faisceaux pyramidaux par une lésion siégeant au niveau :",
+      "options": [
+        "Du cortex",
+        "De la capsule interne",
+        "Du tronc cérébral",
+        "De la moelle",
+        "Du nerf périphérique"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Lésion du **cortex**, de la **capsule interne**, du **tronc cérébral** ou de la **moelle**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "pyr.etio.avc",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "La cause de loin la plus fréquente de l'hémiplégie est :",
+      "options": [
+        "L'accident vasculaire cérébral",
+        "La thrombose veineuse cérébrale",
+        "La tumeur cérébrale",
+        "La sclérose en plaques",
+        "L'hypoglycémie"
+      ],
+      "answers": [0],
+      "explanation": "L'**AVC** est, de loin, la cause la plus fréquente. Les thromboses veineuses cérébrales sont plus **rares**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "pyr.etio.hemi-causes",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Causes d'hémiplégie (lésions cérébrales) citées dans le cours :",
+      "options": [
+        "Vasculaires : AVC, thromboses veineuses cérébrales",
+        "Métaboliques : hypoglycémies",
+        "Infectieuses : méningite, toxoplasmose",
+        "Traumatiques : hématomes sous-duraux",
+        "Métaboliques : hyperkaliémie"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Vasculaires, tumorales, dégénératives (SEP), métaboliques (**hypoglycémies**), infectieuses (méningite, toxoplasmose), traumatiques (hématomes sous-duraux).",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "pyr.etio.tumeurs",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Concernant les causes tumorales d'hémiplégie :",
+      "options": [
+        "Tout processus évolutif intracérébral peut provoquer une hémiplégie",
+        "Il peut être malin primitif",
+        "Il peut être malin secondaire",
+        "Il peut être bénin : tumeurs bénignes, abcès, kystes",
+        "Seuls les processus malins donnent une hémiplégie"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Tout processus évolutif intracérébral, **malin** (primitif ou secondaire) ou **bénin** (tumeurs bénignes, abcès, kystes).",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "pyr.etio.hemi-classement",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Associations exactes (cause d'hémiplégie → catégorie) :",
+      "options": [
+        "Sclérose en plaques → dégénérative",
+        "Hypoglycémie → métabolique",
+        "Toxoplasmose → infectieuse",
+        "Hématome sous-dural → traumatique",
+        "Méningite → vasculaire"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "SEP : dégénérative. Hypoglycémie : métabolique. Toxoplasmose et méningite : infectieuses. Hématome sous-dural : traumatique.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "pyr.etio.para-causes",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Causes de paraplégie (lésions médullaires) citées dans le cours :",
+      "options": [
+        "Spondylodiscite staphylococcique ou tuberculeuse",
+        "Tumeurs : neurinome, méningiome, gliome",
+        "Myélite d'une maladie de système : lupus, Behçet",
+        "Sclérose en plaques, maladie de Devic",
+        "Hypoglycémie"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Infectieuses (spondylodiscite staphylococcique, tuberculeuse, HIV), tumorales (neurinome, méningiome, gliome), auto-immunes (lupus, Behçet), dégénératives (SEP, Devic), post-traumatiques.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "pyr.etio.para-classement",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Associations exactes (cause de paraplégie → catégorie) :",
+      "options": [
+        "Spondylodiscite → infectieuse",
+        "Méningiome → tumorale",
+        "Myélite lupique → auto-immune",
+        "Maladie de Devic → dégénérative",
+        "Neurinome → infectieuse"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Spondylodiscite et HIV : infectieuses. Neurinome, méningiome, gliome : tumorales. Lupus, Behçet : auto-immunes. SEP, Devic : dégénératives.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "pyr.etio.devic",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Dans le cours, la maladie de Devic est classée parmi les causes de paraplégie :",
+      "options": ["Dégénératives", "Infectieuses", "Tumorales", "Traumatiques", "Métaboliques"],
+      "answers": [0],
+      "explanation": "Causes dégénératives de paraplégie : **sclérose en plaques, maladie de Devic**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "pyr.etio.sep",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "La sclérose en plaques est citée comme cause :",
+      "options": [
+        "D'hémiplégie",
+        "De paraplégie",
+        "Uniquement de paraplégie traumatique",
+        "Uniquement métabolique"
+      ],
+      "answers": [0, 1],
+      "explanation": "La SEP figure parmi les causes **dégénératives** d'hémiplégie **et** de paraplégie.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "pyr.etio.hiv",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Parmi les causes infectieuses de paraplégie citées :",
+      "options": [
+        "Spondylodiscite staphylococcique",
+        "Atteinte tuberculeuse",
+        "HIV",
+        "Toxoplasmose"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Paraplégie infectieuse : spondylodiscite (staphylococcique ou autre), tuberculeuse, **HIV**. La toxoplasmose est citée pour l'**hémiplégie**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "pyr.cas.cas-capsulaire",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un homme de 65 ans présente un déficit **total** de l'hémicorps droit, touchant de façon égale la face, le membre supérieur et le membre inférieur, sans trouble sensitif ni visuel. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une hémiplégie",
+        "La lésion est probablement capsulaire",
+        "La lésion est probablement corticale",
+        "L'étiologie la plus fréquente est l'AVC",
+        "Il s'agit d'une hémiparésie"
+      ],
+      "answers": [0, 1, 3],
+      "explanation": "Déficit **total** = hémi**plégie**. **Proportionnelle et complète** = **capsulaire**. L'AVC est de loin la cause la plus fréquente. Une hémiplégie corticale serait incomplète et localisée.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.cas.cas-comateux",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Chez un patient comateux, la compression en arrière de la branche montante du maxillaire inférieur provoque une grimace **à gauche** ; la joue **droite** se soulève à chaque expiration. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit du signe de Pierre Marie et Foix",
+        "Il s'agit du signe de la pipe",
+        "Ces signes orientent vers une hémiplégie droite",
+        "Ces signes orientent vers une hémiplégie gauche",
+        "Ces signes nécessitent la coopération du patient"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "La grimace apparaît du **côté sain** (gauche) → hémiplégie **droite** ; le soulèvement expiratoire de la joue est le **signe de la pipe**. Ce sont des signes du **comateux**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.cas.cas-alterne",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Une patiente présente une hémiplégie gauche associée à une paralysie faciale périphérique droite et une paralysie du VI droit. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'un syndrome alterne",
+        "La lésion siège dans le tronc cérébral",
+        "La localisation est protubérantielle",
+        "La localisation est capsulaire",
+        "La localisation est bulbaire"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Déficit + atteinte de nerfs crâniens = syndrome **alterne** (tronc cérébral). VII périphérique ± VI = **protubérance**. Bulbaire donnerait IX, X, XI, XII.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.cas.cas-pedonculaire",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un patient présente une hémiplégie droite associée à une paralysie du III gauche. La lésion est :",
+      "options": [
+        "Pédonculaire gauche",
+        "Protubérantielle droite",
+        "Bulbaire gauche",
+        "Capsulaire droite",
+        "Corticale droite"
+      ],
+      "answers": [0],
+      "explanation": "Hémiplégie **pédonculaire** : paralysie du **III du côté de la lésion** (gauche), déficit du côté opposé.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.cas.cas-trauma",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un jeune homme est admis 2 heures après une chute avec section médullaire dorsale traumatique. Les membres inférieurs sont paralysés. On s'attend à trouver :",
+      "options": [
+        "Une paraplégie flasque",
+        "Une hypotonie",
+        "Une aréflexie ostéo-tendineuse",
+        "Une hypertonie spastique",
+        "Des ROT vifs et polycinétiques"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Au **début**, surtout après une **section traumatique**, la paraplégie est **flasque** : hypotonie, aréflexie.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "pyr.cas.cas-chronique",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Une femme de 50 ans présente depuis 1 an une faiblesse progressive des deux membres inférieurs avec hypertonie et ROT vifs. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une paraplégie (ou paraparésie) spasmodique",
+        "Elle évoque un processus médullaire chronique",
+        "On recherchera un niveau sensitif supérieur",
+        "On recherchera des troubles sphinctériens",
+        "Il s'agit d'une paraplégie flasque"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Hypertonie + ROT vifs dans un processus **chronique** = paraplégie **spasmodique**. Niveau sensitif et troubles sphinctériens aident à localiser la lésion.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "pyr.cas.cas-spinal",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un patient présente un déficit moteur du membre inférieur droit, des troubles de la sensibilité profonde à droite et des troubles thermo-algésiques à gauche. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une hémiplégie spinale",
+        "La lésion est du côté droit",
+        "La lésion est du côté gauche",
+        "Il s'agit d'une hémiplégie capsulo-thalamique"
+      ],
+      "answers": [0, 1],
+      "explanation": "Hémiplégie **spinale** : sensibilité profonde atteinte **du côté de la lésion** (droite), thermo-algésique **du côté opposé** (gauche).",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.cas.cas-capsulo-thal",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un patient présente une hémiplégie gauche avec hémianopsie latérale homonyme gauche et troubles de la sensibilité superficielle hyperpathique et profonde de l'hémicorps gauche. La forme topographique est :",
+      "options": ["Capsulo-thalamique", "Corticale", "Spinale", "Pédonculaire", "Bulbaire"],
+      "answers": [0],
+      "explanation": "Déficit + **hémianopsie latérale homonyme** + troubles sensitifs superficiels (hyperpathiques) et profonds = **capsulo-thalamique**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "pyr.cas.cas-cervical",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un patient présente un déficit incomplet des quatre membres avec Babinski bilatéral et ROT vifs. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une tétraparésie",
+        "Le déficit est d'origine centrale",
+        "La lésion peut siéger au niveau de la moelle cervicale",
+        "Il s'agit d'une tétraplégie",
+        "La lésion est en dessous de C8"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Déficit **incomplet** des 4 membres = **tétraparésie**. Babinski et ROT vifs = origine **centrale**. Une lésion de la moelle **cervicale** donne un déficit des 4 membres.",
+      "source": {
+        "page": 3
+      }
+    }
+  ]
+}
