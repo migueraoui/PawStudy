@@ -1,6 +1,6 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
-import { onboard } from './helpers';
+import { onboard, waitForIntro } from './helpers';
 
 const SCREENS = [
   '',
@@ -16,8 +16,9 @@ for (const theme of ['Nuit Rubis', 'Douceur Pastel'] as const) {
   test(`no serious accessibility issues — ${theme}`, async ({ page }) => {
     await onboard(page, theme);
     const problems: string[] = [];
-    for (const hash of [...SCREENS, '#/review']) {
+    for (const hash of [...SCREENS, '#/study', '#/review?deck=neuro.examen']) {
       await page.goto(`./${hash}`);
+      if (hash.startsWith('#/review')) await waitForIntro(page);
       await page.waitForLoadState('networkidle');
       await page.waitForTimeout(400);
       const { violations } = await new AxeBuilder({ page })

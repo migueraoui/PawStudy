@@ -330,7 +330,7 @@
   transform: translateY(3px);
 }
 .drpaw[data-state='again'] .dp-arm-r {
-  animation: dp-pat 1.2s ease-in-out both;
+  animation: dp-pat 1.2s ease-in-out 2 both;
 }
 @keyframes dp-pat {
   0% {
@@ -356,10 +356,10 @@
 /* ── hard: sweat drop, nervous wobble ── */
 .drpaw[data-state='hard'] .dp-sweat {
   opacity: 1;
-  animation: dp-sweat 0.9s ease-in both;
+  animation: dp-sweat 0.9s ease-in 3 both;
 }
 .drpaw[data-state='hard'] .dp-head {
-  animation: dp-wobble 0.9s ease-in-out;
+  animation: dp-wobble 0.9s ease-in-out 3;
 }
 @keyframes dp-sweat {
   0% {
@@ -391,10 +391,10 @@
 
 /* ── good: happy nod + purr lines ── */
 .drpaw[data-state='good'] .dp-head {
-  animation: dp-nod 0.8s ease-in-out;
+  animation: dp-nod 0.8s ease-in-out 3;
 }
 .drpaw[data-state='good'] .dp-purr {
-  animation: dp-purr 0.8s ease-in-out;
+  animation: dp-purr 0.8s ease-in-out 3;
 }
 @keyframes dp-nod {
   25%,
@@ -421,10 +421,10 @@
 
 /* ── easy: jump + sparkles ── */
 .drpaw[data-state='easy'] .dp-jump {
-  animation: dp-jump 0.9s cubic-bezier(0.3, 0, 0.3, 1);
+  animation: dp-jump 0.9s cubic-bezier(0.3, 0, 0.3, 1) 3;
 }
 .drpaw[data-state='easy'] .dp-sparkles {
-  animation: dp-sparkle 1s ease-out both;
+  animation: dp-sparkle 0.9s ease-out 3 both;
 }
 @keyframes dp-jump {
   0% {

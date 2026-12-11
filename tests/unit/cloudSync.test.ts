@@ -8,13 +8,7 @@ import { getProfile } from '../../src/db/profile';
 import { getSettings, updateSettings } from '../../src/db/settings';
 import type { ProfileRow, ProgressRow, RevlogRow } from '../../src/db/types';
 import { mergeProfile, mergeProgress, missingRevlogs } from '../../src/cloud/merge';
-import {
-  dayStamp,
-  replaceRemote,
-  syncOnce,
-  type RemoteMain,
-  type RemoteStore,
-} from '../../src/cloud/sync';
+import { dayStamp, syncOnce, type RemoteMain, type RemoteStore } from '../../src/cloud/sync';
 
 let n = 0;
 const dbs: PawDb[] = [];
@@ -178,6 +172,40 @@ describe('syncOnce', () => {
     expect(await newPhone.revlog.count()).toBe(2);
   });
 
+  it('keeps the theme chosen at first launch (cloud defaults never overwrite it)', async () => {
+    const store = new FakeStore();
+    const phone = fresh();
+    // signed in: the first save happens before the theme step, with default settings
+    await syncOnce(store, phone);
+    expect(store.main?.settings?.theme).toBe('nuit-rubis');
+    // the student picks Douceur Pastel and finishes the intro, but has not studied yet
+    await updateSettings({ theme: 'douceur-pastel', followSystem: false }, phone);
+    await updateSettings({ hasSeenWelcome: true }, phone);
+    const r = await syncOnce(store, phone);
+    expect(r.adoptedSettings).toBe(false);
+    expect((await getSettings(phone)).theme).toBe('douceur-pastel');
+    expect(store.main?.settings?.theme).toBe('douceur-pastel');
+    // and a new phone gets her choice
+    const other = fresh();
+    expect((await syncOnce(store, other)).adoptedSettings).toBe(true);
+    expect((await getSettings(other)).theme).toBe('douceur-pastel');
+    expect((await getSettings(other)).hasSeenWelcome).toBe(true);
+  });
+
+  it('takes the most recently changed settings across phones', async () => {
+    const store = new FakeStore();
+    const p1 = fresh();
+    const p2 = fresh();
+    await updateSettings({ newPerDay: 10, hasSeenWelcome: true }, p1);
+    await syncOnce(store, p1);
+    await syncOnce(store, p2);
+    await new Promise((r) => setTimeout(r, 5));
+    await updateSettings({ newPerDay: 30 }, p2);
+    await syncOnce(store, p2);
+    await syncOnce(store, p1);
+    expect((await getSettings(p1)).newPerDay).toBe(30);
+  });
+
   it('is idempotent: a second sync reads no day and writes nothing', async () => {
     const store = new FakeStore();
     const phone = fresh();
@@ -221,20 +249,6 @@ describe('syncOnce', () => {
     await syncOnce(store, p1);
     expect((await p1.progress.get('a'))?.reps).toBe(5);
     expect((store.main?.progress[0] as { reps: number }).reps).toBe(5);
-  });
-
-  it('replaceRemote makes the cloud an exact copy (after a reset)', async () => {
-    const store = new FakeStore();
-    const p1 = fresh();
-    await studied(p1, [['a', '2026-12-09T08:00:00Z']], 300);
-    await syncOnce(store, p1);
-    await p1.progress.clear();
-    await p1.revlog.clear();
-    await p1.profile.clear();
-    await replaceRemote(store, p1);
-    expect(store.main?.progress).toEqual([]);
-    expect(store.main?.profile.xp).toBe(0);
-    expect(store.days.size).toBe(0);
   });
 });
 

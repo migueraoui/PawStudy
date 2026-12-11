@@ -1,26 +1,14 @@
-import { useCallback, useId, useRef, useState, type ChangeEvent } from 'react';
-import { Link, useNavigate } from 'react-router';
+import { useId } from 'react';
+import { Link } from 'react-router';
 import { useSettings } from '../../app/settingsContext';
 import { LogoMark } from '../../brand/Logo';
-import { useCloud } from '../../cloud/cloudContext';
 import { AccountCard } from '../account/AccountCard';
-import {
-  backupFileName,
-  BackupError,
-  exportBackup,
-  importBackup,
-  parseBackup,
-  resetProgress,
-  type BackupFile,
-} from '../../db/backup';
 import type { ThemeId, TransitionsLevel } from '../../db/types';
 import { fmt, t } from '../../i18n';
 import { prefersReducedMotion } from '../../lib/motionPrefs';
 import { THEMES } from '../../theme/resolveTheme';
 import { Button } from '../../ui/Button';
-import { ConfirmDialog } from '../../ui/ConfirmDialog';
 import { Page } from '../../ui/Page';
-import { Toast, type ToastData } from '../../ui/Toast';
 import { NumberRow, StepsRow, SwitchRow } from './fields';
 import styles from './SettingsScreen.module.css';
 
@@ -29,79 +17,13 @@ const TRANSITIONS: { id: TransitionsLevel; label: string; hint: string }[] = [
   { id: 'short', label: t.settings.transitionsShort, hint: t.settings.transitionsShortHint },
   { id: 'off', label: t.settings.transitionsOff, hint: t.settings.transitionsOffHint },
 ];
-const dateFmt = new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long' });
 
 export default function SettingsScreen() {
   const { settings, update } = useSettings();
-  const navigate = useNavigate();
   const retentionId = useId();
-  const fileRef = useRef<HTMLInputElement>(null);
-  const [toast, setToast] = useState<ToastData | null>(null);
-  const [pendingImport, setPendingImport] = useState<BackupFile | null>(null);
-  const [confirmReset, setConfirmReset] = useState(false);
-  const cloud = useCloud();
-  const signedIn = cloud.status === 'signedIn';
-  const closeToast = useCallback(() => setToast(null), []);
-  const say = (message: string) => setToast({ id: Date.now(), message });
   const systemReduced = prefersReducedMotion();
 
   const chooseTheme = (theme: ThemeId) => void update({ theme, followSystem: false });
-
-  async function doExport() {
-    const data = await exportBackup(undefined, __APP_VERSION__);
-    const blob = new Blob([JSON.stringify(data)], { type: 'application/json' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = backupFileName();
-    document.body.append(a);
-    a.click();
-    a.remove();
-    setTimeout(() => URL.revokeObjectURL(url), 1000);
-    say(t.settings.exported);
-  }
-
-  async function pickFile(e: ChangeEvent<HTMLInputElement>) {
-    const file = e.currentTarget.files?.[0];
-    e.currentTarget.value = '';
-    if (!file) return;
-    try {
-      setPendingImport(parseBackup(await file.text()));
-    } catch (err) {
-      say(
-        fmt(t.settings.importError, {
-          reason: err instanceof BackupError ? err.message : 'erreur inconnue',
-        }),
-      );
-    }
-  }
-
-  async function confirmImport() {
-    if (!pendingImport) return;
-    const b = pendingImport;
-    setPendingImport(null);
-    try {
-      await importBackup(b);
-      if (signedIn) await cloud.replaceRemote();
-      say(t.settings.imported);
-    } catch {
-      say(fmt(t.settings.importError, { reason: 'écriture impossible' }));
-    }
-  }
-
-  async function doReset() {
-    setConfirmReset(false);
-    await resetProgress();
-    if (signedIn) {
-      try {
-        await cloud.replaceRemote();
-      } catch (e) {
-        say(fmt(t.account.syncError, { reason: (e as Error).message }));
-        return;
-      }
-    }
-    say(t.settings.resetDone);
-  }
 
   return (
     <Page title={t.settings.title}>
@@ -269,45 +191,6 @@ export default function SettingsScreen() {
         />
       </section>
 
-      <section className={styles.section} aria-labelledby="backup">
-        <h2 id="backup" className={styles.heading}>
-          {t.settings.backup}
-        </h2>
-        <p className={styles.hint}>{t.settings.backupHint}</p>
-        <div className={styles.buttons}>
-          <Button variant="secondary" onClick={() => void doExport()}>
-            {t.settings.export}
-          </Button>
-          <Button variant="secondary" onClick={() => fileRef.current?.click()}>
-            {t.settings.import}
-          </Button>
-          <input
-            ref={fileRef}
-            type="file"
-            accept="application/json,.json"
-            className="visually-hidden"
-            tabIndex={-1}
-            aria-hidden
-            onChange={(e) => void pickFile(e)}
-          />
-        </div>
-      </section>
-
-      <section className={styles.section} aria-labelledby="danger">
-        <h2 id="danger" className={styles.heading}>
-          {t.settings.danger}
-        </h2>
-        <div className={`${styles.row} ${styles.rowStack} ${styles.dangerRow}`}>
-          <span className={styles.rowLabel}>
-            {t.settings.reset}
-            <span className={styles.hint}>{t.settings.resetHint}</span>
-          </span>
-          <Button className={styles.dangerBtn} onClick={() => setConfirmReset(true)}>
-            {t.settings.reset}
-          </Button>
-        </div>
-      </section>
-
       <section className={styles.section} aria-labelledby="about">
         <h2 id="about" className={styles.heading}>
           {t.settings.about}
@@ -320,44 +203,10 @@ export default function SettingsScreen() {
             <p className={styles.credits}>{t.app.credits}</p>
           </div>
         </div>
-        <Button variant="ghost" onClick={() => void navigate('/welcome')}>
+        <Button variant="ghost" onClick={() => void update({ hasSeenWelcome: false })}>
           {t.settings.replayIntro}
         </Button>
       </section>
-
-      {pendingImport && (
-        <ConfirmDialog
-          title={t.settings.importTitle}
-          confirmLabel={t.settings.importConfirm}
-          cancelLabel={t.settings.cancel}
-          danger
-          onConfirm={() => void confirmImport()}
-          onCancel={() => setPendingImport(null)}
-        >
-          <p>
-            {fmt(t.settings.importBody, {
-              n: pendingImport.data.revlog.length,
-              date: pendingImport.exportedAt
-                ? dateFmt.format(new Date(pendingImport.exportedAt))
-                : '?',
-            })}
-          </p>
-        </ConfirmDialog>
-      )}
-      {confirmReset && (
-        <ConfirmDialog
-          title={t.settings.resetTitle}
-          confirmLabel={t.settings.resetConfirm}
-          cancelLabel={t.settings.cancel}
-          danger
-          onConfirm={() => void doReset()}
-          onCancel={() => setConfirmReset(false)}
-        >
-          <p>{t.settings.resetBody}</p>
-          {signedIn && <p>{t.account.resetCloudNote}</p>}
-        </ConfirmDialog>
-      )}
-      <Toast toast={toast} onClose={closeToast} />
     </Page>
   );
 }

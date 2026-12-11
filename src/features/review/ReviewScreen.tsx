@@ -1,9 +1,8 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Link, useNavigate, useSearchParams } from 'react-router';
+import { Link, Navigate, useNavigate, useSearchParams } from 'react-router';
 import { AnimatePresence } from 'motion/react';
 import type { Grade } from 'ts-fsrs';
 import { useSettings } from '../../app/settingsContext';
-import { DEFAULT_DECK_ID } from '../../content/loader';
 import { fmt, t } from '../../i18n';
 import { haptic } from '../../lib/haptics';
 import { prefersReducedMotion } from '../../lib/motionPrefs';
@@ -22,8 +21,10 @@ import { formatWait } from '../../srs/format';
 import { Button } from '../../ui/Button';
 import { LevelUpOverlay } from '../gamification/LevelUpOverlay';
 import { useProfile } from '../gamification/useProfile';
+import { useProfileName } from '../account/useProfileName';
 import { CardBack, CardFront, QcmBody } from './CardFaces';
 import { qcmCorrect } from './qcm';
+import { ReviewIntro } from './ReviewIntro';
 import { InfoSheet } from './InfoSheet';
 import { RatingBar } from './RatingBar';
 import styles from './ReviewScreen.module.css';
@@ -39,13 +40,31 @@ const REACTION: Record<Grade, MascotState> = {
   4: 'easy',
 } as Record<Grade, MascotState>;
 const RATING_KEY = { 1: 'again', 2: 'hard', 3: 'good', 4: 'easy' } as const;
+/** What Dr. Paw says while he reacts to a rating. */
+const REACTION_TEXT: Record<1 | 2 | 3 | 4, string> = {
+  1: t.review.reactAgain,
+  2: t.review.reactHard,
+  3: t.review.reactGood,
+  4: t.review.reactEasy,
+};
+/** How long Dr. Paw's reaction lasts: long enough to be noticed. */
+const REACTION_MS = 2600;
+const BIG_REACTION_MS = 3200;
 
+/** /review without a deck: choose one first (Réviser → module picker). */
 export default function ReviewScreen() {
+  const [params] = useSearchParams();
+  if (!params.get('deck'))
+    return <Navigate to={params.get('mode') === 'cram' ? '/study?mode=cram' : '/study'} replace />;
+  return <ReviewSession />;
+}
+
+function ReviewSession() {
   const [params] = useSearchParams();
   const navigate = useNavigate();
   const config = useMemo(
     () => ({
-      deckId: params.get('deck') ?? DEFAULT_DECK_ID,
+      deckId: params.get('deck') ?? '',
       section: params.get('section') ?? undefined,
       mode: (params.get('mode') === 'cram' ? 'cram' : 'study') as 'study' | 'cram',
     }),
@@ -56,6 +75,11 @@ export default function ReviewScreen() {
   const profile = useProfile();
   const reduced = settings.reduceMotion || prefersReducedMotion();
   const mascotAnimated = settings.mascotAnimated && !reduced;
+  const name = useProfileName();
+  // Intro before the first question (skipped with reduced motion)
+  const [introDone, setIntroDone] = useState(false);
+  const endIntro = useCallback(() => setIntroDone(true), []);
+  const showIntro = !introDone && !reduced && (s.status === 'loading' || s.status === 'card');
 
   // Per-card UI state is tagged with the card's seq, so a new card starts fresh without effects.
   const [qcm, setQcm] = useState({ seq: 0, selected: [] as number[], validated: false });
@@ -114,6 +138,11 @@ export default function ReviewScreen() {
   }, [e]);
   const bubble: string[] | null =
     eventBubble && e && expiredBubble !== e.seq ? eventBubble : notice ? [notice.text] : null;
+  // while he reacts to a plain rating, Dr. Paw also says it (visual only: the rating is announced)
+  const reactionText =
+    reaction && e && !e.levelUp && !e.milestone && !bubble
+      ? REACTION_TEXT[e.rating as 1 | 2 | 3 | 4]
+      : null;
 
   // The bubble and the undo hint fade after a while (timers only, no state reset on render).
   useEffect(() => {
@@ -152,7 +181,7 @@ export default function ReviewScreen() {
     }
     const timer = window.setTimeout(
       () => setExpired(e.seq),
-      e.milestone || e.levelUp ? 1500 : 1000,
+      e.milestone || e.levelUp ? BIG_REACTION_MS : REACTION_MS,
     );
     return () => window.clearTimeout(timer);
   }, [e]);
@@ -216,7 +245,7 @@ export default function ReviewScreen() {
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.target instanceof HTMLInputElement && e.target.type !== 'checkbox') return;
-      if (e.metaKey || e.ctrlKey || e.altKey || infoOpen || levelUp) return;
+      if (e.metaKey || e.ctrlKey || e.altKey || infoOpen || levelUp || showIntro) return;
       const activation = e.key === ' ' || e.key === 'Enter';
       // a focused button, link or checkbox handles Space/Entrée itself (no double action)
       if (
@@ -239,7 +268,7 @@ export default function ReviewScreen() {
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [infoOpen, levelUp, rate, reveal, s.side, suggested, undo]);
+  }, [infoOpen, levelUp, rate, reveal, s.side, showIntro, suggested, undo]);
 
   const mascotState: MascotState =
     reaction ??
@@ -332,7 +361,11 @@ export default function ReviewScreen() {
       </div>
 
       <div className={styles.mascotZone}>
-        <div className={styles.mascotGroup} aria-hidden>
+        <div
+          className={styles.mascotGroup}
+          data-reacting={reaction && mascotAnimated ? '' : undefined}
+          aria-hidden
+        >
           <DrPaw state={mascotState} level={profile.level} size={104} animated={mascotAnimated} />
           {s.status === 'card' && !onBack && playing && !reaction && !bubble && mascotAnimated && (
             <PlayLoop kind={loopKind} />
@@ -344,6 +377,16 @@ export default function ReviewScreen() {
               {bubble.map((m) => (
                 <span key={m}>{m}</span>
               ))}
+            </p>
+          )}
+          {reactionText && e && (
+            <p
+              key={`r${e.seq}`}
+              className={`${styles.bubble} ${styles.reactBubble}`}
+              data-rating={RATING_KEY[e.rating as 1 | 2 | 3 | 4]}
+              aria-hidden
+            >
+              <span>{reactionText}</span>
             </p>
           )}
         </div>
@@ -451,6 +494,22 @@ export default function ReviewScreen() {
         />
       )}
       {levelUp && e && <LevelUpOverlay level={levelUp} onClose={() => setDismissedLevel(e.seq)} />}
+      {showIntro && (
+        <ReviewIntro
+          title={sectionTitle ?? ''}
+          subtitle={
+            config.mode === 'cram'
+              ? t.intro.cram
+              : s.counts.new + s.counts.learning + s.counts.review > 0
+                ? fmt(t.intro.cards, { n: s.counts.new + s.counts.learning + s.counts.review })
+                : ''
+          }
+          name={name}
+          level={profile.level}
+          animated={mascotAnimated}
+          onDone={endIntro}
+        />
+      )}
     </div>
   );
 }

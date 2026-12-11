@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
-import { onboard } from './helpers';
+import { onboard, waitForIntro } from './helpers';
 
 const neuro = JSON.parse(
   readFileSync(
@@ -72,6 +72,7 @@ test('new courses published in Firebase appear in the app without an update', as
 
   // it can be studied straight away
   await page.goto('./#/review?deck=cardio.ic');
+  await waitForIntro(page);
   await expect(page.getByText('Question de test cardio ?').first()).toBeVisible();
 
   // and it stays after a reload (kept on the phone)

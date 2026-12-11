@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { answerGood, onboard, signIn } from './helpers';
+import { answerGood, onboard, signIn, startReview } from './helpers';
 
 test('splash leads to the sign-in screen on first launch', async ({ page }) => {
   await page.goto('./');
@@ -13,7 +13,7 @@ test('first launch → theme → review 5 cards → reload keeps progress', asyn
   await onboard(page, 'Douceur Pastel');
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'douceur-pastel');
 
-  await page.getByRole('link', { name: 'Réviser maintenant' }).click();
+  await startReview(page);
   for (let i = 0; i < 5; i++) await answerGood(page);
 
   await page.reload();
@@ -45,7 +45,7 @@ test('logout saves to the cloud, wipes the phone, and login brings everything ba
   page,
 }) => {
   await onboard(page, 'Douceur Pastel');
-  await page.getByRole('link', { name: 'Réviser maintenant' }).click();
+  await startReview(page);
   for (let i = 0; i < 3; i++) await answerGood(page);
 
   await page.goto('./#/settings');

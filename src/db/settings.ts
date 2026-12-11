@@ -11,14 +11,14 @@ export async function getSettings(db: PawDb = defaultDb): Promise<Settings> {
   return { ...DEFAULT_SETTINGS, ...stored };
 }
 
-/** Merge a partial update, persist it, and mirror first-paint prefs to localStorage. */
+/** Merge a student's change, stamp it, persist it, and mirror first-paint prefs to localStorage. */
 export async function updateSettings(
   patch: Partial<Settings>,
   db: PawDb = defaultDb,
 ): Promise<Settings> {
   const next = await db.transaction('rw', db.settings, async () => {
     const current = await getSettings(db);
-    const merged: Settings = { ...current, ...patch };
+    const merged: Settings = { ...current, ...patch, settingsAt: Date.now() };
     await db.settings.put({ key: 'app', ...merged });
     return merged;
   });

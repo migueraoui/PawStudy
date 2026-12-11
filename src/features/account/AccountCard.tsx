@@ -18,7 +18,7 @@ function syncLine(lastSyncAt: number | null): string {
   return fmt(A.synced, { time: sameDay ? time : `${day} ${time}` });
 }
 
-/** Réglages → Compte: name, e-mail, last save, « Sauvegarder maintenant », logout. */
+/** Réglages → Compte: name, e-mail, last automatic save, logout. */
 export function AccountCard() {
   const cloud = useCloud();
   const name = useProfileName();
@@ -96,12 +96,7 @@ export function AccountCard() {
       <p className={styles.status} data-error={!!cloud.syncError}>
         ☁️ {status}
       </p>
-      <div className={styles.row}>
-        <Button variant="secondary" disabled={cloud.syncing} onClick={() => void cloud.syncNow()}>
-          {A.syncNow}
-        </Button>
-        <LogoutButton />
-      </div>
+      <LogoutButton />
     </div>
   );
 }

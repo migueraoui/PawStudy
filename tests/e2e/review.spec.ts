@@ -1,9 +1,9 @@
 import { expect, test } from '@playwright/test';
-import { onboard } from './helpers';
+import { onboard, startReview, waitForIntro } from './helpers';
 
 test('keyboard: Space flips, 3 rates, Z undoes', async ({ page }) => {
   await onboard(page);
-  await page.getByRole('link', { name: 'Réviser maintenant' }).click();
+  await startReview(page);
   const show = page.getByRole('button', { name: 'Afficher la réponse' });
   await expect(show).toBeVisible();
   const question = await page.locator('[role=group]').first().innerText();
@@ -23,6 +23,7 @@ test('keyboard: Space flips, 3 rates, Z undoes', async ({ page }) => {
 test('QCM: choose, validate, suggested rating', async ({ page }) => {
   await onboard(page);
   await page.goto('./#/review?deck=neuro.examen&section=motricite&mode=cram');
+  await waitForIntro(page);
   // cram mode shuffles: skip forward until a QCM shows up
   for (let i = 0; i < 25; i++) {
     const validate = page.getByRole('button', { name: 'Valider' });

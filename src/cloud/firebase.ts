@@ -101,15 +101,10 @@ export function storeFor(uid: string): RemoteStore {
       const rows = snap.exists() ? (snap.data().revlog as unknown) : [];
       return Array.isArray(rows) ? (rows as Record<string, unknown>[]) : [];
     },
-    async write(main, days, deleteDays = []) {
-      const ops: ((b: ReturnType<typeof writeBatch>) => void)[] = [
-        ...Object.entries(days).map(([d, revlog]) => (b: ReturnType<typeof writeBatch>) => {
-          b.set(dayRef(d), { revlog });
-        }),
-        ...deleteDays.map((d) => (b: ReturnType<typeof writeBatch>) => {
-          b.delete(dayRef(d));
-        }),
-      ];
+    async write(main, days) {
+      const ops = Object.entries(days).map(([d, revlog]) => (b: ReturnType<typeof writeBatch>) => {
+        b.set(dayRef(d), { revlog });
+      });
       // days first, the main document last: its stamps only ever describe days already saved
       for (let i = 0; i < ops.length; i += BATCH) {
         const b = writeBatch(fs);

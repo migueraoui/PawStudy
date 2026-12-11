@@ -116,7 +116,7 @@ export default function StatsScreen() {
             animated={settings.mascotAnimated && !prefersReducedMotion()}
           />
           <p>{t.stats.empty}</p>
-          <Link className={styles.emptyCta} to="/review">
+          <Link className={styles.emptyCta} to="/study">
             {t.stats.startNow}
           </Link>
         </div>

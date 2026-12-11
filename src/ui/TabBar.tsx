@@ -5,7 +5,7 @@ import styles from './TabBar.module.css';
 
 const TABS = [
   { to: '/', label: t.nav.home, Icon: HomeIcon, end: true },
-  { to: '/review', label: t.nav.review, Icon: ReviewIcon, end: false },
+  { to: '/study', label: t.nav.review, Icon: ReviewIcon, end: false },
   { to: '/decks', label: t.nav.decks, Icon: DecksIcon, end: false },
   { to: '/stats', label: t.nav.stats, Icon: StatsIcon, end: false },
   { to: '/settings', label: t.nav.settings, Icon: SettingsIcon, end: false },
