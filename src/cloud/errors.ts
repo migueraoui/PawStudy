@@ -9,18 +9,8 @@ export function cloudErrorText(e: unknown): string {
     case 'auth/cancelled-popup-request':
     case 'auth/user-cancelled':
       return '';
-    case 'auth/invalid-credential':
-    case 'auth/invalid-login-credentials':
-    case 'auth/wrong-password':
-    case 'auth/user-not-found':
-      return E.credentials;
-    case 'auth/email-already-in-use':
-      return E.emailInUse;
-    case 'auth/weak-password':
-      return E.weakPassword;
-    case 'auth/invalid-email':
-    case 'auth/missing-email':
-      return E.invalidEmail;
+    case 'auth/popup-blocked':
+      return E.popupBlocked;
     case 'auth/network-request-failed':
     case 'unavailable':
       return E.network;

@@ -9,7 +9,6 @@ import type { RemoteMain, RemoteStore } from './sync';
 
 const USER = 'ps.fake.user';
 const CLOUD = 'ps.fake.cloud';
-const ACCOUNTS = 'ps.fake.accounts';
 
 const read = <T>(k: string, fallback: T): T => {
   try {
@@ -20,7 +19,6 @@ const read = <T>(k: string, fallback: T): T => {
 };
 const write = (k: string, v: unknown) =>
   v === null ? localStorage.removeItem(k) : localStorage.setItem(k, JSON.stringify(v));
-const fail = (code: string) => Object.assign(new Error(code), { code });
 
 const listeners = new Set<(u: CloudUser | null) => void>();
 const emit = () => {
@@ -39,20 +37,6 @@ export async function signInGoogle(): Promise<void> {
   write(USER, { uid: 'google-ilhem', email: 'ilhem@example.com', name: 'Ilhem Test' });
   emit();
 }
-export async function signInEmail(email: string, password: string): Promise<void> {
-  const acc = read<Record<string, string>>(ACCOUNTS, {});
-  if (acc[email] !== password) throw fail('auth/invalid-credential');
-  write(USER, { uid: `email-${email}`, email, name: null });
-  emit();
-}
-export async function signUpEmail(email: string, password: string): Promise<void> {
-  const acc = read<Record<string, string>>(ACCOUNTS, {});
-  if (acc[email]) throw fail('auth/email-already-in-use');
-  if (password.length < 6) throw fail('auth/weak-password');
-  write(ACCOUNTS, { ...acc, [email]: password });
-  return signInEmail(email, password);
-}
-export async function resetPassword(): Promise<void> {}
 export async function logOut(): Promise<void> {
   write(USER, null);
   emit();

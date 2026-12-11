@@ -1,7 +1,7 @@
 import { createContext, useContext } from 'react';
 import type { CloudUser } from './firebase';
 
-export type CloudStatus = 'off' | 'loading' | 'signedOut' | 'signedIn';
+export type CloudStatus = 'loading' | 'signedOut' | 'signedIn';
 
 export interface CloudApi {
   status: CloudStatus;
@@ -15,11 +15,8 @@ export interface CloudApi {
   restoring: boolean;
   /** last sync problem: 'offline', a French message, or null */
   syncError: string | null;
-  /** these reject with a French message (Error.message), or '' when the user cancelled */
+  /** rejects with a French message (Error.message), or '' when the user closed the popup */
   signInGoogle(): Promise<void>;
-  signInEmail(email: string, password: string): Promise<void>;
-  signUpEmail(email: string, password: string): Promise<void>;
-  resetPassword(email: string): Promise<void>;
   /**
    * Save, sign out and clear this phone. Rejects with UNSAVED when the last
    * answers could not be saved (offline): pass `force` to sign out anyway.

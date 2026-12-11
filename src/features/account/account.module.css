@@ -9,11 +9,6 @@
   box-shadow: var(--glass-shadow);
 }
 
-.muted {
-  color: var(--text-muted);
-  font-size: var(--fs-sm);
-}
-
 .login {
   display: flex;
   flex-direction: column;
@@ -45,26 +40,6 @@
   padding-inline: 0;
 }
 .nameForm {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-2);
-}
-
-.or {
-  display: flex;
-  align-items: center;
-  gap: var(--space-3);
-  color: var(--text-muted);
-  font-size: var(--fs-sm);
-}
-.or::before,
-.or::after {
-  content: '';
-  flex: 1;
-  border-block-start: 1px solid var(--border);
-}
-
-.form {
   display: flex;
   flex-direction: column;
   gap: var(--space-2);

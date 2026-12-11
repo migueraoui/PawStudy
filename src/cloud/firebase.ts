@@ -6,14 +6,11 @@ import { initializeApp } from 'firebase/app';
 import {
   browserLocalPersistence,
   browserPopupRedirectResolver,
-  createUserWithEmailAndPassword,
   getRedirectResult,
   GoogleAuthProvider,
   indexedDBLocalPersistence,
   initializeAuth,
   onAuthStateChanged,
-  sendPasswordResetEmail,
-  signInWithEmailAndPassword,
   signInWithPopup,
   signInWithRedirect,
   signOut,
@@ -68,15 +65,6 @@ export async function signInGoogle(): Promise<void> {
   }
 }
 
-export async function signInEmail(email: string, password: string): Promise<void> {
-  await signInWithEmailAndPassword(auth, email, password);
-}
-export async function signUpEmail(email: string, password: string): Promise<void> {
-  await createUserWithEmailAndPassword(auth, email, password);
-}
-export async function resetPassword(email: string): Promise<void> {
-  await sendPasswordResetEmail(auth, email);
-}
 export async function logOut(): Promise<void> {
   await signOut(auth);
 }

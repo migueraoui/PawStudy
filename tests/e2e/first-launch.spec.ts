@@ -62,14 +62,16 @@ test('logout saves to the cloud, wipes the phone, and login brings everything ba
   await expect(page.getByText(/3 vues/).first()).toBeVisible();
 });
 
-test('a wrong e-mail password shows a clear message', async ({ page }) => {
+test('nothing opens without signing in, and sign-in is Google only', async ({ page }) => {
   await page.addInitScript(() => sessionStorage.setItem('ps.skipSplash', '1'));
-  await page.goto('./');
-  await page.getByRole('button', { name: 'Continuer avec un e-mail' }).click();
-  await page.getByLabel('E-mail').fill('nobody@example.com');
-  await page.getByLabel('Mot de passe').fill('wrong-pass');
-  await page.getByRole('button', { name: 'Se connecter' }).click();
-  await expect(page.getByRole('alert')).toHaveText('E-mail ou mot de passe incorrect.');
+  for (const path of ['./', './#/decks/neuro.examen', './#/review', './#/stats', './#/settings']) {
+    await page.goto(path);
+    await expect(page.getByRole('heading', { name: 'Bienvenue sur PawStudy' })).toBeVisible();
+    await expect(page.getByRole('navigation')).toHaveCount(0);
+  }
+  await expect(page.getByRole('button')).toHaveCount(1);
+  await expect(page.getByRole('button', { name: 'Continuer avec Google' })).toBeVisible();
+  await expect(page.getByRole('textbox')).toHaveCount(0);
 });
 
 test('signing in reaches the name step', async ({ page }) => {

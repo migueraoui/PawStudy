@@ -200,9 +200,6 @@ export function CloudProvider({ children }: { children: ReactNode }) {
       syncCount,
       syncError,
       signInGoogle: () => act((b) => b.signInGoogle()),
-      signInEmail: (email, pw) => act((b) => b.signInEmail(email.trim(), pw)),
-      signUpEmail: (email, pw) => act((b) => b.signUpEmail(email.trim(), pw)),
-      resetPassword: (email) => act((b) => b.resetPassword(email.trim())),
       signOut: async (force = false) => {
         if (!force && store.current && !(await runSync())) throw new Error(UNSAVED);
         await act((b) => b.logOut());
