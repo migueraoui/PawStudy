@@ -1,0 +1,2642 @@
+{
+  "schemaVersion": 1,
+  "id": "neuro.nerfs-craniens",
+  "title": "Cours 3 · Sémiologie des nerfs crâniens",
+  "source": "Cours de sémiologie – Pr N. Belhadj, Faculté de Médecine de Sidi Bel Abbès",
+  "sections": [
+    {
+      "id": "anat",
+      "title": "Rappel anatomique et classification"
+    },
+    {
+      "id": "olf",
+      "title": "Nerf olfactif (I)"
+    },
+    {
+      "id": "opt",
+      "title": "Nerf optique (II)"
+    },
+    {
+      "id": "fo",
+      "title": "Fond d'œil"
+    },
+    {
+      "id": "oculo",
+      "title": "Oculomotricité (III, IV, VI)"
+    },
+    {
+      "id": "v",
+      "title": "Trijumeau (V)"
+    },
+    {
+      "id": "vii",
+      "title": "Nerf facial (VII)"
+    },
+    {
+      "id": "viii",
+      "title": "Nerf auditif (VIII)"
+    },
+    {
+      "id": "mixtes",
+      "title": "IX, X, XI et XII"
+    },
+    {
+      "id": "cas",
+      "title": "Cas cliniques"
+    }
+  ],
+  "cards": [
+    {
+      "id": "nc.anat.douze",
+      "type": "qcm",
+      "section": "anat",
+      "tags": [],
+      "question": "Concernant les nerfs crâniens :",
+      "options": [
+        "Il en existe 12 paires",
+        "Ils sont numérotés de I à XII en chiffres romains",
+        "Ils n'ont pas tous la même signification",
+        "Leur émergence apparente du SNC se situe au niveau du tronc cérébral",
+        "Ils ont tous la même signification fonctionnelle"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**12 paires**, numérotées de **I à XII**, qui n'ont pas toutes la même signification. Ce sont des nerfs périphériques dont l'émergence apparente se situe au niveau du **tronc cérébral**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "nc.anat.olfactif-anat",
+      "type": "qcm",
+      "section": "anat",
+      "tags": [],
+      "question": "Le nerf olfactif (I) :",
+      "options": [
+        "Est formé de multiples petits filets nerveux issus de la muqueuse olfactive",
+        "Gagne le bulbe olfactif",
+        "Traverse la lame criblée de l'ethmoïde",
+        "Traverse le trou optique",
+        "Est un prolongement du diencéphale"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Le I est formé de **multiples filets** issus de la muqueuse olfactive qui gagnent le **bulbe olfactif** à travers la **lame criblée de l'ethmoïde**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "nc.anat.optique-anat",
+      "type": "qcm",
+      "section": "anat",
+      "tags": [],
+      "question": "Le nerf optique (II) :",
+      "options": [
+        "N'est pas un nerf périphérique",
+        "Est un prolongement du diencéphale",
+        "Est un nerf périphérique comme les autres",
+        "Naît de la muqueuse olfactive"
+      ],
+      "answers": [0, 1],
+      "explanation": "Le nerf optique **n'est pas un nerf périphérique** mais un **prolongement du diencéphale**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "nc.anat.noms",
+      "type": "qcm",
+      "section": "anat",
+      "tags": [],
+      "question": "Associations exactes (numéro → nom du nerf) :",
+      "options": [
+        "III → moteur oculaire commun",
+        "IV → pathétique",
+        "VI → oculo-moteur externe",
+        "X → pneumogastrique",
+        "XII → spinal"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "III moteur oculaire commun, IV pathétique, V trijumeau, VI oculomoteur externe (abducens), VII facial, VIII acoustique, IX glosso-pharyngien, X pneumogastrique, XI spinal, **XII grand hypoglosse**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "nc.anat.noms2",
+      "type": "qcm",
+      "section": "anat",
+      "tags": [],
+      "question": "Associations exactes (numéro → nom du nerf) :",
+      "options": [
+        "V → trijumeau",
+        "VII → facial",
+        "VIII → acoustique (cochléo-vestibulaire)",
+        "IX → glosso-pharyngien",
+        "XI → grand hypoglosse"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Le XI est le **spinal** (accessoire) ; le grand hypoglosse est le **XII**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "nc.anat.noms-cloze",
+      "type": "cloze",
+      "section": "anat",
+      "tags": [],
+      "text": "Le nerf {{c1::pathétique}} est le IV, le nerf {{c2::oculomoteur externe}} (abducens) est le VI et le {{c3::grand hypoglosse}} est le XII.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "nc.anat.types",
+      "type": "qcm",
+      "section": "anat",
+      "tags": [],
+      "question": "On distingue trois types de nerfs crâniens :",
+      "options": [
+        "Sensoriels",
+        "Moteurs",
+        "Mixtes",
+        "Exclusivement végétatifs",
+        "Exclusivement sensitifs cutanés"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Trois types : **sensoriels, moteurs et mixtes**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "nc.anat.sensoriels",
+      "type": "qcm",
+      "section": "anat",
+      "tags": [],
+      "question": "Les nerfs crâniens sensoriels sont :",
+      "options": [
+        "Le nerf olfactif (I)",
+        "Le nerf optique (II)",
+        "Le nerf auditif (VIII)",
+        "Le trijumeau (V)",
+        "Le facial (VII)"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Sensoriels : **olfactif, optique, auditif** (constitué du nerf cochléaire et du nerf vestibulaire).",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "nc.anat.moteurs",
+      "type": "qcm",
+      "section": "anat",
+      "tags": [],
+      "question": "Les nerfs crâniens moteurs sont :",
+      "options": ["Le III", "Le IV", "Le VI", "Le XI et le XII", "Le V"],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Moteurs : **III** (avec un contingent de fibres végétatives), **IV, VI, XI, XII**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "nc.anat.mixtes",
+      "type": "qcm",
+      "section": "anat",
+      "tags": [],
+      "question": "Les nerfs crâniens mixtes (à la fois sensoriels et moteurs) sont :",
+      "options": ["Le V", "Le VII", "Le IX", "Le X", "Le XII"],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Mixtes : **V, VII, IX, X**. Les trois derniers (VII, IX, X) ont aussi un **contingent de fibres végétatives**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "nc.anat.vegetatif",
+      "type": "qcm",
+      "section": "anat",
+      "tags": [],
+      "question": "Possèdent un contingent de fibres végétatives selon le cours :",
+      "options": ["Le III", "Le VII", "Le IX", "Le X", "Le XII"],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Le **III** (nerf moteur) et les mixtes **VII, IX, X** ont un contingent de fibres végétatives.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "nc.anat.auditif-compose",
+      "type": "qcm",
+      "section": "anat",
+      "tags": [],
+      "question": "Le nerf auditif (VIII) est constitué :",
+      "options": [
+        "Du nerf cochléaire",
+        "Du nerf vestibulaire",
+        "De l'intermédiaire de Wrisberg",
+        "Du nerf olfactif"
+      ],
+      "answers": [0, 1],
+      "explanation": "Le VIII comprend deux nerfs distincts : **cochléaire** (audition) et **vestibulaire** (équilibration).",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "nc.anat.types-cloze",
+      "type": "cloze",
+      "section": "anat",
+      "tags": [],
+      "text": "Nerfs crâniens moteurs : III, IV, VI, {{c1::XI}} et XII. Nerfs mixtes : {{c2::V, VII, IX}} et X.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "nc.olf.exploration",
+      "type": "qcm",
+      "section": "olf",
+      "tags": [],
+      "question": "L'exploration du nerf olfactif :",
+      "options": [
+        "Se fait en demandant au sujet d'identifier, les yeux fermés, différentes odeurs",
+        "Utilise par exemple savon, tabac, café",
+        "Se fait successivement à chaque narine, l'autre étant obturée",
+        "Se fait les deux narines ouvertes simultanément",
+        "Utilise des substances irritantes comme l'ammoniaque"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Identification **les yeux fermés** d'odeurs (**savon, tabac, café**) présentées **successivement à chaque narine**, l'autre étant obturée.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "nc.olf.anosmie",
+      "type": "qcm",
+      "section": "olf",
+      "tags": [],
+      "question": "Concernant l'anosmie :",
+      "options": [
+        "C'est la perte de l'odorat",
+        "L'anosmie unilatérale possède une grande valeur",
+        "L'anosmie unilatérale peut révéler une tumeur du sillon olfactif",
+        "C'est la perte du goût",
+        "L'anosmie unilatérale n'a aucune valeur sémiologique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Anosmie = **perte de l'odorat**. L'anosmie **unilatérale** a une grande valeur : elle peut révéler une **tumeur du sillon olfactif**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "nc.olf.causes",
+      "type": "qcm",
+      "section": "olf",
+      "tags": [],
+      "question": "Les troubles de l'odorat peuvent avoir pour origine :",
+      "options": [
+        "Les infections des voies aériennes supérieures (coryza, rhinite)",
+        "Une fracture de la base du crâne",
+        "Un traumatisme à distance avec arrachement du nerf olfactif",
+        "Une anosmie congénitale",
+        "Une paralysie du VII"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Causes : infections des VAS (**coryza, rhinite**), **traumatismes** (fracture de la base du crâne, arrachement), **compressions**, lésions **temporales**, **anosmie congénitale**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "nc.olf.meningiome",
+      "type": "qcm",
+      "section": "olf",
+      "tags": [],
+      "question": "La tumeur la plus fréquente responsable d'une compression des voies olfactives est :",
+      "options": [
+        "Le méningiome olfactif",
+        "Le gliome du tronc cérébral",
+        "Le neurinome de l'acoustique",
+        "Le craniopharyngiome",
+        "La métastase cérébelleuse"
+      ],
+      "answers": [0],
+      "explanation": "Parmi les tumeurs du lobe frontal comprimant les voies olfactives, la plus fréquente est le **méningiome olfactif**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "nc.olf.compression",
+      "type": "qcm",
+      "section": "olf",
+      "tags": [],
+      "question": "Une compression des voies olfactives peut être due à :",
+      "options": [
+        "Une tumeur du lobe frontal",
+        "Des tumeurs du sphénoïde",
+        "Des tumeurs de la région hypophysaire",
+        "Des lésions osseuses",
+        "Une otite moyenne"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Compression par des lésions **osseuses** ou **tumorales** : tumeur du **lobe frontal** (méningiome olfactif), tumeurs du **sphénoïde** ou de la **région hypophysaire**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "nc.olf.temporal",
+      "type": "qcm",
+      "section": "olf",
+      "tags": [],
+      "question": "Des troubles olfactifs sont observés dans les lésions temporales suivantes :",
+      "options": ["Tumeurs", "Encéphalites", "Fractures du rocher uniquement", "Paralysie faciale"],
+      "answers": [0, 1],
+      "explanation": "Lésions **temporales** : **tumeurs** ou **encéphalites**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "nc.olf.anosmie-cloze",
+      "type": "cloze",
+      "section": "olf",
+      "tags": [],
+      "text": "La perte de l'odorat s'appelle l'{{c1::anosmie}} ; unilatérale, elle peut révéler une tumeur du {{c2::sillon olfactif}}.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "nc.opt.voies",
+      "type": "qcm",
+      "section": "opt",
+      "tags": [],
+      "question": "Les voies optiques comprennent :",
+      "options": [
+        "La rétine",
+        "Le nerf optique",
+        "Le chiasma optique",
+        "Les bandelettes optiques",
+        "Le bulbe olfactif"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Rétine → nerf optique → chiasma → bandelettes optiques → corps genouillé externe → radiations optiques → lobe occipital.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "nc.opt.bandelette",
+      "type": "qcm",
+      "section": "opt",
+      "tags": [],
+      "question": "Chaque bandelette optique est formée par :",
+      "options": [
+        "Les fibres issues de l'hémi-rétine temporale homolatérale",
+        "Les fibres issues de l'hémi-rétine nasale controlatérale",
+        "Les fibres maculaires des deux rétines",
+        "Les fibres issues de l'hémi-rétine nasale homolatérale",
+        "Les fibres issues de l'hémi-rétine temporale controlatérale"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Bandelette = fibres **temporales homolatérales** + fibres **nasales controlatérales** + fibres **maculaires des deux rétines**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "nc.opt.cge",
+      "type": "qcm",
+      "section": "opt",
+      "tags": [],
+      "question": "Concernant le trajet après les bandelettes optiques :",
+      "options": [
+        "Elles gagnent le corps genouillé externe",
+        "Les fibres pupillaires gagnent la région prétectale",
+        "Les radiations optiques sont dites de Gratiolet",
+        "Les radiations aboutissent au lobe occipital de part et d'autre de la scissure calcarine",
+        "Les fibres pupillaires gagnent le lobe frontal"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Bandelettes → **corps genouillé externe** ; fibres pupillaires → **région prétectale** ; **radiations optiques de Gratiolet** → lobe occipital autour de la **scissure calcarine**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "nc.opt.aire17",
+      "type": "qcm",
+      "section": "opt",
+      "tags": [],
+      "question": "Le centre primaire de la vision correspond à :",
+      "options": [
+        "L'aire 17 de Brodmann",
+        "L'aire 4 de Brodmann",
+        "L'aire 44 de Brodmann",
+        "Le corps genouillé externe",
+        "La région prétectale"
+      ],
+      "answers": [0],
+      "explanation": "Le cortex occipital de part et d'autre de la scissure calcarine = **centre primaire de la vision (aire 17 de Brodmann)**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "nc.opt.aire17-cloze",
+      "type": "cloze",
+      "section": "opt",
+      "tags": [],
+      "text": "Les radiations optiques de {{c1::Gratiolet}} aboutissent au lobe occipital de part et d'autre de la scissure {{c2::calcarine}}, centre primaire de la vision (aire {{c3::17}} de Brodmann).",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "nc.opt.etapes",
+      "type": "qcm",
+      "section": "opt",
+      "tags": [],
+      "question": "L'étude du nerf optique comprend trois étapes :",
+      "options": [
+        "L'acuité visuelle",
+        "Le champ visuel",
+        "Le fond d'œil",
+        "Le réflexe cornéen",
+        "L'oculomotricité"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Trois étapes : **acuité visuelle, champ visuel, fond d'œil**, en collaboration avec l'ophtalmologiste.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "nc.opt.acuite",
+      "type": "qcm",
+      "section": "opt",
+      "tags": [],
+      "question": "L'étude de l'acuité visuelle :",
+      "options": [
+        "Se fait pour chaque œil",
+        "Utilise une échelle de lecture",
+        "Se fait après correction des anomalies de réfraction par des verres correcteurs",
+        "Se fait les deux yeux ouverts simultanément",
+        "Se fait avant toute correction optique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Pour **chaque œil**, à l'aide d'une **échelle de lecture**, **après correction** des anomalies de réfraction.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "nc.opt.amblyopie",
+      "type": "qcm",
+      "section": "opt",
+      "tags": [],
+      "question": "Concernant les anomalies de l'acuité visuelle :",
+      "options": [
+        "L'amblyopie est un déficit de l'acuité visuelle",
+        "L'amaurose est une perte complète de l'acuité visuelle",
+        "Elles peuvent être unilatérales ou bilatérales",
+        "Elles traduisent une atteinte neurologique des voies visuelles",
+        "L'amaurose est un déficit partiel de l'acuité visuelle"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Amblyopie** = déficit ; **amaurose** = perte **complète** ; uni- ou bilatérales ; elles traduisent une atteinte neurologique des voies visuelles.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "nc.opt.amaurose-cloze",
+      "type": "cloze",
+      "section": "opt",
+      "tags": [],
+      "text": "L'{{c1::amblyopie}} est un déficit de l'acuité visuelle ; l'{{c2::amaurose}} en est la perte complète.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "nc.opt.cv-lit",
+      "type": "qcm",
+      "section": "opt",
+      "tags": [],
+      "question": "L'étude du champ visuel au lit du malade :",
+      "options": [
+        "Se fait avec le doigt",
+        "Le sujet fixe un point droit devant lui",
+        "L'examinateur déplace son doigt de la périphérie vers le centre",
+        "Se fait pour chaque œil séparément, puis pour les deux yeux simultanément",
+        "L'examinateur déplace son doigt du centre vers la périphérie"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Au lit : fixation d'un point, doigt déplacé **de la périphérie vers le centre** dans les différents méridiens, chaque œil puis les deux. Plus précisément : **campimétrie** en milieu spécialisé.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "nc.opt.campimetrie",
+      "type": "qcm",
+      "section": "opt",
+      "tags": [],
+      "question": "L'étude précise du champ visuel en milieu spécialisé se fait par :",
+      "options": [
+        "La campimétrie",
+        "L'audiogramme",
+        "L'ophtalmoscope seul",
+        "L'échelle de lecture",
+        "L'épreuve de Weber"
+      ],
+      "answers": [0],
+      "explanation": "Le champ visuel peut s'étudier plus précisément par **campimétrie**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "nc.opt.scotome",
+      "type": "qcm",
+      "section": "opt",
+      "tags": [],
+      "question": "Le scotome :",
+      "options": [
+        "Est une lacune dans le champ visuel d'un œil",
+        "Est de siège variable, central ou périphérique",
+        "Peut être le symptôme d'une névrite optique",
+        "Peut traduire une compression des voies optiques par un processus tumoral",
+        "S'accompagne toujours d'un fond d'œil anormal"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Scotome = lacune du champ visuel **d'un œil**, central ou périphérique ; névrite optique ou compression tumorale ; dans ces cas, le **fond d'œil est normal**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "nc.opt.nevrite",
+      "type": "qcm",
+      "section": "opt",
+      "tags": [],
+      "question": "La névrite optique :",
+      "options": [
+        "Est un processus inflammatoire atteignant le nerf optique",
+        "Peut se manifester par un scotome",
+        "S'accompagne dans ce cas d'un fond d'œil normal",
+        "Est une hémianopsie bitemporale"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Névrite optique = **inflammation du nerf optique**, symptôme possible : **scotome** ; FO **normal**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "nc.opt.hemianopsie-def",
+      "type": "qcm",
+      "section": "opt",
+      "tags": [],
+      "question": "L'hémianopsie :",
+      "options": [
+        "Est un déficit bilatéral",
+        "Supprime une partie des champs visuels des deux yeux",
+        "A une valeur localisatrice importante",
+        "Est une lacune du champ visuel d'un seul œil"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Hémianopsie = déficit **bilatéral** supprimant une partie des champs visuels **des deux yeux**, à **valeur localisatrice importante**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "nc.opt.verticale-laterale",
+      "type": "qcm",
+      "section": "opt",
+      "tags": [],
+      "question": "Selon le cours, concernant les hémianopsies :",
+      "options": [
+        "L'hémianopsie verticale correspond à une frontière horizontale entre champ anopsique et champ normal",
+        "L'hémianopsie latérale correspond à une frontière verticale",
+        "L'hémianopsie latérale correspond à une frontière horizontale",
+        "L'hémianopsie verticale correspond à une frontière verticale"
+      ],
+      "answers": [0, 1],
+      "explanation": "**Verticale** : frontière **horizontale** (moitié supérieure ou inférieure). **Latérale** : frontière **verticale**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "nc.opt.heteronyme",
+      "type": "qcm",
+      "section": "opt",
+      "tags": [],
+      "question": "L'hémianopsie latérale hétéronyme :",
+      "options": [
+        "Est le plus souvent bitemporale",
+        "Est beaucoup plus rarement binasale",
+        "Est le signe d'une lésion chiasmatique",
+        "A une grande valeur diagnostique des lésions hypophysaires et hypothalamiques",
+        "Est l'indice d'une lésion rétro-chiasmatique"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Hétéronyme : le plus souvent **bitemporale** (rarement binasale), signe d'une **lésion chiasmatique** → lésions **hypophysaires et hypothalamiques**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "nc.opt.homonyme",
+      "type": "qcm",
+      "section": "opt",
+      "tags": [],
+      "question": "L'hémianopsie latérale homonyme :",
+      "options": [
+        "Se traduit par une amputation du champ visuel droit ou gauche",
+        "Est l'indice d'une lésion des voies optiques rétro-chiasmatiques",
+        "Est l'anomalie la plus fréquente",
+        "Est le signe d'une lésion chiasmatique",
+        "Est le plus souvent bitemporale"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Homonyme : amputation du champ **droit ou gauche**, lésion **rétro-chiasmatique**, anomalie **la plus fréquente**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "nc.opt.hlh-droite",
+      "type": "qcm",
+      "section": "opt",
+      "tags": [],
+      "question": "Une hémianopsie latérale homonyme droite intéresse :",
+      "options": [
+        "Le champ temporal de l'œil droit et le champ nasal de l'œil gauche",
+        "Le champ nasal de l'œil droit et le champ temporal de l'œil gauche",
+        "Les deux champs temporaux",
+        "Les deux champs nasaux",
+        "Tout le champ visuel de l'œil droit"
+      ],
+      "answers": [0],
+      "explanation": "HLH droite = champ **temporal de l'œil droit** + champ **nasal de l'œil gauche** (tout l'hémichamp droit).",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "nc.opt.bitemp-qcs",
+      "type": "qcm",
+      "section": "opt",
+      "tags": [],
+      "question": "Une hémianopsie bitemporale oriente vers une lésion :",
+      "options": [
+        "Chiasmatique",
+        "Rétro-chiasmatique",
+        "Du nerf optique unilatéral",
+        "Du cortex occipital unilatéral",
+        "De la rétine"
+      ],
+      "answers": [0],
+      "explanation": "Hémianopsie bitemporale (hétéronyme) = lésion **chiasmatique**, notamment hypophysaire ou hypothalamique.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "nc.opt.cecite",
+      "type": "qcm",
+      "section": "opt",
+      "tags": [],
+      "question": "Une cécité unilatérale (amaurose d'un œil) correspond à une lésion :",
+      "options": [
+        "Du nerf optique de cet œil",
+        "Du chiasma",
+        "De la bandelette optique",
+        "Des radiations optiques",
+        "Du cortex occipital"
+      ],
+      "answers": [0],
+      "explanation": "Schéma du cours : lésion **1** (nerf optique) → **cécité unilatérale**. Chiasma → bitemporale ; rétro-chiasmatique → HLH.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "nc.opt.quadranopsie",
+      "type": "qcm",
+      "section": "opt",
+      "tags": [],
+      "question": "Une quadranopsie latérale homonyme traduit, comme l'hémianopsie latérale homonyme, une lésion :",
+      "options": ["Rétro-chiasmatique", "Chiasmatique", "Du nerf optique", "Rétinienne"],
+      "answers": [0],
+      "explanation": "Les déficits **homonymes** (hémianopsie, quadranopsie) traduisent une atteinte **rétro-chiasmatique** (radiations optiques, cortex).",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "nc.opt.hlh-cloze",
+      "type": "cloze",
+      "section": "opt",
+      "tags": [],
+      "text": "L'hémianopsie latérale {{c1::homonyme}} traduit une lésion rétro-chiasmatique ; l'hémianopsie {{c2::bitemporale}} traduit une lésion chiasmatique.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "nc.fo.papille",
+      "type": "qcm",
+      "section": "fo",
+      "tags": [],
+      "question": "La papille normale à l'ophtalmoscope :",
+      "options": [
+        "Apparaît comme un disque régulier",
+        "A un contour net",
+        "Est de coloration blanc rosé",
+        "Correspond au point de réunion des fibres nerveuses de la rétine",
+        "Est le point d'où partent les artères et veines rétiniennes"
+      ],
+      "answers": [0, 1, 2, 3, 4],
+      "explanation": "Disque **régulier**, contour **net**, **blanc rosé** ; réunion des fibres rétiniennes ; de son centre partent les **artères et veines rétiniennes**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "nc.fo.lesions-papille",
+      "type": "qcm",
+      "section": "fo",
+      "tags": [],
+      "question": "Les principales lésions de la papille sont :",
+      "options": ["La stase", "L'inflammation", "L'atrophie", "Le scotome", "L'hémianopsie"],
+      "answers": [0, 1, 2],
+      "explanation": "Trois lésions principales : **stase, inflammation (papillite), atrophie**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "nc.fo.fo-technique",
+      "type": "qcm",
+      "section": "fo",
+      "tags": [],
+      "question": "Le fond d'œil :",
+      "options": [
+        "Se fait à l'aide d'un ophtalmoscope",
+        "Se fait après dilatation pupillaire par un mydriatique",
+        "Permet l'étude de la papille, des vaisseaux et de la rétine",
+        "Est important pour le diagnostic des lésions de la rétine et du nerf optique",
+        "Se fait après instillation d'un myotique"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Ophtalmoscope après **mydriatique** ; étude de la **papille, des vaisseaux et de la rétine**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "nc.fo.oedeme",
+      "type": "qcm",
+      "section": "fo",
+      "tags": [],
+      "question": "L'œdème papillaire se reconnaît à un signe principal :",
+      "options": [
+        "Le flou des bords papillaires",
+        "La pâleur de la papille",
+        "La papille nacrée",
+        "Les tubercules de Bouchut",
+        "Le rétrécissement artériel"
+      ],
+      "answers": [0],
+      "explanation": "La stase débute par l'œdème papillaire dont le signe principal est le **flou des bords papillaires**.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "nc.fo.stase",
+      "type": "qcm",
+      "section": "fo",
+      "tags": [],
+      "question": "La stase papillaire constituée associe :",
+      "options": [
+        "Une saillie de la papille",
+        "Un flou des bords",
+        "Une dilatation veineuse",
+        "Une papille pâle et nacrée",
+        "Une constriction veineuse"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Stase constituée : **saillie** de la papille + **flou des bords** + **dilatation veineuse**.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "nc.fo.stase-cause",
+      "type": "qcm",
+      "section": "fo",
+      "tags": [],
+      "question": "La cause majeure de la stase papillaire est :",
+      "options": [
+        "L'hypertension intracrânienne liée à une tumeur cérébrale",
+        "La névrite optique rétrobulbaire",
+        "L'HTA",
+        "L'hypercapnie",
+        "La méningite tuberculeuse"
+      ],
+      "answers": [0],
+      "explanation": "Cause majeure : **HTIC liée à une tumeur cérébrale**. L'HTA, les méningites subaiguës et l'hypercapnie sont d'autres causes possibles.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "nc.fo.oedeme-autres",
+      "type": "qcm",
+      "section": "fo",
+      "tags": [],
+      "question": "Un œdème papillaire n'est pas synonyme de tumeur cérébrale ; il peut se voir au cours de :",
+      "options": [
+        "L'HTA",
+        "Méningites subaiguës (méningite tuberculeuse)",
+        "Certains troubles métaboliques (hypercapnie)",
+        "L'anosmie congénitale"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Autres causes : **HTA**, **méningites subaiguës** (tuberculeuse), **troubles métaboliques** (hypercapnie).",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "nc.fo.papillite",
+      "type": "qcm",
+      "section": "fo",
+      "tags": [],
+      "question": "La papillite :",
+      "options": [
+        "Est une inflammation du nerf optique intéressant la papille",
+        "Est le plus souvent unilatérale",
+        "Est le plus souvent bilatérale",
+        "Est due à l'HTIC"
+      ],
+      "answers": [0, 1],
+      "explanation": "Papillite = inflammation du nerf optique **intéressant la papille**, **le plus souvent unilatérale**.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "nc.fo.atrophie",
+      "type": "qcm",
+      "section": "fo",
+      "tags": [],
+      "question": "L'atrophie optique :",
+      "options": [
+        "La papille apparaît pâle, nacrée, décolorée",
+        "Peut être secondaire à une stase papillaire prolongée",
+        "Peut être secondaire à une papillite ou une névrite optique rétrobulbaire",
+        "S'accompagne d'une baisse de l'acuité visuelle",
+        "Se reconnaît au flou des bords papillaires"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Papille **pâle, nacrée, décolorée** ; secondaire à une **stase prolongée**, une **papillite** ou une **névrite optique rétrobulbaire** ; **baisse de l'acuité visuelle**.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "nc.fo.vaisseaux",
+      "type": "qcm",
+      "section": "fo",
+      "tags": [],
+      "question": "Au fond d'œil, concernant les vaisseaux et la rétine :",
+      "options": [
+        "Artères et veines sont modifiées au cours de l'HTA",
+        "Leur aspect permet d'apprécier la gravité de l'HTA",
+        "Les tubercules de Bouchut se voient dans la méningite tuberculeuse",
+        "Les tubercules de Bouchut se voient dans la stase papillaire tumorale"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Vaisseaux modifiés dans l'**HTA** (gravité) ; rétine : **tubercules de Bouchut** au cours de la **méningite tuberculeuse**.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "nc.fo.bouchut",
+      "type": "cloze",
+      "section": "fo",
+      "tags": [],
+      "text": "Les tubercules de {{c1::Bouchut}}, visibles sur la rétine au fond d'œil, se voient au cours de la méningite {{c2::tuberculeuse}}.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "nc.fo.stase-cloze",
+      "type": "cloze",
+      "section": "fo",
+      "tags": [],
+      "text": "La stase papillaire constituée associe une saillie de la papille, un {{c1::flou des bords}} et une {{c2::dilatation veineuse}} ; sa cause majeure est l'{{c3::hypertension intracrânienne}}.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "nc.oculo.etude",
+      "type": "qcm",
+      "section": "oculo",
+      "tags": [],
+      "question": "L'étude de l'oculomotricité comprend :",
+      "options": [
+        "L'étude des mouvements des globes oculaires",
+        "L'étude des mouvements des paupières",
+        "L'étude de la motilité propre des pupilles",
+        "L'étude de l'acuité visuelle"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Trois volets : mouvements des **globes**, des **paupières**, motilité des **pupilles**.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "nc.oculo.iii-muscles",
+      "type": "qcm",
+      "section": "oculo",
+      "tags": [],
+      "question": "Le III (moteur oculaire commun) innerve :",
+      "options": [
+        "Le droit supérieur",
+        "Le droit inférieur",
+        "Le droit interne",
+        "Le petit oblique",
+        "Le droit externe"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Le III innerve **droit supérieur, droit inférieur, droit interne, petit oblique**. Le droit externe dépend du **VI**.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "nc.oculo.iv-muscle",
+      "type": "qcm",
+      "section": "oculo",
+      "tags": [],
+      "question": "Le IV (nerf pathétique) innerve :",
+      "options": [
+        "Le grand oblique",
+        "Le petit oblique",
+        "Le droit externe",
+        "Le droit interne",
+        "Le releveur de la paupière"
+      ],
+      "answers": [0],
+      "explanation": "Le **IV** innerve le **grand oblique** (oblique supérieur).",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "nc.oculo.vi-muscle",
+      "type": "qcm",
+      "section": "oculo",
+      "tags": [],
+      "question": "Le VI (nerf moteur oculaire externe) innerve :",
+      "options": [
+        "Le droit externe",
+        "Le droit interne",
+        "Le grand oblique",
+        "Le droit inférieur",
+        "L'orbiculaire"
+      ],
+      "answers": [0],
+      "explanation": "Le **VI** innerve le **droit externe** (droit latéral).",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "nc.oculo.oculo-cloze",
+      "type": "cloze",
+      "section": "oculo",
+      "tags": [],
+      "text": "Le IV innerve le {{c1::grand oblique}} ; le VI innerve le {{c2::droit externe}} ; le III innerve tous les autres muscles oculomoteurs.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "nc.oculo.paupieres",
+      "type": "qcm",
+      "section": "oculo",
+      "tags": [],
+      "question": "Les mouvements des paupières dépendent de deux muscles antagonistes :",
+      "options": [
+        "Le releveur de la paupière supérieure",
+        "L'orbiculaire",
+        "Le grand oblique",
+        "Le droit supérieur",
+        "Le masséter"
+      ],
+      "answers": [0, 1],
+      "explanation": "**Releveur** (ouverture) et **orbiculaire** (fermeture active).",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "nc.oculo.releveur",
+      "type": "qcm",
+      "section": "oculo",
+      "tags": [],
+      "question": "Le releveur de la paupière supérieure :",
+      "options": [
+        "Permet l'ouverture de la paupière",
+        "Comporte un muscle strié innervé par le III",
+        "Comporte un muscle lisse innervé par les fibres sympathiques",
+        "Est innervé par le VII",
+        "Permet la fermeture active de la paupière"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Releveur = **muscle strié (III)** + **muscle lisse (sympathique)** ; il **ouvre** la paupière.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "nc.oculo.orbiculaire",
+      "type": "qcm",
+      "section": "oculo",
+      "tags": [],
+      "question": "L'orbiculaire des paupières :",
+      "options": [
+        "Permet la fermeture active de la paupière",
+        "Est innervé par le VII",
+        "Est innervé par le III",
+        "Permet l'ouverture de la paupière"
+      ],
+      "answers": [0, 1],
+      "explanation": "L'orbiculaire assure la **fermeture active** ; il est innervé par le **VII**.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "nc.oculo.ptosis",
+      "type": "qcm",
+      "section": "oculo",
+      "tags": [],
+      "question": "Un ptosis (chute de la paupière supérieure) peut s'observer :",
+      "options": [
+        "En cas de paralysie du III",
+        "En cas de paralysie des fibres sympathiques",
+        "En cas de paralysie du VII",
+        "En cas de paralysie du VI"
+      ],
+      "answers": [0, 1],
+      "explanation": "Ptosis = paralysie du **releveur** : **paralysie du III** ou **paralysie des fibres sympathiques**. Le VII ferme l'œil (paralysie → lagophtalmie).",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "nc.oculo.pupille",
+      "type": "qcm",
+      "section": "oculo",
+      "tags": [],
+      "question": "La motilité des pupilles :",
+      "options": [
+        "Les constricteurs sont innervés par des fibres parasympathiques qui cheminent avec le III",
+        "Les dilatateurs sont innervés par les fibres sympathiques",
+        "Les constricteurs sont innervés par le sympathique",
+        "Les dilatateurs sont innervés par le III"
+      ],
+      "answers": [0, 1],
+      "explanation": "**Constricteurs** : parasympathique **avec le III** (myosis). **Dilatateurs** : **sympathique** (mydriase).",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "nc.oculo.photomoteur",
+      "type": "qcm",
+      "section": "oculo",
+      "tags": [],
+      "question": "Le réflexe photomoteur :",
+      "options": [
+        "S'étudie en demi-obscurité",
+        "Le sujet fixe un point devant lui et on éclaire latéralement chaque œil",
+        "La réponse normale est un myosis de l'œil éclairé",
+        "La réponse normale comporte aussi un myosis de l'autre œil",
+        "La réponse normale est une mydriase"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "En **demi-obscurité**, éclairage latéral de chaque œil : **myosis de l'œil éclairé et de l'autre œil**.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "nc.oculo.accommodation",
+      "type": "qcm",
+      "section": "oculo",
+      "tags": [],
+      "question": "Le réflexe d'accommodation-convergence :",
+      "options": [
+        "Est aussi appelé réflexe d'accommodation à la distance",
+        "Consiste à faire fixer un objet éloigné puis à le rapprocher progressivement",
+        "L'accommodation s'accompagne d'un myosis",
+        "L'accommodation s'accompagne d'une mydriase"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Objet éloigné rapproché progressivement : l'accommodation s'accompagne d'un **myosis**.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "nc.oculo.paralysie-iii",
+      "type": "qcm",
+      "section": "oculo",
+      "tags": [],
+      "question": "La paralysie du III associe :",
+      "options": [
+        "Un ptosis",
+        "Un strabisme divergent",
+        "Une impossibilité de mouvoir le globe en haut, en bas et en dedans",
+        "Une mydriase aréactive",
+        "Un strabisme convergent"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Paralysie du III : **ptosis**, **strabisme divergent** (impossible en haut, en bas, en dedans), **mydriase aréactive** (abolition du photomoteur et de l'accommodation).",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "nc.oculo.iii-mydriase",
+      "type": "qcm",
+      "section": "oculo",
+      "tags": [],
+      "question": "Dans la paralysie du III, la mydriase :",
+      "options": [
+        "Est aréactive",
+        "S'accompagne d'une abolition du réflexe photomoteur",
+        "S'accompagne d'une abolition du réflexe d'accommodation",
+        "Est remplacée par un myosis"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Les fibres parasympathiques constrictrices cheminent avec le III : **mydriase aréactive**, photomoteur et accommodation **abolis**.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "nc.oculo.paralysie-iv",
+      "type": "qcm",
+      "section": "oculo",
+      "tags": [],
+      "question": "La paralysie du IV :",
+      "options": [
+        "Entraîne une diplopie verticale",
+        "La diplopie apparaît dans le regard vers le bas et vers le côté sain",
+        "Le sujet incline la tête sur l'épaule du côté sain",
+        "Le sujet tourne la tête vers le côté sain",
+        "Entraîne une diplopie horizontale"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "IV : diplopie **verticale** dans le regard **vers le bas et vers le côté sain** ; compensation : tête **inclinée sur l'épaule du côté sain** et **tournée vers ce côté**.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "nc.oculo.paralysie-vi",
+      "type": "qcm",
+      "section": "oculo",
+      "tags": [],
+      "question": "La paralysie du VI associe :",
+      "options": [
+        "Une diplopie horizontale",
+        "Un strabisme convergent",
+        "Une diplopie verticale",
+        "Un strabisme divergent",
+        "Un ptosis"
+      ],
+      "answers": [0, 1],
+      "explanation": "VI (droit externe) : **diplopie horizontale** + **strabisme convergent**.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "nc.oculo.diplopie-qcs",
+      "type": "qcm",
+      "section": "oculo",
+      "tags": [],
+      "question": "Une diplopie verticale dans le regard vers le bas évoque une paralysie du :",
+      "options": ["IV", "VI", "VII", "XII", "V"],
+      "answers": [0],
+      "explanation": "Diplopie **verticale** vers le bas et le côté sain = **IV** ; diplopie **horizontale** = **VI**.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "nc.oculo.strabisme-assoc",
+      "type": "qcm",
+      "section": "oculo",
+      "tags": [],
+      "question": "Associations exactes (paralysie → strabisme) :",
+      "options": [
+        "III → strabisme divergent",
+        "VI → strabisme convergent",
+        "III → strabisme convergent",
+        "VI → strabisme divergent"
+      ],
+      "answers": [0, 1],
+      "explanation": "Le droit interne (III) paralysé → œil en dehors (**divergent**). Le droit externe (VI) paralysé → œil en dedans (**convergent**).",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "nc.oculo.cbh",
+      "type": "qcm",
+      "section": "oculo",
+      "tags": [],
+      "question": "Le syndrome de Claude Bernard-Horner :",
+      "options": [
+        "Est réalisé par la paralysie du sympathique cervical supérieur",
+        "Comporte un rétrécissement de la fente palpébrale dû à un ptosis modéré",
+        "Comporte une énophtalmie",
+        "Comporte un myosis",
+        "Comporte une mydriase"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Paralysie du **sympathique cervical supérieur** : **ptosis modéré** (fente palpébrale rétrécie), **énophtalmie**, **myosis**.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "nc.oculo.cbh-vs-iii",
+      "type": "qcm",
+      "section": "oculo",
+      "tags": [],
+      "question": "Pour distinguer un ptosis par paralysie du III d'un syndrome de Claude Bernard-Horner :",
+      "options": [
+        "Le III s'accompagne d'une mydriase",
+        "Le Claude Bernard-Horner s'accompagne d'un myosis",
+        "Le III s'accompagne d'un myosis",
+        "Le Claude Bernard-Horner s'accompagne d'une mydriase aréactive"
+      ],
+      "answers": [0, 1],
+      "explanation": "III : ptosis + **mydriase** aréactive + strabisme divergent. CBH : ptosis **modéré** + **myosis** + énophtalmie.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "nc.oculo.cbh-cloze",
+      "type": "cloze",
+      "section": "oculo",
+      "tags": [],
+      "text": "Le syndrome de Claude Bernard-Horner associe un ptosis modéré, une {{c1::énophtalmie}} et un {{c2::myosis}} ; il est dû à une paralysie du {{c3::sympathique cervical supérieur}}.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "nc.v.mixte",
+      "type": "qcm",
+      "section": "v",
+      "tags": [],
+      "question": "Le trijumeau (V) :",
+      "options": [
+        "Est un nerf mixte, moteur et sensitif",
+        "Le V moteur est responsable des mouvements de la mâchoire",
+        "Le V sensitif assure l'innervation sensitive de la face par trois branches",
+        "Est un nerf purement sensoriel",
+        "Innerve les muscles de la mimique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "V = nerf **mixte** : moteur (mâchoire) et sensitif (face, 3 branches). La mimique dépend du **VII**.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "nc.v.v-moteur",
+      "type": "qcm",
+      "section": "v",
+      "tags": [],
+      "question": "Le V moteur innerve les muscles :",
+      "options": ["Masséter", "Temporal", "Ptérygoïdiens", "Orbiculaire", "Peaucier du cou"],
+      "answers": [0, 1, 2],
+      "explanation": "V moteur : **masséter, temporal, ptérygoïdiens**.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "nc.v.masseter",
+      "type": "qcm",
+      "section": "v",
+      "tags": [],
+      "question": "Pour examiner le masséter et le temporal :",
+      "options": [
+        "On demande au sujet de mordre un abaisse-langue",
+        "On tire sur l'abaisse-langue pour l'arracher",
+        "On palpe les muscles pour déceler une asymétrie de contraction",
+        "On demande au sujet de gonfler les joues"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Mordre un **abaisse-langue** que l'on tire, et **palper** les muscles à la recherche d'une asymétrie.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "nc.v.pterygo",
+      "type": "qcm",
+      "section": "v",
+      "tags": [],
+      "question": "Les muscles ptérygoïdiens :",
+      "options": [
+        "Déplacent la mâchoire vers l'avant",
+        "Déplacent la mâchoire vers le côté opposé",
+        "S'explorent en demandant de déplacer la mâchoire de côté contre résistance",
+        "Ferment la paupière"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Les ptérygoïdiens déplacent la mâchoire **vers l'avant et le côté opposé** ; exploration : diduction contre résistance.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "nc.v.v1",
+      "type": "qcm",
+      "section": "v",
+      "tags": [],
+      "question": "La branche ophtalmique du V assure la sensibilité :",
+      "options": [
+        "Des téguments de la partie antérieure du cuir chevelu, du front et de la paupière supérieure",
+        "De la racine et du dos du nez",
+        "Du globe oculaire (fibres afférentes du réflexe cornéen)",
+        "Des fosses nasales et des sinus",
+        "Du menton et de la lèvre inférieure"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Ophtalmique : cuir chevelu antérieur, front, **paupière supérieure**, racine et dos du nez, **globe oculaire** (afférence du réflexe cornéen), fosses nasales, sinus.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "nc.v.v2",
+      "type": "qcm",
+      "section": "v",
+      "tags": [],
+      "question": "Le nerf maxillaire supérieur assure la sensibilité :",
+      "options": [
+        "De la paupière inférieure",
+        "De la pommette",
+        "De l'aile du nez et de la lèvre supérieure",
+        "Des gencives et dents du maxillaire supérieur",
+        "De la sensibilité générale de la langue"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "V2 : **paupière inférieure, pommette, aile du nez, lèvre supérieure**, gencives et dents du maxillaire supérieur.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "nc.v.v3",
+      "type": "qcm",
+      "section": "v",
+      "tags": [],
+      "question": "Le nerf maxillaire inférieur assure l'innervation sensitive :",
+      "options": [
+        "De la région temporale",
+        "De la joue et du menton",
+        "De la lèvre inférieure, de la gencive et des dents du maxillaire inférieur",
+        "De la sensibilité générale de la langue",
+        "De la paupière supérieure"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "V3 : région temporale, joue, **menton**, **lèvre inférieure**, gencive et dents inférieures, **sensibilité générale de la langue**.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "nc.v.v-branche-qcs",
+      "type": "qcm",
+      "section": "v",
+      "tags": [],
+      "question": "La sensibilité générale de la langue dépend :",
+      "options": [
+        "Du nerf maxillaire inférieur (V3)",
+        "Du nerf ophtalmique (V1)",
+        "Du nerf maxillaire supérieur (V2)",
+        "De l'intermédiaire de Wrisberg",
+        "Du grand hypoglosse"
+      ],
+      "answers": [0],
+      "explanation": "La **sensibilité générale** de la langue dépend du **V3** ; le goût des 2/3 antérieurs de l'intermédiaire de Wrisberg, celui du 1/3 postérieur du IX ; la motricité du XII.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "nc.v.exploration-face",
+      "type": "qcm",
+      "section": "v",
+      "tags": [],
+      "question": "L'exploration de la sensibilité de la face se fait à l'aide :",
+      "options": [
+        "D'un coton (sensibilité tactile)",
+        "D'une épingle (sensibilité douloureuse)",
+        "De tubes chaud et froid (sensibilité thermique)",
+        "D'un diapason posé sur la mastoïde"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Coton = tactile ; épingle = douloureuse ; tubes chaud/froid = thermique.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "nc.v.corneen",
+      "type": "qcm",
+      "section": "v",
+      "tags": [],
+      "question": "Le réflexe cornéen :",
+      "options": [
+        "Dépend de la branche ophtalmique pour sa voie afférente",
+        "Se recherche en touchant légèrement la cornée avec un brin de coton",
+        "La réponse normale est la fermeture de la paupière supérieure",
+        "Nécessite que le nerf facial soit indemne (voie efférente)",
+        "Dépend du III pour sa voie efférente"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Afférence : **V1 (ophtalmique)** ; efférence : **VII** ; réponse normale : **fermeture de la paupière**.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "nc.v.corneen-cloze",
+      "type": "cloze",
+      "section": "v",
+      "tags": [],
+      "text": "La voie afférente du réflexe cornéen passe par la branche {{c1::ophtalmique}} du V ; sa voie efférente passe par le nerf {{c2::facial}}.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "nc.vii.constitution",
+      "type": "qcm",
+      "section": "vii",
+      "tags": [],
+      "question": "Le nerf facial (VII) :",
+      "options": [
+        "Est un nerf mixte",
+        "Comporte le VII moteur qui innerve les muscles de la face et le peaucier du cou",
+        "Comporte l'intermédiaire de Wrisberg",
+        "L'intermédiaire de Wrisberg contient des fibres sensitives, sensorielles et parasympathiques",
+        "Est un nerf exclusivement moteur"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "VII = **VII moteur** (muscles de la face, **peaucier du cou**) + **intermédiaire de Wrisberg** (sensitif, sensoriel, parasympathique).",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "nc.vii.pfp-def",
+      "type": "qcm",
+      "section": "vii",
+      "tags": [],
+      "question": "La paralysie faciale périphérique :",
+      "options": [
+        "Résulte d'une lésion du noyau du VII (ou du nerf)",
+        "Porte sur l'ensemble des muscles de l'hémiface",
+        "Siège du même côté que la lésion",
+        "L'hémiface atteinte apparaît hypotonique et immobile",
+        "Respecte le territoire facial supérieur"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "PFP : **toute l'hémiface**, **du même côté que la lésion**, hypotonique et immobile. C'est la PF **centrale** qui respecte le territoire supérieur.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "nc.vii.pfp-sup",
+      "type": "qcm",
+      "section": "vii",
+      "tags": [],
+      "question": "À l'étage supérieur, la paralysie faciale périphérique comporte :",
+      "options": [
+        "Un effacement des rides du front",
+        "Un élargissement de la fente palpébrale avec abaissement de la paupière inférieure",
+        "Une lagophtalmie",
+        "Une abolition du réflexe cornéen",
+        "Un ptosis"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Étage supérieur : **rides du front effacées**, fente palpébrale **élargie**, **lagophtalmie** + signe de Charles Bell, **réflexe cornéen aboli**, absence d'occlusion à la menace.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "nc.vii.lagophtalmie",
+      "type": "qcm",
+      "section": "vii",
+      "tags": [],
+      "question": "La lagophtalmie est :",
+      "options": [
+        "L'impossibilité de fermer l'œil",
+        "La chute de la paupière supérieure",
+        "L'enfoncement du globe oculaire",
+        "Une diplopie horizontale",
+        "Un rétrécissement de la fente palpébrale"
+      ],
+      "answers": [0],
+      "explanation": "**Lagophtalmie** = impossibilité de **fermer l'œil** (paralysie de l'orbiculaire, VII).",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "nc.vii.charles-bell",
+      "type": "qcm",
+      "section": "vii",
+      "tags": [],
+      "question": "Le signe de Charles Bell :",
+      "options": [
+        "S'observe lors de la tentative d'occlusion palpébrale",
+        "L'œil reste ouvert",
+        "Le globe se déplace en haut et en dehors",
+        "Est dû à la contraction synergique du droit supérieur",
+        "Est présent dans la paralysie faciale centrale"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "À la tentative d'occlusion, l'œil reste ouvert et le globe part **en haut et en dehors** (synergie du **droit supérieur**). **Absent** dans la PF centrale.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "nc.vii.pfp-inf",
+      "type": "qcm",
+      "section": "vii",
+      "tags": [],
+      "question": "À l'étage inférieur, la paralysie faciale périphérique comporte :",
+      "options": [
+        "Un effacement du pli nasogénien",
+        "Une chute de la commissure labiale",
+        "Une bouche attirée vers le côté sain",
+        "L'impossibilité de sourire, gonfler la joue, siffler",
+        "Une bouche attirée vers le côté paralysé"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Étage inférieur : **pli nasogénien effacé**, **commissure abaissée**, bouche attirée vers le **côté sain**, impossible de sourire, gonfler la joue, siffler ; signe du peaucier.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "nc.vii.peaucier",
+      "type": "qcm",
+      "section": "vii",
+      "tags": [],
+      "question": "Le signe du peaucier de Babinski :",
+      "options": [
+        "Le peaucier du cou ne se contracte pas à l'ouverture contrariée de la bouche",
+        "Est un signe de l'étage inférieur de la PFP",
+        "Correspond à une extension du gros orteil",
+        "Est un signe de paralysie du XI"
+      ],
+      "answers": [0, 1],
+      "explanation": "Signe du **peaucier** : absence de contraction du peaucier du cou à l'**ouverture contrariée de la bouche** (étage inférieur).",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "nc.vii.pfc",
+      "type": "qcm",
+      "section": "vii",
+      "tags": [],
+      "question": "La paralysie faciale centrale :",
+      "options": [
+        "Est due à une lésion supra-nucléaire",
+        "Accompagne le plus souvent une hémiplégie",
+        "Respecte le territoire facial supérieur",
+        "Prédomine sur le territoire facial inférieur",
+        "Siège du même côté que la lésion"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "PFC : lésion **supra-nucléaire**, souvent avec **hémiplégie**, **respecte le facial supérieur**, prédomine en **inférieur**, **du côté opposé** à la lésion.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "nc.vii.pfc-explication",
+      "type": "qcm",
+      "section": "vii",
+      "tags": [],
+      "question": "La paralysie faciale centrale respecte le territoire facial supérieur car :",
+      "options": [
+        "Le noyau du facial supérieur reçoit une innervation des deux hémisphères",
+        "Le noyau du facial inférieur ne reçoit une innervation que de l'hémisphère controlatéral",
+        "Le facial supérieur dépend du V",
+        "Le facial supérieur n'a pas de représentation corticale"
+      ],
+      "answers": [0, 1],
+      "explanation": "Le facial **supérieur** a une **représentation corticale bilatérale** ; le facial **inférieur** ne reçoit que l'hémisphère **controlatéral**.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "nc.vii.pfc-bell",
+      "type": "qcm",
+      "section": "vii",
+      "tags": [],
+      "question": "Dans la paralysie faciale centrale :",
+      "options": [
+        "Il n'y a pas de signe de Charles Bell",
+        "Le déficit siège du côté opposé à la lésion",
+        "Chez le comateux, on la met en évidence par la manœuvre de Pierre Marie et Foix",
+        "Le signe de Charles Bell est constant"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Pas de Charles Bell** (territoire supérieur respecté) ; côté **opposé** ; chez le comateux : **Pierre Marie et Foix** (grimace du côté sain).",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "nc.vii.pfp-vs-pfc",
+      "type": "qcm",
+      "section": "vii",
+      "tags": [],
+      "question": "Un argument en faveur d'une paralysie faciale **périphérique** plutôt que centrale :",
+      "options": [
+        "Effacement des rides du front",
+        "Signe de Charles Bell",
+        "Abolition du réflexe cornéen",
+        "Chute de la commissure labiale isolée"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "L'atteinte du **territoire supérieur** (rides du front, Charles Bell, réflexe cornéen) signe la PF **périphérique** ; la chute de la commissure existe dans les deux.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "nc.vii.wrisberg",
+      "type": "qcm",
+      "section": "vii",
+      "tags": [],
+      "question": "L'intermédiaire de Wrisberg possède trois fonctions :",
+      "options": [
+        "Sensitive : zone de Ramsay-Hunt",
+        "Sensorielle : goût des deux tiers antérieurs de la langue",
+        "Sécrétoire : glandes lacrymales, nasales et salivaires",
+        "Motrice : muscles de la face"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Wrisberg : **sensitive** (Ramsay-Hunt), **sensorielle** (goût 2/3 antérieurs), **sécrétoire** (lacrymales, cavité nasale, sous-maxillaire, sublinguale).",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "nc.vii.ramsay-hunt",
+      "type": "qcm",
+      "section": "vii",
+      "tags": [],
+      "question": "La zone de Ramsay-Hunt correspond :",
+      "options": [
+        "Au conduit auditif externe",
+        "Au pavillon de l'oreille",
+        "Au tiers postérieur de la langue",
+        "À la paupière supérieure",
+        "À l'oreille moyenne"
+      ],
+      "answers": [0, 1],
+      "explanation": "Zone de **Ramsay-Hunt** = **conduit auditif externe** et **pavillon de l'oreille** (sensibilité par l'intermédiaire de Wrisberg).",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "nc.vii.wrisberg-glandes",
+      "type": "qcm",
+      "section": "vii",
+      "tags": [],
+      "question": "Les fibres parasympathiques de l'intermédiaire de Wrisberg innervent :",
+      "options": [
+        "Les glandes lacrymales",
+        "Les glandes de la cavité nasale",
+        "La glande sous-maxillaire",
+        "La glande sublinguale",
+        "La glande parotide"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Wrisberg : lacrymales, cavité nasale, **sous-maxillaire** et **sublinguale**. La **parotide** dépend du **IX**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "nc.vii.gout",
+      "type": "cloze",
+      "section": "vii",
+      "tags": [],
+      "text": "Le goût des deux tiers {{c1::antérieurs}} de la langue dépend de l'intermédiaire de Wrisberg (VII) ; celui du tiers {{c2::postérieur}} dépend du glosso-pharyngien (IX).",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "nc.vii.pfc-cloze",
+      "type": "cloze",
+      "section": "vii",
+      "tags": [],
+      "text": "La paralysie faciale centrale respecte le territoire facial {{c1::supérieur}} car celui-ci a une représentation corticale {{c2::bilatérale}}.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "nc.viii.cochleaire",
+      "type": "qcm",
+      "section": "viii",
+      "tags": [],
+      "question": "Le nerf cochléaire :",
+      "options": [
+        "Est le nerf de l'audition",
+        "Son atteinte peut donner des acouphènes",
+        "Son atteinte peut donner une hypoacousie",
+        "Est le nerf de l'équilibration"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Cochléaire = **audition** : acouphènes (bourdonnements, sifflements) et hypoacousie. L'équilibration dépend du **vestibulaire**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "nc.viii.acouphenes",
+      "type": "qcm",
+      "section": "viii",
+      "tags": [],
+      "question": "Les acouphènes sont :",
+      "options": [
+        "Des bourdonnements ou des sifflements",
+        "Une diminution de l'acuité auditive",
+        "Une perte de l'odorat",
+        "Des vertiges rotatoires"
+      ],
+      "answers": [0],
+      "explanation": "Acouphènes = **bourdonnements ou sifflements**. L'hypoacousie = diminution de l'acuité auditive.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "nc.viii.voix-chuchotee",
+      "type": "qcm",
+      "section": "viii",
+      "tags": [],
+      "question": "L'épreuve de la voix chuchotée :",
+      "options": [
+        "Le sujet est placé de profil",
+        "On lui fait entendre la voix chuchotée ou le tic-tac d'une montre",
+        "Se fait alternativement pour chaque oreille, l'autre étant obturée",
+        "Permet de distinguer surdité de transmission et de perception"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Sujet **de profil**, voix chuchotée ou **tic-tac d'une montre**, chaque oreille l'autre obturée. Le **diapason** précise le type de surdité.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "nc.viii.diapason",
+      "type": "qcm",
+      "section": "viii",
+      "tags": [],
+      "question": "L'épreuve au diapason permet de distinguer :",
+      "options": [
+        "La surdité de transmission (oreille externe ou moyenne)",
+        "La surdité de perception (oreille interne ou nerf auditif)",
+        "L'anosmie de l'agueusie",
+        "La surdité centrale corticale"
+      ],
+      "answers": [0, 1],
+      "explanation": "**Transmission** = oreille externe ou moyenne ; **perception** = oreille interne ou nerf auditif.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "nc.viii.weber",
+      "type": "qcm",
+      "section": "viii",
+      "tags": [],
+      "question": "L'épreuve de Weber :",
+      "options": [
+        "Le diapason est placé sur la ligne médiane du crâne",
+        "Chez le sujet normal la perception est au milieu ou égale des deux côtés",
+        "Si l'on obture un conduit, la perception se déplace vers le côté occlus",
+        "Le diapason est appliqué sur la mastoïde",
+        "Compare les conductions aérienne et osseuse"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Weber : diapason sur la **ligne médiane** ; normal = **centré** ; perception déplacée vers le **côté occlus**. Rinne compare CA et CO.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "nc.viii.weber-transmission",
+      "type": "qcm",
+      "section": "viii",
+      "tags": [],
+      "question": "Dans une surdité de transmission unilatérale, l'épreuve de Weber est :",
+      "options": [
+        "Latéralisée vers l'oreille malade",
+        "Dite positive",
+        "Latéralisée vers l'oreille saine",
+        "Dite négative",
+        "Indifférente"
+      ],
+      "answers": [0, 1],
+      "explanation": "Transmission : le sujet entend le diapason **du côté malade** → Weber **latéralisé et positif**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "nc.viii.weber-perception",
+      "type": "qcm",
+      "section": "viii",
+      "tags": [],
+      "question": "Dans une surdité de perception unilatérale, l'épreuve de Weber est :",
+      "options": [
+        "Latéralisée vers l'oreille saine",
+        "Dite négative",
+        "Latéralisée vers l'oreille malade",
+        "Dite positive"
+      ],
+      "answers": [0, 1],
+      "explanation": "Perception : c'est l'**oreille saine** qui entend → Weber **latéralisé et négatif**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "nc.viii.rinne",
+      "type": "qcm",
+      "section": "viii",
+      "tags": [],
+      "question": "L'épreuve de Rinne :",
+      "options": [
+        "Compare les temps de conduction aérienne et osseuse",
+        "La conduction aérienne est testée au pavillon de l'oreille",
+        "La conduction osseuse est testée sur la mastoïde",
+        "Normalement, le sujet entend deux fois plus longtemps par voie aérienne",
+        "Normalement, la conduction osseuse dure plus longtemps"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Rinne : CA (diapason au **pavillon**) vs CO (pied du diapason sur la **mastoïde**) ; normalement **CA = 2 × CO**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "nc.viii.rinne-transmission",
+      "type": "qcm",
+      "section": "viii",
+      "tags": [],
+      "question": "Dans une surdité de transmission, l'épreuve de Rinne :",
+      "options": [
+        "Est négative",
+        "Le rapport CA/CO s'annule ou s'inverse (CA < CO)",
+        "Est positive",
+        "Les deux durées sont diminuées avec CA > CO"
+      ],
+      "answers": [0, 1],
+      "explanation": "Transmission : rapport annulé ou inversé (**CA < CO**) → Rinne **négatif**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "nc.viii.rinne-perception",
+      "type": "qcm",
+      "section": "viii",
+      "tags": [],
+      "question": "Dans une surdité de perception, l'épreuve de Rinne :",
+      "options": [
+        "Est positive",
+        "Les deux durées sont diminuées",
+        "CA reste supérieure à CO",
+        "Est négative",
+        "CA < CO"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Perception : **les deux durées diminuées** avec **CA > CO** → Rinne **positif**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "nc.viii.transmission",
+      "type": "qcm",
+      "section": "viii",
+      "tags": [],
+      "question": "La surdité de transmission :",
+      "options": [
+        "Est due à une obstruction de l'oreille externe (bouchon de cérumen) ou une lésion de l'oreille moyenne",
+        "La voix haute est peu diminuée",
+        "La voix chuchotée est fortement diminuée",
+        "Rinne négatif, Weber latéralisé et positif",
+        "Rinne positif, Weber latéralisé et négatif"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Transmission : oreille externe/moyenne ; voix haute **peu** diminuée, voix chuchotée **fortement** diminuée ; **Rinne négatif**, **Weber positif**.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "nc.viii.perception",
+      "type": "qcm",
+      "section": "viii",
+      "tags": [],
+      "question": "La surdité de perception :",
+      "options": [
+        "Est due à une lésion du nerf auditif ou de l'oreille interne",
+        "La perception de la voix haute et chuchotée est diminuée",
+        "Rinne positif",
+        "Weber latéralisé et négatif",
+        "Est due à un bouchon de cérumen"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Perception : nerf auditif ou oreille interne ; voix haute et chuchotée diminuées ; **Rinne positif**, **Weber négatif**.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "nc.viii.audiogramme",
+      "type": "qcm",
+      "section": "viii",
+      "tags": [],
+      "question": "La mesure fine de l'acuité auditive en milieu ORL se fait par :",
+      "options": ["L'audiogramme", "La campimétrie", "L'épreuve de Weber seule", "Le fond d'œil"],
+      "answers": [0],
+      "explanation": "Des données plus précises sont fournies par l'**audiogramme**.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "nc.viii.vestibulaire",
+      "type": "qcm",
+      "section": "viii",
+      "tags": [],
+      "question": "Le nerf vestibulaire est :",
+      "options": [
+        "Le nerf de l'équilibration",
+        "Le nerf de l'audition",
+        "Le nerf du goût",
+        "Une branche du trijumeau"
+      ],
+      "answers": [0],
+      "explanation": "Le vestibulaire est le **nerf de l'équilibration**.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "nc.viii.rinne-cloze",
+      "type": "cloze",
+      "section": "viii",
+      "tags": [],
+      "text": "Surdité de transmission : Rinne {{c1::négatif}}, Weber latéralisé et {{c2::positif}}. Surdité de perception : Rinne {{c3::positif}}, Weber latéralisé et {{c4::négatif}}.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "nc.mixtes.ix-fonctions",
+      "type": "qcm",
+      "section": "mixtes",
+      "tags": [],
+      "question": "Le glosso-pharyngien (IX) :",
+      "options": [
+        "Est un nerf mixte",
+        "Ses fibres motrices innervent le muscle stylopharyngien",
+        "Contribue avec le X à l'innervation du voile du palais et du pharynx",
+        "Assure l'innervation sécrétoire de la parotide",
+        "Assure le goût des deux tiers antérieurs de la langue"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "IX : motricité (stylopharyngien, voile et pharynx avec le X), sensitif, **goût du 1/3 postérieur**, sécrétoire (**parotide**).",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "nc.mixtes.ix-sensitif",
+      "type": "qcm",
+      "section": "mixtes",
+      "tags": [],
+      "question": "La fonction sensitive du IX assure l'innervation :",
+      "options": [
+        "Des amygdales",
+        "Du nasopharynx",
+        "De l'oropharynx",
+        "De l'oreille moyenne",
+        "Du larynx"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "IX sensitif : **amygdales, naso-pharynx, oropharynx, oreille moyenne**. Le larynx dépend du **X**.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "nc.mixtes.ix-lesion",
+      "type": "qcm",
+      "section": "mixtes",
+      "tags": [],
+      "question": "Une lésion du glosso-pharyngien entraîne :",
+      "options": [
+        "Une agueusie du tiers postérieur de la langue",
+        "Une hypoesthésie de l'amygdale, du voile et du pharynx",
+        "Une gêne à la déglutition",
+        "Une abolition unilatérale du réflexe nauséeux",
+        "Une voix bitonale"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "IX : **agueusie 1/3 postérieur**, hypoesthésie amygdale/voile/pharynx, gêne à la déglutition, **réflexe nauséeux aboli** d'un côté. La voix bitonale relève du **X**.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "nc.mixtes.ix-nevralgie",
+      "type": "qcm",
+      "section": "mixtes",
+      "tags": [],
+      "question": "La névralgie du IX :",
+      "options": [
+        "A les mêmes caractères que la névralgie du trijumeau sauf la topographie",
+        "La douleur siège au niveau du pharynx",
+        "La douleur irradie vers l'oreille",
+        "Est déclenchée par la déglutition",
+        "Siège dans le territoire du V2"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Névralgie du IX : comme celle du V mais douleur **pharyngée irradiant vers l'oreille**, déclenchée par la **déglutition**.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "nc.mixtes.x-fonctions",
+      "type": "qcm",
+      "section": "mixtes",
+      "tags": [],
+      "question": "Le pneumogastrique (X) :",
+      "options": [
+        "Est un nerf mixte (sensitif, moteur, végétatif)",
+        "Assure l'innervation sensitive du larynx",
+        "Innerve les muscles striés du pharynx, du larynx et du voile",
+        "Ses fibres végétatives ont un grand intérêt en neurologie",
+        "Innerve la langue"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "X : sensitif (**larynx**), moteur (muscles **striés** du pharynx, larynx, voile) ; ses fibres végétatives n'ont **pas d'intérêt** en neurologie.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "nc.mixtes.x-voile",
+      "type": "qcm",
+      "section": "mixtes",
+      "tags": [],
+      "question": "La paralysie d'un hémi-voile (X) se traduit par :",
+      "options": [
+        "Une voix sourde et nasonnée",
+        "Des liquides qui reviennent par le nez",
+        "Un voile asymétrique",
+        "Une luette déviée vers le côté sain",
+        "Une luette déviée vers le côté paralysé"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Hémi-voile : voix **nasonnée**, reflux nasal, voile asymétrique, **luette déviée vers le côté sain**.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "nc.mixtes.x-larynx",
+      "type": "qcm",
+      "section": "mixtes",
+      "tags": [],
+      "question": "La paralysie unilatérale du larynx se traduit par :",
+      "options": [
+        "Une voix bitonale",
+        "Une voix nasonnée",
+        "Une agueusie",
+        "Une dysarthrie cérébelleuse"
+      ],
+      "answers": [0],
+      "explanation": "Paralysie unilatérale du larynx (X) → **voix bitonale**.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "nc.mixtes.rideau",
+      "type": "qcm",
+      "section": "mixtes",
+      "tags": [],
+      "question": "Le signe du rideau :",
+      "options": [
+        "Traduit une paralysie de l'hémi-pharynx",
+        "La paroi postérieure du pharynx dévie du côté sain",
+        "S'observe en faisant prononcer la lettre A",
+        "La paroi dévie du côté paralysé",
+        "Traduit une paralysie du XII"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Signe du rideau : paroi postérieure du pharynx déviée **du côté sain** à la prononciation de **« A »** ; paralysie de l'**hémi-pharynx** (X).",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "nc.mixtes.xi",
+      "type": "qcm",
+      "section": "mixtes",
+      "tags": [],
+      "question": "Le spinal (XI) envisagé dans le cours :",
+      "options": [
+        "Est le spinal médullaire ou spinal externe",
+        "Est exclusivement moteur",
+        "Innerve le sterno-cléido-mastoïdien",
+        "Innerve le trapèze",
+        "Innerve la langue"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Spinal **externe (médullaire)**, **exclusivement moteur** : **SCM** et **trapèze**.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "nc.mixtes.scm",
+      "type": "qcm",
+      "section": "mixtes",
+      "tags": [],
+      "question": "Le sterno-cléido-mastoïdien :",
+      "options": [
+        "Est fléchisseur et rotateur de la tête",
+        "La flexion de la tête résulte de la contraction des deux muscles",
+        "La rotation est produite par le muscle du côté opposé à la rotation",
+        "Lors de la rotation à gauche, c'est le SCM droit qui se contracte",
+        "La rotation est produite par le muscle du même côté"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "SCM : flexion (les deux) et rotation (le muscle **opposé** à la rotation : SCM droit pour tourner à gauche).",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "nc.mixtes.trapeze",
+      "type": "qcm",
+      "section": "mixtes",
+      "tags": [],
+      "question": "Le trapèze :",
+      "options": [
+        "Est élévateur de l'épaule",
+        "S'explore en demandant de soulever les épaules contre résistance",
+        "Est innervé par le XI",
+        "Est innervé par le XII"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Trapèze = **élévateur de l'épaule**, exploré en **haussant les épaules** contre résistance ; innervé par le **XI**.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "nc.mixtes.xi-atteinte",
+      "type": "qcm",
+      "section": "mixtes",
+      "tags": [],
+      "question": "En cas d'atteinte du spinal externe, on observe :",
+      "options": [
+        "L'absence de contraction du SCM en flexion contrariée et rotation vers le côté opposé",
+        "Un creusement du creux sus-claviculaire",
+        "Un abaissement du moignon de l'épaule",
+        "Une déviation de l'omoplate en bas et en dehors",
+        "L'impossibilité de hausser l'épaule du côté atteint"
+      ],
+      "answers": [0, 1, 2, 3, 4],
+      "explanation": "XI : SCM sans contraction ; **creux sus-claviculaire creusé**, **moignon de l'épaule abaissé**, **omoplate en bas et en dehors**, impossible de hausser l'épaule.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "nc.mixtes.xii",
+      "type": "qcm",
+      "section": "mixtes",
+      "tags": [],
+      "question": "Le grand hypoglosse (XII) :",
+      "options": [
+        "Est un nerf purement moteur",
+        "Est destiné à la langue",
+        "Son atteinte unilatérale entraîne une paralysie de l'hémi-langue avec atrophie",
+        "Assure le goût de la langue"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "XII : **purement moteur**, destiné à la **langue** ; atteinte unilatérale → **hémi-langue paralysée et atrophiée**.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "nc.mixtes.xii-signes",
+      "type": "qcm",
+      "section": "mixtes",
+      "tags": [],
+      "question": "Dans l'atteinte unilatérale du XII :",
+      "options": [
+        "L'hémi-langue a un aspect aminci",
+        "Elle est souvent le siège de fasciculations",
+        "La langue tirée dévie vers le côté paralysé",
+        "La langue tirée dévie vers le côté sain"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Hémi-langue **amincie**, **fasciculations** ; langue tirée **déviée vers le côté paralysé** (génioglosse sain non équilibré).",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "nc.mixtes.deviation-assoc",
+      "type": "qcm",
+      "section": "mixtes",
+      "tags": [],
+      "question": "Associations exactes (atteinte → sens de la déviation) :",
+      "options": [
+        "Paralysie du XII → langue déviée vers le côté paralysé",
+        "Paralysie d'un hémi-voile → luette déviée vers le côté sain",
+        "Signe du rideau → paroi pharyngée déviée vers le côté sain",
+        "PFP → bouche attirée vers le côté sain",
+        "Paralysie du XII → langue déviée vers le côté sain"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Seule la **langue** dévie vers le côté **paralysé** (poussée du génioglosse sain) ; luette, pharynx et bouche sont attirés vers le côté **sain**.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "nc.mixtes.xii-cloze",
+      "type": "cloze",
+      "section": "mixtes",
+      "tags": [],
+      "text": "Dans la paralysie unilatérale du XII, la langue tirée dévie vers le côté {{c1::paralysé}} car le {{c2::génioglosse}} du côté sain n'est plus équilibré.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "nc.mixtes.rideau-cloze",
+      "type": "cloze",
+      "section": "mixtes",
+      "tags": [],
+      "text": "Dans le signe du {{c1::rideau}}, la paroi postérieure du pharynx dévie du côté {{c2::sain}} lorsqu'on fait prononcer la lettre A.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "nc.cas.cas-iii",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Une patiente consulte pour une chute de la paupière droite. L'œil droit est en dehors, ne peut se mouvoir ni en haut, ni en bas, ni en dedans ; la pupille droite est dilatée et ne réagit pas à la lumière. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une paralysie du III droit",
+        "Le strabisme est divergent",
+        "La mydriase est aréactive",
+        "Il s'agit d'un syndrome de Claude Bernard-Horner",
+        "Le réflexe d'accommodation est conservé"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Ptosis + strabisme divergent + mydriase aréactive = **paralysie complète du III** ; accommodation **abolie**. Le CBH donne un **myosis**.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "nc.cas.cas-cbh",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un patient présente à gauche un ptosis modéré, une pupille plus petite et un œil qui paraît enfoncé dans l'orbite. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'un syndrome de Claude Bernard-Horner",
+        "Il est dû à une paralysie du sympathique cervical supérieur",
+        "L'œil enfoncé correspond à une énophtalmie",
+        "Il s'agit d'une paralysie du III",
+        "La pupille correspond à une mydriase"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Ptosis modéré + **myosis** + **énophtalmie** = **Claude Bernard-Horner** (sympathique cervical supérieur).",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "nc.cas.cas-pfp",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un homme de 40 ans ne peut fermer l'œil droit ; à la tentative, le globe part en haut et en dehors. Les rides du front sont effacées à droite et la bouche est attirée vers la gauche. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une paralysie faciale périphérique droite",
+        "Le globe qui part en haut et en dehors est le signe de Charles Bell",
+        "Le réflexe cornéen droit est probablement aboli",
+        "Il s'agit d'une paralysie faciale centrale",
+        "La lésion est supra-nucléaire gauche"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Atteinte du **territoire supérieur** (front, lagophtalmie, Charles Bell) = PF **périphérique** droite ; réflexe cornéen aboli (efférence VII).",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "nc.cas.cas-pfc",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un patient hémiplégique droit présente une chute de la commissure labiale droite ; les rides du front sont conservées et il ferme normalement les yeux. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une paralysie faciale centrale",
+        "La lésion est supra-nucléaire gauche",
+        "Le territoire facial supérieur est respecté",
+        "On attend un signe de Charles Bell",
+        "La lésion est nucléaire droite"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "PF **centrale** : facial inférieur seul, côté **opposé** à la lésion (hémisphère gauche), associée à l'hémiplégie ; **pas** de Charles Bell.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "nc.cas.cas-transmission",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un patient se plaint d'une baisse d'audition à droite. Le Weber est latéralisé à droite ; le Rinne droit montre CA < CO. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une surdité de transmission droite",
+        "Le Rinne est négatif",
+        "Le Weber est latéralisé et positif",
+        "Un bouchon de cérumen peut être en cause",
+        "Il s'agit d'une surdité de perception"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Weber vers l'oreille **malade** + Rinne **négatif** (CA < CO) = **transmission** (oreille externe ou moyenne, ex. bouchon de cérumen).",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "nc.cas.cas-perception",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Une patiente a une hypoacousie gauche avec acouphènes. Le Weber est latéralisé à droite ; à gauche les deux conductions sont diminuées mais CA > CO. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une surdité de perception gauche",
+        "Le Rinne est positif",
+        "Le Weber est latéralisé et négatif",
+        "L'atteinte concerne l'oreille interne ou le nerf auditif",
+        "Il s'agit d'une surdité de transmission"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Weber vers l'oreille **saine** + Rinne **positif** avec durées diminuées = surdité de **perception** (oreille interne / nerf auditif).",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "nc.cas.cas-chiasma",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Une femme de 35 ans se plaint de heurter les objets sur les côtés. Le champ visuel montre une amputation des deux hémichamps temporaux. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une hémianopsie bitemporale",
+        "C'est une hémianopsie latérale hétéronyme",
+        "La lésion est chiasmatique",
+        "Une lésion hypophysaire doit être recherchée",
+        "La lésion est rétro-chiasmatique"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Hémianopsie **bitemporale** = hétéronyme, lésion **chiasmatique**, grande valeur pour les lésions **hypophysaires et hypothalamiques**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "nc.cas.cas-hlh",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Après un AVC, un patient ne voit plus l'hémichamp gauche des deux yeux. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une hémianopsie latérale homonyme gauche",
+        "La lésion est rétro-chiasmatique",
+        "Le champ temporal de l'œil gauche et nasal de l'œil droit sont amputés",
+        "La lésion est chiasmatique",
+        "C'est l'anomalie du champ visuel la plus fréquente"
+      ],
+      "answers": [0, 1, 2, 4],
+      "explanation": "HLH gauche : temporal **gauche** + nasal **droit** ; lésion **rétro-chiasmatique** ; anomalie **la plus fréquente**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "nc.cas.cas-iv",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un patient voit double verticalement en descendant les escaliers ; il penche la tête sur l'épaule droite. Le nerf probablement atteint est :",
+      "options": ["Le IV gauche", "Le IV droit", "Le VI gauche", "Le III droit", "Le VII gauche"],
+      "answers": [0],
+      "explanation": "Diplopie **verticale** vers le bas → **IV** ; le sujet incline la tête sur l'épaule du **côté sain** (droit) → IV **gauche** atteint.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "nc.cas.cas-vi",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un patient se plaint d'une diplopie horizontale ; l'œil gauche est dévié en dedans. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une paralysie du VI gauche",
+        "Le strabisme est convergent",
+        "Le muscle déficitaire est le droit externe",
+        "Il s'agit d'une paralysie du IV",
+        "Il existe un ptosis associé"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "VI = **droit externe** : diplopie **horizontale** + strabisme **convergent**.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "nc.cas.cas-xii",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un patient tire la langue qui dévie vers la droite ; l'hémi-langue droite est amincie avec des fasciculations. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une atteinte du XII droit",
+        "Le XII est un nerf purement moteur",
+        "L'hémi-langue droite est atrophiée",
+        "Il s'agit d'une atteinte du XII gauche",
+        "Le goût du tiers postérieur est aboli"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "La langue dévie **vers le côté paralysé** : XII **droit** ; atrophie et fasciculations ; le XII est purement moteur.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "nc.cas.cas-x",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Une patiente a une voix nasonnée, les liquides lui reviennent par le nez, la luette est déviée à gauche et la voix est bitonale. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une atteinte du X",
+        "Le côté paralysé est le droit",
+        "La voix bitonale traduit une paralysie unilatérale du larynx",
+        "Le côté paralysé est le gauche",
+        "Il s'agit d'une atteinte du XII"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Paralysie de l'hémi-voile : luette déviée vers le côté **sain** (gauche) → côté paralysé **droit** ; voix bitonale = larynx (X).",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "nc.cas.cas-xi",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Après un curage ganglionnaire cervical, un patient ne peut hausser l'épaule droite ; le moignon de l'épaule est abaissé et le creux sus-claviculaire creusé. Le nerf atteint est :",
+      "options": [
+        "Le spinal externe (XI) droit",
+        "Le grand hypoglosse (XII)",
+        "Le facial (VII)",
+        "Le pneumogastrique (X)",
+        "Le trijumeau (V)"
+      ],
+      "answers": [0],
+      "explanation": "Trapèze et SCM = **spinal externe (XI)** : épaule abaissée, creux sus-claviculaire creusé, omoplate en bas et en dehors.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "nc.cas.cas-anosmie",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un homme de 55 ans présente une anosmie unilatérale gauche d'apparition progressive, sans rhume. Quelles propositions sont justes ?",
+      "options": [
+        "Elle a une grande valeur sémiologique",
+        "Elle peut révéler une tumeur du sillon olfactif",
+        "Le méningiome olfactif est la tumeur la plus fréquente en cause",
+        "Elle est sans valeur",
+        "Elle s'explore les deux narines ouvertes"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "L'anosmie **unilatérale** a une grande valeur : **tumeur du sillon olfactif**, le plus souvent **méningiome olfactif**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "nc.cas.cas-stase",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un patient souffre de céphalées depuis 2 mois. Le fond d'œil montre une papille saillante, aux bords flous, avec dilatation veineuse. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une stase papillaire",
+        "La cause majeure est l'HTIC liée à une tumeur cérébrale",
+        "Une HTA ou une méningite tuberculeuse peuvent aussi donner un œdème papillaire",
+        "Il s'agit d'une atrophie optique",
+        "Une stase prolongée peut évoluer vers l'atrophie optique"
+      ],
+      "answers": [0, 1, 2, 4],
+      "explanation": "Saillie + flou + dilatation veineuse = **stase**, surtout par **HTIC tumorale** ; prolongée, elle peut aboutir à une **atrophie optique**.",
+      "source": {
+        "page": 5
+      }
+    }
+  ]
+}

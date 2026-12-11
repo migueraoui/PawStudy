@@ -8,8 +8,28 @@
       "decks": [
         {
           "id": "neuro.examen",
-          "title": "L'examen neurologique",
+          "title": "Cours 1 · L'examen neurologique",
           "file": "neurologique/examen-neurologique.json"
+        },
+        {
+          "id": "neuro.pyramidal",
+          "title": "Cours 2 · Le syndrome pyramidal",
+          "file": "neurologique/syndrome-pyramidal.json"
+        },
+        {
+          "id": "neuro.nerfs-craniens",
+          "title": "Cours 3 · Sémiologie des nerfs crâniens",
+          "file": "neurologique/nerfs-craniens.json"
+        },
+        {
+          "id": "neuro.meninge",
+          "title": "Cours 4 · Syndrome méningé",
+          "file": "neurologique/syndrome-meninge.json"
+        },
+        {
+          "id": "neuro.parkinson",
+          "title": "Cours 5 · Syndrome parkinsonien",
+          "file": "neurologique/syndrome-parkinsonien.json"
         }
       ]
     },

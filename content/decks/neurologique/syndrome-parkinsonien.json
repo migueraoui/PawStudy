@@ -1,0 +1,1255 @@
+{
+  "schemaVersion": 1,
+  "id": "neuro.parkinson",
+  "title": "Cours 5 · Syndrome parkinsonien",
+  "source": "Cours de sémiologie – Dr Arbia-Boudjelthia F., service de médecine interne, CHU SBA",
+  "sections": [
+    {
+      "id": "def",
+      "title": "Syndrome extrapyramidal et rappels"
+    },
+    {
+      "id": "akinesie",
+      "title": "Akinésie"
+    },
+    {
+      "id": "hypertonie",
+      "title": "Hypertonie plastique"
+    },
+    {
+      "id": "tremblement",
+      "title": "Tremblement de repos"
+    },
+    {
+      "id": "associes",
+      "title": "Posture, marche et signes associés"
+    },
+    {
+      "id": "etio",
+      "title": "Étiologies"
+    },
+    {
+      "id": "hyperk",
+      "title": "Hyperkinésies"
+    },
+    {
+      "id": "synthese",
+      "title": "Synthèse"
+    },
+    {
+      "id": "cas",
+      "title": "Cas cliniques"
+    }
+  ],
+  "cards": [
+    {
+      "id": "park.def.sep-def",
+      "type": "qcm",
+      "section": "def",
+      "tags": [],
+      "question": "Le syndrome extrapyramidal (SEP) :",
+      "options": [
+        "Englobe les troubles du mouvement et du tonus",
+        "Est causé par des lésions des noyaux gris centraux",
+        "Comporte des hypokinésies comme le parkinsonisme",
+        "Comporte des hyperkinésies comme la chorée",
+        "Est causé par une lésion du faisceau pyramidal"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "SEP : troubles du **mouvement et du tonus** par lésion des **noyaux gris centraux** ; **hypokinésies** (parkinsonisme) et **hyperkinésies** (chorée).",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "park.def.hypo-hyper",
+      "type": "qcm",
+      "section": "def",
+      "tags": [],
+      "question": "Associations exactes (type de trouble extrapyramidal → exemple du cours) :",
+      "options": [
+        "Hypokinésie → parkinsonisme",
+        "Hyperkinésie → chorée",
+        "Hypokinésie → chorée",
+        "Hyperkinésie → parkinsonisme"
+      ],
+      "answers": [0, 1],
+      "explanation": "Hypokinésie = **parkinsonisme** ; hyperkinésie = **chorée** (et athétose, hémiballisme, dystonie).",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "park.def.sep-importance",
+      "type": "qcm",
+      "section": "def",
+      "tags": [],
+      "question": "L'intérêt du syndrome extrapyramidal en neurologie est :",
+      "options": [
+        "D'aider à identifier les pathologies sous-jacentes",
+        "De guider le diagnostic différentiel entre les causes de troubles moteurs",
+        "De remplacer l'examen neurologique",
+        "De diagnostiquer une méningite"
+      ],
+      "answers": [0, 1],
+      "explanation": "Il aide à identifier les pathologies sous-jacentes et **guide le diagnostic différentiel** des troubles moteurs.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "park.def.structures",
+      "type": "qcm",
+      "section": "def",
+      "tags": [],
+      "question": "Les structures clés du système extrapyramidal sont :",
+      "options": [
+        "Le striatum",
+        "Le pallidum",
+        "Le locus niger",
+        "Le noyau sous-thalamique et le thalamus",
+        "Le faisceau pyramidal croisé"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Striatum, pallidum, locus niger, noyau sous-thalamique, thalamus** : régulation des mouvements.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "park.def.dopamine",
+      "type": "qcm",
+      "section": "def",
+      "tags": [],
+      "question": "Concernant la dopamine :",
+      "options": [
+        "Elle est produite par le locus niger",
+        "Elle est essentielle pour la régulation des mouvements",
+        "Sa diminution est un facteur clé du syndrome parkinsonien",
+        "Elle est produite par le thalamus",
+        "Son excès est la cause du parkinsonisme"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Dopamine produite par le **locus niger** ; sa **diminution** est clé dans le syndrome parkinsonien.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "park.def.mecanisme",
+      "type": "qcm",
+      "section": "def",
+      "tags": [],
+      "question": "Le parkinsonisme est causé par :",
+      "options": [
+        "Une dégénérescence des neurones dopaminergiques",
+        "Une diminution de la dopamine dans le striatum",
+        "Un excès de dopamine dans le striatum",
+        "Une lésion de la capsule interne"
+      ],
+      "answers": [0, 1],
+      "explanation": "**Dégénérescence des neurones dopaminergiques** → **baisse de la dopamine dans le striatum** → troubles moteurs.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "park.def.locus-qcs",
+      "type": "qcm",
+      "section": "def",
+      "tags": [],
+      "question": "La dopamine impliquée dans le syndrome parkinsonien est produite par :",
+      "options": [
+        "Le locus niger",
+        "Le striatum",
+        "Le pallidum",
+        "Le thalamus",
+        "Le cortex moteur"
+      ],
+      "answers": [0],
+      "explanation": "Le **locus niger** produit la dopamine, libérée dans le **striatum**.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "park.def.mecanisme-cloze",
+      "type": "cloze",
+      "section": "def",
+      "tags": [],
+      "text": "Le parkinsonisme est dû à une dégénérescence des neurones {{c1::dopaminergiques}} du {{c2::locus niger}}, entraînant une baisse de la dopamine dans le {{c3::striatum}}.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "park.def.sep-cloze",
+      "type": "cloze",
+      "section": "def",
+      "tags": [],
+      "text": "Le syndrome extrapyramidal est causé par des lésions des {{c1::noyaux gris centraux}} ; il comporte des hypokinésies (parkinsonisme) et des {{c2::hyperkinésies}} (chorée).",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "park.akinesie.akinesie-def",
+      "type": "qcm",
+      "section": "akinesie",
+      "tags": [],
+      "question": "L'akinésie :",
+      "options": [
+        "Est un ralentissement ou une réduction des mouvements",
+        "Touche les mouvements volontaires et automatiques",
+        "Rend les gestes lents et difficiles à initier",
+        "Est le pilier clinique du syndrome parkinsonien",
+        "Correspond à une paralysie avec déficit de force"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Akinésie = **pilier clinique** : ralentissement/réduction des mouvements **volontaires et automatiques**, gestes **lents et difficiles à initier**.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "park.akinesie.faciale",
+      "type": "qcm",
+      "section": "akinesie",
+      "tags": [],
+      "question": "L'akinésie faciale se manifeste par :",
+      "options": [
+        "Une face amimique",
+        "Un regard fixe",
+        "Une rareté du clignement des yeux",
+        "Un visage peu expressif",
+        "Une paralysie faciale périphérique"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Face amimique**, **regard fixe**, **rareté du clignement** : visage peu expressif.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "park.akinesie.membres",
+      "type": "qcm",
+      "section": "akinesie",
+      "tags": [],
+      "question": "Aux membres, l'akinésie se traduit par :",
+      "options": [
+        "Une perte du balancement des bras à la marche",
+        "Une diminution des gestes spontanés",
+        "Des mouvements plus lents et laborieux",
+        "Des mouvements brusques et imprévisibles"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Perte du ballant des bras**, **diminution des gestes spontanés**, mouvements lents et laborieux.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "park.akinesie.parole",
+      "type": "qcm",
+      "section": "akinesie",
+      "tags": [],
+      "question": "L'akinésie retentit sur la parole et l'écriture :",
+      "options": [
+        "Voix monotone et faible",
+        "Écriture petite et difficile à lire",
+        "Micrographie",
+        "Voix explosive et scandée",
+        "Écriture de plus en plus grande"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Voix **monotone et faible** ; écriture **petite** = **micrographie**.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "park.akinesie.micrographie-qcs",
+      "type": "qcm",
+      "section": "akinesie",
+      "tags": [],
+      "question": "Une écriture qui devient petite et difficile à lire chez un parkinsonien s'appelle :",
+      "options": [
+        "Micrographie",
+        "Macrographie",
+        "Dysgraphie cérébelleuse",
+        "Agraphie",
+        "Dysarthrie"
+      ],
+      "answers": [0],
+      "explanation": "**Micrographie** : manifestation de l'akinésie.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "park.akinesie.bradykinesie",
+      "type": "qcm",
+      "section": "akinesie",
+      "tags": [],
+      "question": "La bradykinésie-akinésie correspond à :",
+      "options": [
+        "Une lenteur extrême dans l'exécution des mouvements et des réflexes",
+        "Une incapacité à conserver une position debout équilibrée",
+        "Une raideur anormale des muscles",
+        "Des mouvements incontrôlables au repos"
+      ],
+      "answers": [0],
+      "explanation": "Infographie : bradykinésie-akinésie = **lenteur extrême** dans l'exécution des mouvements.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "park.akinesie.akinesie-cloze",
+      "type": "cloze",
+      "section": "akinesie",
+      "tags": [],
+      "text": "L'akinésie faciale donne une face {{c1::amimique}} avec rareté du {{c2::clignement}} ; l'écriture devient petite : c'est la {{c3::micrographie}}.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "park.hypertonie.plastique",
+      "type": "qcm",
+      "section": "hypertonie",
+      "tags": [],
+      "question": "L'hypertonie plastique :",
+      "options": [
+        "Se manifeste par une résistance constante et régulière",
+        "Est perçue lors de la mobilisation passive des membres",
+        "Est comparée à un tuyau de plomb",
+        "Augmente avec le degré d'étirement (élastique)",
+        "Le membre reprend sa position initiale dès qu'il est abandonné"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Hypertonie **plastique** : résistance **constante et régulière** à la mobilisation passive, en **tuyau de plomb**. Élastique et retour en position = **spastique** (pyramidale).",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "park.hypertonie.roue-dentee",
+      "type": "qcm",
+      "section": "hypertonie",
+      "tags": [],
+      "question": "Le phénomène de la roue dentée :",
+      "options": [
+        "Correspond à une hypertonie plastique qui cède par à-coups successifs",
+        "Se perçoit lors de la mobilisation",
+        "Est caractéristique de la spasticité pyramidale",
+        "Est un tremblement d'action"
+      ],
+      "answers": [0, 1],
+      "explanation": "Roue dentée : l'hypertonie plastique **cède par à-coups successifs** lors de la mobilisation.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "park.hypertonie.posture",
+      "type": "qcm",
+      "section": "hypertonie",
+      "tags": [],
+      "question": "L'hypertonie plastique impose une attitude :",
+      "options": [
+        "En flexion du tronc et des membres",
+        "Avec tête penchée en avant",
+        "Avec genoux légèrement fléchis",
+        "En extension du tronc",
+        "En hyperextension de la nuque"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Attitude **en flexion** : tronc et membres fléchis, **tête penchée en avant**, **genoux légèrement fléchis**.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "park.hypertonie.plomb-qcs",
+      "type": "qcm",
+      "section": "hypertonie",
+      "tags": [],
+      "question": "Une résistance constante et régulière à la mobilisation passive, « en tuyau de plomb », évoque :",
+      "options": [
+        "Une hypertonie plastique extrapyramidale",
+        "Une hypertonie spastique pyramidale",
+        "Une hypotonie cérébelleuse",
+        "Une contracture méningée"
+      ],
+      "answers": [0],
+      "explanation": "**Tuyau de plomb** = hypertonie **plastique** (extrapyramidale).",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "park.hypertonie.plastique-vs-spastique",
+      "type": "qcm",
+      "section": "hypertonie",
+      "tags": [],
+      "question": "Comparaison hypertonie plastique (parkinsonienne) / spastique (pyramidale), propositions exactes :",
+      "options": [
+        "Plastique : résistance constante (tuyau de plomb)",
+        "Plastique : peut céder par à-coups (roue dentée)",
+        "Spastique : résistance croissante avec l'étirement, élastique",
+        "Plastique : le membre revient à sa position initiale"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Plastique** : constante, roue dentée. **Spastique** : croissante avec l'étirement, élastique, retour à la position initiale.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "park.hypertonie.rigidite",
+      "type": "qcm",
+      "section": "hypertonie",
+      "tags": [],
+      "question": "Dans l'infographie du cours, la rigidité est caractérisée par :",
+      "options": [
+        "Une raideur anormale des muscles",
+        "Des mouvements incontrôlables au repos",
+        "Une lenteur extrême des mouvements",
+        "Une instabilité posturale"
+      ],
+      "answers": [0],
+      "explanation": "Rigidité = **raideur anormale des muscles**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "park.hypertonie.plastique-cloze",
+      "type": "cloze",
+      "section": "hypertonie",
+      "tags": [],
+      "text": "L'hypertonie plastique oppose une résistance constante, en {{c1::tuyau de plomb}} ; elle peut céder par à-coups : phénomène de la {{c2::roue dentée}}.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "park.tremblement.trem-def",
+      "type": "qcm",
+      "section": "tremblement",
+      "tags": [],
+      "question": "Le tremblement de repos parkinsonien :",
+      "options": [
+        "Est une oscillation rythmique",
+        "A une fréquence de 4 à 8 Hz",
+        "Est présent au repos",
+        "Disparaît lors du mouvement volontaire",
+        "Disparaît pendant le sommeil"
+      ],
+      "answers": [0, 1, 2, 3, 4],
+      "explanation": "Oscillation **rythmique de 4 à 8 Hz**, **au repos**, disparaît au **mouvement volontaire** et pendant le **sommeil**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "park.tremblement.frequence",
+      "type": "qcm",
+      "section": "tremblement",
+      "tags": [],
+      "question": "La fréquence du tremblement de repos parkinsonien est de :",
+      "options": ["4 à 8 Hz", "10 à 12 Hz", "1 à 2 Hz", "15 à 20 Hz", "25 à 30 Hz"],
+      "answers": [0],
+      "explanation": "Tremblement de repos : **4 à 8 Hz**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "park.tremblement.localisation",
+      "type": "qcm",
+      "section": "tremblement",
+      "tags": [],
+      "question": "Le tremblement de repos :",
+      "options": [
+        "Est souvent observé aux extrémités",
+        "Touche notamment les mains",
+        "Prend un aspect d'émiettement de pain",
+        "Prend un aspect de roulement de cigarette",
+        "Est maximal lors du geste volontaire"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Extrémités, surtout les **mains** : **émiettement de pain** ou **roulement de cigarette**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "park.tremblement.stress",
+      "type": "qcm",
+      "section": "tremblement",
+      "tags": [],
+      "question": "Selon l'infographie, les tremblements parkinsoniens :",
+      "options": [
+        "Sont augmentés par le stress",
+        "Siègent au repos au niveau des mains et des pieds",
+        "Peuvent disparaître pendant le sommeil au début de la maladie",
+        "Sont augmentés par le mouvement volontaire"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Tremblements au repos des **mains et des pieds**, **augmentés par le stress**, pouvant disparaître pendant le **sommeil**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "park.tremblement.trem-qcs",
+      "type": "qcm",
+      "section": "tremblement",
+      "tags": [],
+      "question": "Un tremblement qui disparaît lors du mouvement volontaire et réapparaît au repos évoque :",
+      "options": [
+        "Un tremblement parkinsonien",
+        "Un tremblement d'action cérébelleux",
+        "Une chorée",
+        "Un hémiballisme"
+      ],
+      "answers": [0],
+      "explanation": "Tremblement **de repos** disparaissant au mouvement = **parkinsonien**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "park.tremblement.trem-cloze",
+      "type": "cloze",
+      "section": "tremblement",
+      "tags": [],
+      "text": "Le tremblement parkinsonien est un tremblement de {{c1::repos}} de 4 à 8 Hz, donnant un aspect d'{{c2::émiettement de pain}} ou de roulement de cigarette.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "park.associes.posture-voutee",
+      "type": "qcm",
+      "section": "associes",
+      "tags": [],
+      "question": "La posture parkinsonienne comporte :",
+      "options": [
+        "Une tête penchée en avant",
+        "Un dos courbé",
+        "Des genoux légèrement fléchis",
+        "Une hyperextension du tronc"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Posture **voûtée** : tête en avant, dos courbé, genoux légèrement fléchis.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "park.associes.marche",
+      "type": "qcm",
+      "section": "associes",
+      "tags": [],
+      "question": "La marche parkinsonienne est caractérisée par :",
+      "options": [
+        "Un démarrage difficile",
+        "Des pas courts et rapprochés",
+        "Une perte du balancement des bras",
+        "Des blocages soudains",
+        "Un élargissement du polygone de sustentation"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Marche à petits pas** : démarrage difficile, pas courts, perte du ballant, **blocages soudains**.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "park.associes.chutes",
+      "type": "qcm",
+      "section": "associes",
+      "tags": [],
+      "question": "Le risque de chutes chez le parkinsonien est majoré :",
+      "options": [
+        "Lors des changements de direction",
+        "Lors du franchissement d'obstacles",
+        "Uniquement en position couchée",
+        "Uniquement la nuit"
+      ],
+      "answers": [0, 1],
+      "explanation": "Risque de chute surtout aux **changements de direction** et au **franchissement d'obstacles**.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "park.associes.instabilite",
+      "type": "qcm",
+      "section": "associes",
+      "tags": [],
+      "question": "L'instabilité posturale se traduit par :",
+      "options": [
+        "L'incapacité à conserver une position debout équilibrée ou stable",
+        "Une raideur des muscles",
+        "Un tremblement au repos",
+        "Des mouvements de reptation"
+      ],
+      "answers": [0],
+      "explanation": "Instabilité posturale = **incapacité à conserver une position debout équilibrée**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "park.associes.vegetatif",
+      "type": "qcm",
+      "section": "associes",
+      "tags": [],
+      "question": "Les troubles végétatifs du syndrome parkinsonien incluent :",
+      "options": [
+        "Une hypersialorrhée",
+        "Une sudation excessive",
+        "Une hypotension orthostatique",
+        "Une constipation et des troubles urinaires",
+        "Une hypertension artérielle paroxystique"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Végétatifs : **hypersialorrhée, hypersudation, hypotension orthostatique, constipation, troubles urinaires**.",
+      "source": {
+        "page": 12
+      }
+    },
+    {
+      "id": "park.associes.psychique",
+      "type": "qcm",
+      "section": "associes",
+      "tags": [],
+      "question": "Sur le plan psychique, sont fréquents chez le parkinsonien :",
+      "options": [
+        "La dépression",
+        "Le ralentissement cognitif",
+        "Le sommeil fragmenté",
+        "L'euphorie permanente"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Dépression, ralentissement cognitif, sommeil fragmenté**.",
+      "source": {
+        "page": 12
+      }
+    },
+    {
+      "id": "park.associes.sialorrhee-qcs",
+      "type": "qcm",
+      "section": "associes",
+      "tags": [],
+      "question": "L'hypersialorrhée observée dans le syndrome parkinsonien est un trouble :",
+      "options": ["Végétatif", "Psychique", "Pyramidal", "Cérébelleux"],
+      "answers": [0],
+      "explanation": "L'hypersialorrhée fait partie des troubles **végétatifs**.",
+      "source": {
+        "page": 12
+      }
+    },
+    {
+      "id": "park.associes.marche-cloze",
+      "type": "cloze",
+      "section": "associes",
+      "tags": [],
+      "text": "La marche parkinsonienne se fait à {{c1::petits pas}}, avec démarrage difficile, perte du {{c2::balancement des bras}} et blocages soudains.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "park.associes.vegetatif-cloze",
+      "type": "cloze",
+      "section": "associes",
+      "tags": [],
+      "text": "Troubles végétatifs parkinsoniens : hypersialorrhée, sudation excessive, {{c1::hypotension orthostatique}}, constipation et troubles urinaires.",
+      "source": {
+        "page": 12
+      }
+    },
+    {
+      "id": "park.etio.parkinson-def",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "La maladie de Parkinson :",
+      "options": [
+        "Est une dégénérescence progressive des neurones dopaminergiques du locus niger",
+        "Est caractérisée par la présence de corps de Lewy",
+        "Est d'origine vasculaire",
+        "Est toujours d'origine médicamenteuse"
+      ],
+      "answers": [0, 1],
+      "explanation": "Dégénérescence **progressive** des neurones dopaminergiques du **locus niger**, avec **corps de Lewy**.",
+      "source": {
+        "page": 14
+      }
+    },
+    {
+      "id": "park.etio.lewy-qcs",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "La lésion histologique caractéristique de la maladie de Parkinson citée dans le cours est :",
+      "options": [
+        "Les corps de Lewy",
+        "Les plaques amyloïdes",
+        "Les tubercules de Bouchut",
+        "Les plaques de démyélinisation",
+        "Les lacunes"
+      ],
+      "answers": [0],
+      "explanation": "Maladie de Parkinson : présence de **corps de Lewy**.",
+      "source": {
+        "page": 14
+      }
+    },
+    {
+      "id": "park.etio.parkinson-sympt",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Les symptômes de la maladie de Parkinson :",
+      "options": [
+        "Associent akinésie, hypertonie plastique et tremblement de repos",
+        "Sont souvent initialement unilatéraux",
+        "Répondent bien à la lévodopa",
+        "Sont d'emblée bilatéraux et symétriques",
+        "Ne répondent pas à la lévodopa"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Akinésie + hypertonie plastique + tremblement de repos, **souvent unilatéraux au début** et **bonne réponse à la lévodopa**.",
+      "source": {
+        "page": 14
+      }
+    },
+    {
+      "id": "park.etio.levodopa",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Une bonne réponse à la lévodopa est en faveur :",
+      "options": [
+        "D'une maladie de Parkinson",
+        "D'un parkinsonisme vasculaire",
+        "D'une chorée",
+        "D'un hémiballisme"
+      ],
+      "answers": [0],
+      "explanation": "La maladie de Parkinson **répond bien à la lévodopa**.",
+      "source": {
+        "page": 14
+      }
+    },
+    {
+      "id": "park.etio.medicamenteux",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Le parkinsonisme médicamenteux :",
+      "options": [
+        "Est dû surtout aux neuroleptiques",
+        "Est une cause fréquente de parkinsonisme secondaire",
+        "Est souvent réversible à l'arrêt du traitement",
+        "Est toujours irréversible"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Neuroleptiques : cause **fréquente**, souvent **réversible à l'arrêt** du traitement.",
+      "source": {
+        "page": 15
+      }
+    },
+    {
+      "id": "park.etio.vasculaire",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Le parkinsonisme vasculaire :",
+      "options": [
+        "Est lié à des lésions multiples des noyaux gris centraux",
+        "Survient souvent chez des patients âgés",
+        "Survient souvent chez des patients hypertendus",
+        "Est lié à la présence de corps de Lewy"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Lésions **multiples des noyaux gris centraux**, chez des patients **âgés et hypertendus**.",
+      "source": {
+        "page": 15
+      }
+    },
+    {
+      "id": "park.etio.autres-causes",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Autres causes de parkinsonisme secondaire citées :",
+      "options": [
+        "Hydrocéphalie à pression normale",
+        "Maladie de Wilson chez les jeunes",
+        "Intoxication au CO",
+        "Intoxication au manganèse",
+        "Méningite à méningocoque"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Hydrocéphalie à pression normale**, **Wilson** (jeune), intoxications au **CO** ou au **manganèse**.",
+      "source": {
+        "page": 15
+      }
+    },
+    {
+      "id": "park.etio.wilson-qcs",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Devant un syndrome parkinsonien chez un sujet jeune, le cours cite comme cause à évoquer :",
+      "options": [
+        "La maladie de Wilson",
+        "La maladie de Parkinson idiopathique en premier",
+        "Le parkinsonisme vasculaire",
+        "L'hydrocéphalie à pression normale"
+      ],
+      "answers": [0],
+      "explanation": "**Maladie de Wilson chez les jeunes**.",
+      "source": {
+        "page": 15
+      }
+    },
+    {
+      "id": "park.etio.intox",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Les intoxications pouvant donner un parkinsonisme secondaire sont :",
+      "options": ["Monoxyde de carbone (CO)", "Manganèse", "Plomb seul", "Alcool aigu"],
+      "answers": [0, 1],
+      "explanation": "Intoxications au **CO** ou au **manganèse**.",
+      "source": {
+        "page": 15
+      }
+    },
+    {
+      "id": "park.etio.evoquer-secondaire",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Selon les points clés, avant de retenir une maladie de Parkinson :",
+      "options": [
+        "Il faut toujours évoquer une cause secondaire",
+        "Il faut savoir différencier les hyperkinésies associées",
+        "Aucune autre cause n'est à rechercher",
+        "Le diagnostic repose sur un seul symptôme"
+      ],
+      "answers": [0, 1],
+      "explanation": "« Il faut **toujours évoquer une cause secondaire** avant de retenir la maladie de Parkinson et savoir différencier les hyperkinésies. »",
+      "source": {
+        "page": 20
+      }
+    },
+    {
+      "id": "park.etio.etio-assoc",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Associations exactes (cause → caractéristique) :",
+      "options": [
+        "Maladie de Parkinson → corps de Lewy",
+        "Parkinsonisme médicamenteux → neuroleptiques, réversible à l'arrêt",
+        "Parkinsonisme vasculaire → sujet âgé hypertendu",
+        "Maladie de Wilson → sujet âgé",
+        "Parkinsonisme vasculaire → corps de Lewy"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Parkinson : corps de Lewy. Médicamenteux : neuroleptiques. Vasculaire : âgé hypertendu. Wilson : **jeune**.",
+      "source": {
+        "page": 15
+      }
+    },
+    {
+      "id": "park.etio.parkinson-cloze",
+      "type": "cloze",
+      "section": "etio",
+      "tags": [],
+      "text": "La maladie de Parkinson est une dégénérescence des neurones dopaminergiques du locus niger avec présence de {{c1::corps de Lewy}} ; les symptômes sont souvent {{c2::unilatéraux}} au début et répondent à la {{c3::lévodopa}}.",
+      "source": {
+        "page": 14
+      }
+    },
+    {
+      "id": "park.etio.secondaire-cloze",
+      "type": "cloze",
+      "section": "etio",
+      "tags": [],
+      "text": "Les {{c1::neuroleptiques}} sont une cause fréquente de parkinsonisme secondaire, souvent réversible à l'arrêt du traitement.",
+      "source": {
+        "page": 15
+      }
+    },
+    {
+      "id": "park.hyperk.choree",
+      "type": "qcm",
+      "section": "hyperk",
+      "tags": [],
+      "question": "La chorée :",
+      "options": [
+        "Se manifeste par des mouvements brusques",
+        "Les mouvements sont irréguliers et imprévisibles",
+        "Affecte souvent le visage, les épaules et les doigts",
+        "Les mouvements sont lents et sinueux"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Chorée : mouvements **brusques, irréguliers, imprévisibles** : visage, épaules, doigts.",
+      "source": {
+        "page": 17
+      }
+    },
+    {
+      "id": "park.hyperk.athetose",
+      "type": "qcm",
+      "section": "hyperk",
+      "tags": [],
+      "question": "L'athétose :",
+      "options": [
+        "Est caractérisée par des mouvements lents et sinueux",
+        "Comporte des attitudes dystoniques des extrémités",
+        "Évoque des mouvements de reptation",
+        "Comporte des mouvements violents de grande amplitude"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Athétose : mouvements **lents et sinueux**, attitudes **dystoniques des extrémités**, **reptation**.",
+      "source": {
+        "page": 17
+      }
+    },
+    {
+      "id": "park.hyperk.hemiballisme",
+      "type": "qcm",
+      "section": "hyperk",
+      "tags": [],
+      "question": "L'hémiballisme :",
+      "options": [
+        "Est un mouvement violent de grande amplitude",
+        "Siège à la racine du membre supérieur",
+        "Est souvent lié à une atteinte du corps de Luys",
+        "Est un mouvement lent de reptation"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Hémiballisme : mouvement **violent, de grande amplitude**, à la **racine du membre supérieur**, lié au **corps de Luys**.",
+      "source": {
+        "page": 18
+      }
+    },
+    {
+      "id": "park.hyperk.luys-qcs",
+      "type": "qcm",
+      "section": "hyperk",
+      "tags": [],
+      "question": "L'hémiballisme est souvent lié à une atteinte :",
+      "options": [
+        "Du corps de Luys",
+        "Du locus niger",
+        "Du cervelet",
+        "De la capsule interne",
+        "Du cortex occipital"
+      ],
+      "answers": [0],
+      "explanation": "Hémiballisme → atteinte du **corps de Luys** (noyau sous-thalamique).",
+      "source": {
+        "page": 18
+      }
+    },
+    {
+      "id": "park.hyperk.dystonie",
+      "type": "qcm",
+      "section": "hyperk",
+      "tags": [],
+      "question": "La dystonie :",
+      "options": [
+        "Est une contraction musculaire prolongée",
+        "Est responsable d'attitudes de torsion",
+        "Est exacerbée par l'action",
+        "Peut affecter diverses parties du corps",
+        "Disparaît à l'action"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Dystonie : contraction **prolongée**, attitudes de **torsion**, **exacerbée par l'action**, topographie variable.",
+      "source": {
+        "page": 18
+      }
+    },
+    {
+      "id": "park.hyperk.hyperk-assoc",
+      "type": "qcm",
+      "section": "hyperk",
+      "tags": [],
+      "question": "Associations exactes (hyperkinésie → description) :",
+      "options": [
+        "Chorée → mouvements brusques, irréguliers, imprévisibles",
+        "Athétose → mouvements lents, sinueux, de reptation",
+        "Hémiballisme → mouvement violent de grande amplitude à la racine du membre",
+        "Dystonie → contraction prolongée avec attitude de torsion",
+        "Chorée → mouvements lents de reptation"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Chorée brusque ; athétose lente et sinueuse ; hémiballisme violent proximal ; dystonie torsion prolongée.",
+      "source": {
+        "page": 18
+      }
+    },
+    {
+      "id": "park.hyperk.reptation-qcs",
+      "type": "qcm",
+      "section": "hyperk",
+      "tags": [],
+      "question": "Des mouvements lents et sinueux des extrémités évoquant une reptation correspondent à :",
+      "options": ["Une athétose", "Une chorée", "Un hémiballisme", "Un tremblement de repos"],
+      "answers": [0],
+      "explanation": "**Athétose** = mouvements lents, sinueux, de **reptation**.",
+      "source": {
+        "page": 17
+      }
+    },
+    {
+      "id": "park.hyperk.torsion-qcs",
+      "type": "qcm",
+      "section": "hyperk",
+      "tags": [],
+      "question": "Une contraction musculaire prolongée avec attitude de torsion, exacerbée par l'action, correspond à :",
+      "options": ["Une dystonie", "Une chorée", "Une athétose", "Une hypertonie plastique"],
+      "answers": [0],
+      "explanation": "**Dystonie** = contraction prolongée, **torsion**, exacerbée par l'**action**.",
+      "source": {
+        "page": 18
+      }
+    },
+    {
+      "id": "park.hyperk.hemiballisme-cloze",
+      "type": "cloze",
+      "section": "hyperk",
+      "tags": [],
+      "text": "L'{{c1::hémiballisme}} est un mouvement violent de grande amplitude à la racine du membre supérieur, lié à une atteinte du corps de {{c2::Luys}}.",
+      "source": {
+        "page": 18
+      }
+    },
+    {
+      "id": "park.hyperk.choree-cloze",
+      "type": "cloze",
+      "section": "hyperk",
+      "tags": [],
+      "text": "La {{c1::chorée}} donne des mouvements brusques, irréguliers et imprévisibles ; l'{{c2::athétose}} des mouvements lents et sinueux.",
+      "source": {
+        "page": 17
+      }
+    },
+    {
+      "id": "park.synthese.triade",
+      "type": "qcm",
+      "section": "synthese",
+      "tags": [],
+      "question": "Le syndrome parkinsonien repose sur l'association de :",
+      "options": [
+        "Akinésie",
+        "Hypertonie plastique",
+        "Tremblement de repos",
+        "Troubles posturaux",
+        "Hypertonie spastique et Babinski"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Akinésie + **hypertonie plastique** + **tremblement de repos** + troubles posturaux.",
+      "source": {
+        "page": 20
+      }
+    },
+    {
+      "id": "park.synthese.signes-cardinaux",
+      "type": "qcm",
+      "section": "synthese",
+      "tags": [],
+      "question": "Les quatre éléments illustrés dans l'infographie du cours sont :",
+      "options": [
+        "Tremblements",
+        "Rigidité",
+        "Bradykinésie-akinésie",
+        "Instabilité posturale",
+        "Chorée"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Tremblements, rigidité, bradykinésie-akinésie, instabilité posturale.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "park.synthese.pas-pyramidal",
+      "type": "qcm",
+      "section": "synthese",
+      "tags": [],
+      "question": "Ne fait pas partie du syndrome parkinsonien :",
+      "options": [
+        "Le signe de Babinski",
+        "L'hypertonie plastique",
+        "Le tremblement de repos",
+        "L'akinésie"
+      ],
+      "answers": [0],
+      "explanation": "Le **Babinski** est un signe **pyramidal** ; il ne fait pas partie du syndrome parkinsonien.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "park.cas.cas-parkinson",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un homme de 65 ans présente depuis 1 an un tremblement de la main droite au repos, qui disparaît quand il prend un verre, une lenteur des gestes, une écriture devenue petite et une perte du ballant du bras droit. À la mobilisation du poignet droit, la résistance cède par à-coups. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'un syndrome parkinsonien",
+        "La résistance par à-coups est le phénomène de la roue dentée",
+        "L'écriture petite est une micrographie",
+        "Le début unilatéral est compatible avec une maladie de Parkinson",
+        "Il s'agit d'un syndrome pyramidal"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Tremblement de repos + akinésie (micrographie, perte du ballant) + hypertonie plastique (roue dentée), début **unilatéral** → **maladie de Parkinson** probable (après avoir éliminé une cause secondaire).",
+      "source": {
+        "page": 14
+      }
+    },
+    {
+      "id": "park.cas.cas-neuroleptique",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Une patiente de 40 ans traitée par neuroleptiques depuis 2 mois présente une akinésie et une hypertonie plastique bilatérales. Quelles propositions sont justes ?",
+      "options": [
+        "Un parkinsonisme médicamenteux doit être évoqué",
+        "Il est souvent réversible à l'arrêt du traitement",
+        "Les neuroleptiques sont une cause fréquente de parkinsonisme secondaire",
+        "Il s'agit forcément d'une maladie de Parkinson"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Neuroleptiques → **parkinsonisme médicamenteux**, cause **fréquente**, souvent **réversible à l'arrêt**.",
+      "source": {
+        "page": 15
+      }
+    },
+    {
+      "id": "park.cas.cas-wilson",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un étudiant de 19 ans présente un syndrome parkinsonien d'installation progressive. Quelle cause le cours invite-t-il à évoquer ?",
+      "options": [
+        "La maladie de Wilson",
+        "Le parkinsonisme vasculaire",
+        "Une hydrocéphalie à pression normale en premier",
+        "Une méningite virale"
+      ],
+      "answers": [0],
+      "explanation": "Chez le **jeune** : **maladie de Wilson**.",
+      "source": {
+        "page": 15
+      }
+    },
+    {
+      "id": "park.cas.cas-vasculaire",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un homme de 78 ans, hypertendu ancien, présente un syndrome parkinsonien ; l'imagerie montre des lésions multiples des noyaux gris centraux. Quelles propositions sont justes ?",
+      "options": [
+        "Un parkinsonisme vasculaire est probable",
+        "Le terrain âgé et hypertendu est typique",
+        "Il s'agit d'un parkinsonisme secondaire",
+        "Les corps de Lewy en sont la lésion caractéristique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Lésions multiples des NGC chez un sujet **âgé hypertendu** = **parkinsonisme vasculaire** (secondaire).",
+      "source": {
+        "page": 15
+      }
+    },
+    {
+      "id": "park.cas.cas-co",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un patient développe un syndrome parkinsonien quelques semaines après une intoxication domestique par un chauffe-eau défectueux. Quelle cause évoquer ?",
+      "options": [
+        "Une intoxication au monoxyde de carbone",
+        "Une maladie de Wilson",
+        "Un parkinsonisme médicamenteux",
+        "Une hydrocéphalie à pression normale"
+      ],
+      "answers": [0],
+      "explanation": "Chauffe-eau défectueux → **intoxication au CO**, cause de parkinsonisme secondaire.",
+      "source": {
+        "page": 15
+      }
+    },
+    {
+      "id": "park.cas.cas-hemiballisme",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un patient de 70 ans présente brutalement des mouvements violents, de grande amplitude, de la racine du membre supérieur gauche. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'un hémiballisme",
+        "Une atteinte du corps de Luys doit être évoquée",
+        "Il s'agit d'une hyperkinésie",
+        "Il s'agit d'un tremblement de repos"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Mouvement **violent, proximal, de grande amplitude** = **hémiballisme** (hyperkinésie), lésion du **corps de Luys**.",
+      "source": {
+        "page": 18
+      }
+    },
+    {
+      "id": "park.cas.cas-vegetatif",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un patient parkinsonien se plaint de vertiges au lever, d'une bave abondante, de constipation et de troubles du sommeil. Quelles propositions sont justes ?",
+      "options": [
+        "Les vertiges au lever peuvent traduire une hypotension orthostatique",
+        "La bave abondante correspond à une hypersialorrhée",
+        "Ces troubles font partie des signes associés au syndrome parkinsonien",
+        "Le sommeil fragmenté est fréquent",
+        "Ces signes éliminent un syndrome parkinsonien"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Troubles **végétatifs** (hypotension orthostatique, hypersialorrhée, constipation) et **psychiques** (sommeil fragmenté) sont fréquents.",
+      "source": {
+        "page": 12
+      }
+    },
+    {
+      "id": "park.cas.cas-choree",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Une patiente présente des mouvements brusques, irréguliers et imprévisibles du visage, des épaules et des doigts. Il s'agit :",
+      "options": [
+        "D'une chorée",
+        "D'une athétose",
+        "D'une dystonie",
+        "D'un tremblement de repos",
+        "D'un hémiballisme"
+      ],
+      "answers": [0],
+      "explanation": "Mouvements **brusques, irréguliers, imprévisibles** (visage, épaules, doigts) = **chorée**.",
+      "source": {
+        "page": 17
+      }
+    }
+  ]
+}

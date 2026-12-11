@@ -39,20 +39,32 @@
   background: var(--surface-2);
   color: var(--text);
 }
-.chip {
+.heading {
   flex: 1;
   min-inline-size: 0;
+  display: grid;
+  gap: 1px;
+  line-height: 1.2;
+}
+.moduleTitle {
+  margin: 0;
+  font-size: var(--fs-base);
+  font-weight: 800;
+  color: var(--text);
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  padding: 4px var(--space-3);
-  border-radius: var(--radius-pill);
-  background: var(--chip-bg);
-  color: var(--chip-fg);
-  font-weight: 700;
+}
+.courseTitle {
+  margin: 0;
   font-size: var(--fs-sm);
-  justify-self: start;
-  max-inline-size: max-content;
+  font-weight: 600;
+  color: var(--text-muted);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
 }
 .counts {
   display: flex;

@@ -1,0 +1,1521 @@
+{
+  "schemaVersion": 1,
+  "id": "neuro.meninge",
+  "title": "Cours 4 · Syndrome méningé",
+  "source": "Cours de sémiologie – Dr Arbia-Boudjelthia F., novembre 2025",
+  "sections": [
+    {
+      "id": "def",
+      "title": "Définition et importance"
+    },
+    {
+      "id": "fonc",
+      "title": "Signes fonctionnels"
+    },
+    {
+      "id": "phys",
+      "title": "Signes physiques"
+    },
+    {
+      "id": "formes",
+      "title": "Méningites et formes cliniques"
+    },
+    {
+      "id": "etio",
+      "title": "Orientation étiologique"
+    },
+    {
+      "id": "pl",
+      "title": "Ponction lombaire"
+    },
+    {
+      "id": "lcr",
+      "title": "Analyse du LCR"
+    },
+    {
+      "id": "tableau",
+      "title": "Méningite et choc septique"
+    },
+    {
+      "id": "cas",
+      "title": "Cas clinique et conduite à tenir"
+    }
+  ],
+  "cards": [
+    {
+      "id": "men.def.definition",
+      "type": "qcm",
+      "section": "def",
+      "tags": [],
+      "question": "Le syndrome méningé :",
+      "options": [
+        "Est un ensemble de symptômes provoqués par l'irritation des méninges",
+        "Est une urgence médicale",
+        "Nécessite une hospitalisation immédiate",
+        "Nécessite une ponction lombaire pour analyser le LCR",
+        "Peut être pris en charge en ambulatoire sans examen"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Ensemble de symptômes dus à l'**irritation des méninges** ; **urgence** nécessitant **hospitalisation immédiate** et **ponction lombaire** pour déterminer l'étiologie et traiter.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "men.def.but-pl",
+      "type": "qcm",
+      "section": "def",
+      "tags": [],
+      "question": "La ponction lombaire devant un syndrome méningé a pour but :",
+      "options": [
+        "D'analyser le liquide céphalorachidien",
+        "De déterminer l'étiologie",
+        "D'instaurer un traitement adapté",
+        "De confirmer un syndrome pyramidal"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "La PL permet d'analyser le **LCR** afin de **déterminer l'étiologie** et d'**instaurer un traitement adapté**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "men.def.urgence",
+      "type": "qcm",
+      "section": "def",
+      "tags": [],
+      "question": "Le syndrome méningé est une urgence vitale car un retard diagnostique et thérapeutique expose à :",
+      "options": [
+        "Des séquelles neurologiques",
+        "Une détérioration du pronostic vital",
+        "Une simple gêne transitoire sans conséquence",
+        "Une guérison toujours spontanée"
+      ],
+      "answers": [0, 1],
+      "explanation": "La rapidité est cruciale pour éviter des **séquelles neurologiques** ou une **détérioration du pronostic vital**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "men.def.def-cloze",
+      "type": "cloze",
+      "section": "def",
+      "tags": [],
+      "text": "Le syndrome méningé est un ensemble de symptômes provoqués par l'{{c1::irritation des méninges}} ; c'est une urgence nécessitant une {{c2::ponction lombaire}} pour analyser le LCR.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "men.fonc.cephalees",
+      "type": "qcm",
+      "section": "fonc",
+      "tags": [],
+      "question": "Les céphalées du syndrome méningé :",
+      "options": [
+        "Sont le signe principal",
+        "Sont souvent diffuses et intenses",
+        "Sont en casque",
+        "Sont aggravées par la lumière et le bruit",
+        "Peuvent être rebelles aux antalgiques habituels"
+      ],
+      "answers": [0, 1, 2, 3, 4],
+      "explanation": "Céphalées = **signe principal** : **diffuses, intenses, en casque**, aggravées par la **lumière et le bruit**, parfois **rebelles aux antalgiques**.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "men.fonc.principal-qcs",
+      "type": "qcm",
+      "section": "fonc",
+      "tags": [],
+      "question": "Le signe principal du syndrome méningé est :",
+      "options": [
+        "Les céphalées",
+        "Les vomissements",
+        "La constipation",
+        "La fièvre",
+        "La photophobie"
+      ],
+      "answers": [0],
+      "explanation": "Les **céphalées** sont le signe principal du syndrome méningé.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "men.fonc.vomissements",
+      "type": "qcm",
+      "section": "fonc",
+      "tags": [],
+      "question": "Les vomissements du syndrome méningé :",
+      "options": [
+        "Sont en jet",
+        "Surviennent sans effort",
+        "Sont souvent associés aux céphalées",
+        "Sont précédés de nausées intenses et d'efforts",
+        "Sont toujours alimentaires et post-prandiaux"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Vomissements **en jet**, **sans effort**, souvent associés aux céphalées.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "men.fonc.photophobie",
+      "type": "qcm",
+      "section": "fonc",
+      "tags": [],
+      "question": "Sont des signes fonctionnels courants du syndrome méningé :",
+      "options": ["La photophobie", "La phonophobie", "La diarrhée profuse", "La polyurie"],
+      "answers": [0, 1],
+      "explanation": "**Photophobie** et **phonophobie** sont courantes.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "men.fonc.autres",
+      "type": "qcm",
+      "section": "fonc",
+      "tags": [],
+      "question": "Autres signes fonctionnels pouvant accompagner le syndrome méningé :",
+      "options": [
+        "Hyperesthésie cutanée",
+        "Position couchée en chien de fusil",
+        "Fièvre en cas d'origine infectieuse",
+        "Constipation tardive",
+        "Diarrhée précoce"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Hyperesthésie cutanée, **chien de fusil**, fièvre si infectieux, **constipation tardive**.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "men.fonc.triade",
+      "type": "qcm",
+      "section": "fonc",
+      "tags": [],
+      "question": "Les signes fonctionnels du syndrome méningé listés dans le cours sont :",
+      "options": [
+        "Céphalées",
+        "Vomissements en jet",
+        "Constipation",
+        "Photophobie",
+        "Signe de Kernig"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Signes **fonctionnels** : céphalées, vomissements en jet, constipation, photophobie. Kernig est un signe **physique**.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "men.fonc.cephalees-cloze",
+      "type": "cloze",
+      "section": "fonc",
+      "tags": [],
+      "text": "Les céphalées méningées sont diffuses, intenses, en {{c1::casque}}, aggravées par la lumière et le bruit ; les vomissements sont en {{c2::jet}} et surviennent sans effort.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "men.fonc.chien-fusil",
+      "type": "cloze",
+      "section": "fonc",
+      "tags": [],
+      "text": "Le patient atteint de syndrome méningé est souvent couché en {{c1::chien de fusil}} ; la {{c2::constipation}} est un signe tardif.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "men.phys.physiques",
+      "type": "qcm",
+      "section": "phys",
+      "tags": [],
+      "question": "Les signes physiques du syndrome méningé sont :",
+      "options": [
+        "La raideur de la nuque",
+        "Le signe de Brudzinski",
+        "Le signe de Kernig",
+        "Les vomissements en jet",
+        "La photophobie"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Signes **physiques** : **raideur de nuque, Brudzinski, Kernig** (plus chien de fusil, raie méningitique de Trousseau, hyperesthésie).",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "men.phys.contraction",
+      "type": "qcm",
+      "section": "phys",
+      "tags": [],
+      "question": "Les signes cliniques de contraction des méninges incluent :",
+      "options": [
+        "La raideur nucale",
+        "L'impossibilité de fléchir la tête",
+        "Le signe de Kernig",
+        "Le signe de Brudzinski",
+        "Le signe de Babinski"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Contracture méningée : **raideur nucale**, **impossibilité de fléchir la tête**, **Kernig**, **Brudzinski** ; essentiels au diagnostic clinique.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "men.phys.trousseau",
+      "type": "qcm",
+      "section": "phys",
+      "tags": [],
+      "question": "Parmi les signes du syndrome méningé figure :",
+      "options": [
+        "La raie méningitique de Trousseau",
+        "Le signe de Charles Bell",
+        "Le signe de Hoffmann",
+        "Le signe du rideau"
+      ],
+      "answers": [0],
+      "explanation": "La **raie méningitique de Trousseau** figure parmi les signes du syndrome méningé.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "men.phys.brudzinski-qcs",
+      "type": "qcm",
+      "section": "phys",
+      "tags": [],
+      "question": "La flexion de la nuque entraînant une flexion involontaire des membres inférieurs correspond au :",
+      "options": [
+        "Signe de Brudzinski",
+        "Signe de Kernig",
+        "Signe de Babinski",
+        "Signe de Lasègue",
+        "Signe de Romberg"
+      ],
+      "answers": [0],
+      "explanation": "Schéma du cours : la flexion de la nuque entraîne la flexion des genoux = **signe de Brudzinski** (Brudzinski's neck sign).",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "men.phys.kernig-qcs",
+      "type": "qcm",
+      "section": "phys",
+      "tags": [],
+      "question": "La limitation douloureuse de l'extension du genou, cuisse fléchie sur le bassin, correspond au :",
+      "options": [
+        "Signe de Kernig",
+        "Signe de Brudzinski",
+        "Signe de Babinski",
+        "Signe de Hoffmann"
+      ],
+      "answers": [0],
+      "explanation": "Schéma du cours : jambe levée, l'extension du genou est empêchée = **signe de Kernig**.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "men.phys.nourrisson",
+      "type": "qcm",
+      "section": "phys",
+      "tags": [],
+      "question": "Chez le nourrisson, les signes du syndrome méningé sont trompeurs ; on peut observer :",
+      "options": [
+        "Hostilité",
+        "Refus de téter",
+        "Pleurs incessants",
+        "Hypotonie avec bombement de la fontanelle antérieure",
+        "Raideur de nuque franche constante"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Nourrisson : **hostilité, refus de téter, pleurs incessants, hypotonie + bombement de la fontanelle antérieure**.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "men.phys.hypotonie-nrs",
+      "type": "qcm",
+      "section": "phys",
+      "tags": [],
+      "question": "Chez le nourrisson, la raideur de nuque peut être remplacée par :",
+      "options": [
+        "Une hypotonie",
+        "Une hypertonie spastique",
+        "Un signe de Babinski isolé",
+        "Une hyperréflexie"
+      ],
+      "answers": [0],
+      "explanation": "Signe trompeur : **hypotonie** (avec bombement de la fontanelle) plutôt que raideur.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "men.phys.nourrisson-cloze",
+      "type": "cloze",
+      "section": "phys",
+      "tags": [],
+      "text": "Chez le nourrisson, le syndrome méningé peut se manifester par une hypotonie et un {{c1::bombement de la fontanelle antérieure}}.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "men.formes.meningite-def",
+      "type": "qcm",
+      "section": "formes",
+      "tags": [],
+      "question": "La méningite :",
+      "options": [
+        "Est une inflammation des méninges",
+        "Associe un syndrome méningé et une fièvre",
+        "Est une urgence médicale",
+        "Nécessite un diagnostic rapide et un traitement adapté",
+        "Est toujours d'origine virale"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Méningite = **inflammation des méninges** + **syndrome méningé** + **fièvre** ; urgence.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "men.formes.age",
+      "type": "qcm",
+      "section": "formes",
+      "tags": [],
+      "question": "Les formes cliniques selon l'âge :",
+      "options": [
+        "Nouveau-né : sans raideur",
+        "Nourrisson : troubles digestifs et convulsions",
+        "Sujet âgé : confusion",
+        "Alcoolique : tableau confuso-onirique",
+        "Nouveau-né : raideur de nuque franche"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Nouveau-né **sans raideur** ; nourrisson **troubles digestifs + convulsions** ; sujet âgé **confusion** ; alcoolique **tableau confuso-onirique**.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "men.formes.alcoolique",
+      "type": "qcm",
+      "section": "formes",
+      "tags": [],
+      "question": "Chez l'alcoolique, la méningite peut se présenter sous la forme :",
+      "options": [
+        "D'un tableau confuso-onirique",
+        "D'une raideur isolée sans fièvre",
+        "D'un syndrome parkinsonien",
+        "D'une hémiplégie"
+      ],
+      "answers": [0],
+      "explanation": "Forme de l'alcoolique : **tableau confuso-onirique**.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "men.formes.gravite",
+      "type": "qcm",
+      "section": "formes",
+      "tags": [],
+      "question": "La gravité d'une méningite est évaluée par la présence de :",
+      "options": [
+        "Troubles de la conscience",
+        "Convulsions",
+        "Signes de choc",
+        "Photophobie isolée"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Gravité : **troubles de conscience, convulsions, signes de choc** → orientent vers une méningite **bactérienne sévère**.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "men.formes.gravite-orient",
+      "type": "qcm",
+      "section": "formes",
+      "tags": [],
+      "question": "La présence de troubles de conscience, de convulsions ou de signes de choc oriente vers :",
+      "options": [
+        "Une méningite bactérienne sévère",
+        "Une méningite virale bénigne",
+        "Une migraine",
+        "Une hémorragie méningée obligatoirement"
+      ],
+      "answers": [0],
+      "explanation": "Ces signes de gravité orientent vers une **méningite bactérienne sévère**.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "men.formes.etio-cat",
+      "type": "qcm",
+      "section": "formes",
+      "tags": [],
+      "question": "Les méningites peuvent être :",
+      "options": [
+        "Bactériennes",
+        "Virales",
+        "Autres (fongiques, parasitaires)",
+        "Exclusivement bactériennes"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Bactériennes, virales ou autres ; la majorité sont infectieuses, surtout **virales ou bactériennes**, plus rarement fongiques ou parasitaires.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "men.formes.age-cloze",
+      "type": "cloze",
+      "section": "formes",
+      "tags": [],
+      "text": "Le nouveau-né fait une méningite {{c1::sans raideur}} ; le sujet âgé se présente souvent avec une {{c2::confusion}}.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "men.etio.bact-debut",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Les méningites bactériennes :",
+      "options": [
+        "Débutent brutalement",
+        "S'accompagnent d'une forte fièvre",
+        "S'accompagnent d'un syndrome inflammatoire biologique",
+        "Ont une fièvre modérée sans syndrome inflammatoire"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Début **brutal**, **forte fièvre**, **syndrome inflammatoire biologique**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "men.etio.germes-orient",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Associations exactes (élément clinique → germe évoqué) :",
+      "options": [
+        "Purpura → méningocoque",
+        "Porte d'entrée ORL → pneumocoque",
+        "Signes de rhombencéphalite → listeria",
+        "Purpura → listeria",
+        "Porte d'entrée ORL → méningocoque"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Purpura** → méningocoque ; **porte d'entrée ORL** → pneumocoque ; **rhombencéphalite** → listeria.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "men.etio.purpura-qcs",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Un purpura associé à un syndrome méningé fébrile évoque en premier :",
+      "options": ["Le méningocoque", "Le pneumocoque", "La listeria", "Un virus", "La tuberculose"],
+      "answers": [0],
+      "explanation": "Le **purpura** est évocateur du **méningocoque**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "men.etio.orl-qcs",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Une porte d'entrée ORL associée à une méningite purulente évoque :",
+      "options": ["Le pneumocoque", "Le méningocoque", "La listeria", "Un entérovirus"],
+      "answers": [0],
+      "explanation": "Porte d'entrée **ORL** → **pneumocoque**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "men.etio.listeria-qcs",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Des signes de rhombencéphalite au cours d'une méningite évoquent :",
+      "options": ["La listeria", "Le méningocoque", "Le pneumocoque", "Le virus de la grippe"],
+      "answers": [0],
+      "explanation": "**Rhombencéphalite** → **listeria**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "men.etio.bact-associes",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Signes associés à une méningite bactérienne cités dans le cours :",
+      "options": [
+        "Arthralgies",
+        "Confusion",
+        "Convulsions",
+        "Signes de localisation neurologique",
+        "Angine et diarrhée isolées"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Signes associés : **arthralgies, confusion, convulsions, signes de localisation**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "men.etio.bact-etio",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Les principales étiologies bactériennes des méningites sont :",
+      "options": [
+        "Le méningocoque",
+        "Le pneumocoque",
+        "La listeria",
+        "Le staphylocoque doré exclusivement",
+        "Le bacille de Koch exclusivement"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Principales bactéries : **méningocoque, pneumocoque, listeria**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "men.etio.points-cles",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Selon les points clés :",
+      "options": [
+        "Tout syndrome méningé fébrile doit faire évoquer une méningite",
+        "Des signes encéphalitiques orientent vers une méningo-encéphalite",
+        "La majorité des méningites aiguës sont infectieuses, surtout virales ou bactériennes",
+        "Les méningites fongiques sont les plus fréquentes"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Syndrome méningé **fébrile** = méningite jusqu'à preuve du contraire ; signes **encéphalitiques** = **méningo-encéphalite**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "men.etio.imagerie",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Concernant l'imagerie cérébrale avant la PL (points clés) :",
+      "options": [
+        "Le diagnostic repose sur l'analyse du LCS obtenu par PL",
+        "La PL est précédée d'une imagerie dans certaines situations",
+        "L'imagerie n'est pas systématique",
+        "L'imagerie ne doit pas retarder la prise en charge thérapeutique",
+        "L'imagerie est systématique avant toute PL"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "PL précédée d'une imagerie **dans certaines situations** seulement ; jamais systématique, elle **ne doit pas retarder le traitement**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "men.etio.atb-urgence",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Concernant l'antibiothérapie (points clés) :",
+      "options": [
+        "Elle doit être instaurée en urgence en cas de méningite bactérienne",
+        "Elle est guidée par les premiers résultats de l'analyse du LCS",
+        "Un purpura extensif impose une antibiothérapie avant la PL",
+        "Elle doit toujours attendre les résultats de la culture"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Antibiothérapie **en urgence**, guidée par les premiers résultats du LCS ; **purpura extensif** → antibiotique **avant la PL**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "men.etio.purpura-extensif",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Un purpura extensif :",
+      "options": [
+        "Oriente vers une méningococcémie",
+        "Nécessite une antibiothérapie en urgence",
+        "Impose l'antibiothérapie avant la réalisation de la PL",
+        "Impose d'attendre le scanner avant tout traitement"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Purpura extensif → **méningococcémie** → antibiothérapie **immédiate, avant la PL**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "men.etio.herpes",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Devant une suspicion de méningo-encéphalite herpétique :",
+      "options": [
+        "Un traitement par aciclovir doit être instauré en urgence",
+        "On attend la sérologie avant tout traitement",
+        "On prescrit de la ceftriaxone seule",
+        "Aucun traitement n'est nécessaire"
+      ],
+      "answers": [0],
+      "explanation": "Suspicion de méningo-encéphalite **herpétique** → **aciclovir en urgence**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "men.etio.contacts",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "En cas de méningite à méningocoque :",
+      "options": [
+        "Une chimioprophylaxie des sujets contacts doit être effectuée",
+        "Une vaccination des sujets contacts est le plus souvent indiquée",
+        "La déclaration est obligatoire",
+        "Aucune mesure n'est nécessaire pour l'entourage"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Méningocoque : **chimioprophylaxie** et le plus souvent **vaccination** des contacts ; **déclaration obligatoire**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "men.etio.abces",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "En cas d'abcès cérébral :",
+      "options": [
+        "La recherche d'une porte d'entrée doit être systématique",
+        "La recherche d'une porte d'entrée est inutile",
+        "La PL est toujours le premier examen"
+      ],
+      "answers": [0],
+      "explanation": "Abcès cérébral → recherche **systématique** d'une **porte d'entrée**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "men.etio.virale",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Les méningites virales :",
+      "options": [
+        "Sont généralement bénignes",
+        "S'accompagnent d'une fièvre modérée",
+        "Surviennent dans un contexte de contagion (angine, pharyngite, diarrhée)",
+        "N'ont pas de syndrome inflammatoire biologique",
+        "Ont un LCR trouble à polynucléaires"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Virales : **bénignes**, fièvre **modérée**, contexte de **contagion** (angine, pharyngite, diarrhée), **pas de syndrome inflammatoire**, **LCR clair à lymphocytose**.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "men.etio.virale-diag",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Le diagnostic des méningites virales repose sur :",
+      "options": [
+        "La ponction lombaire",
+        "La sérologie virale spécifique",
+        "L'hémoculture positive à diplocoques",
+        "Le scanner cérébral seul"
+      ],
+      "answers": [0, 1],
+      "explanation": "Diagnostic : **PL** et **sérologie virale spécifique** ; évolution souvent **spontanément favorable**.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "men.etio.bact-vs-vir",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Sont en faveur d'une méningite **virale** plutôt que bactérienne :",
+      "options": [
+        "Fièvre modérée",
+        "Absence de syndrome inflammatoire biologique",
+        "LCR clair à lymphocytose",
+        "Purpura",
+        "Début brutal avec fièvre très élevée"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Virale : fièvre modérée, pas de syndrome inflammatoire, **LCR clair lymphocytaire**. Purpura et début brutal très fébrile = bactérien.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "men.etio.germes-cloze",
+      "type": "cloze",
+      "section": "etio",
+      "tags": [],
+      "text": "Purpura → {{c1::méningocoque}} ; porte d'entrée ORL → {{c2::pneumocoque}} ; rhombencéphalite → {{c3::listeria}}.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "men.etio.herpes-cloze",
+      "type": "cloze",
+      "section": "etio",
+      "tags": [],
+      "text": "Devant une suspicion de méningo-encéphalite herpétique, un traitement par {{c1::aciclovir}} doit être instauré en urgence.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "men.pl.niveau",
+      "type": "qcm",
+      "section": "pl",
+      "tags": [],
+      "question": "La ponction lombaire se réalise au niveau du cul-de-sac lombaire entre :",
+      "options": ["L4 et L5", "L3 et L4", "L5 et S1", "T12 et L1", "C7 et T1"],
+      "answers": [0, 1, 2],
+      "explanation": "PL entre **L4-L5**, **L3-L4** ou **L5-S1**.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "men.pl.repere",
+      "type": "qcm",
+      "section": "pl",
+      "tags": [],
+      "question": "L'espace L4-L5 se repère :",
+      "options": [
+        "Sous une ligne horizontale rejoignant les deux crêtes iliaques",
+        "Au niveau de la pointe des omoplates",
+        "Au niveau de l'ombilic en arrière",
+        "Sur la ligne passant par les épines iliaques antéro-supérieures"
+      ],
+      "answers": [0],
+      "explanation": "L'espace L4-L5 se repère sous la **ligne horizontale joignant les deux crêtes iliaques**.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "men.pl.technique",
+      "type": "qcm",
+      "section": "pl",
+      "tags": [],
+      "question": "Concernant la technique de la PL :",
+      "options": [
+        "Le malade est assis courbé en avant (dos rond) ou couché",
+        "Les règles d'asepsie doivent être respectées (désinfection, gants)",
+        "La ponction se fait dans un plan sagittal et médian",
+        "La direction est légèrement ascendante (30°) entre les apophyses épineuses",
+        "La direction est descendante à 60°"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Patient **dos rond** (assis ou couché), **asepsie**, plan **sagittal médian**, direction **légèrement ascendante (30°)** entre les épineuses.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "men.pl.resistance",
+      "type": "qcm",
+      "section": "pl",
+      "tags": [],
+      "question": "Lors de la PL :",
+      "options": [
+        "On franchit d'abord la résistance du ligament vertébral postérieur",
+        "L'aiguille à mandrin pénètre dans le cul-de-sac avec la sensation d'une 2e résistance",
+        "L'aiguille est retirée d'un coup sec",
+        "L'aiguille est utilisée sans mandrin"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Franchissement du **ligament vertébral postérieur**, puis **2e résistance** à l'entrée dans le cul-de-sac ; aiguille **à mandrin** retirée **d'un coup sec**.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "men.pl.angle",
+      "type": "qcm",
+      "section": "pl",
+      "tags": [],
+      "question": "L'aiguille de PL est dirigée selon une direction :",
+      "options": [
+        "Légèrement ascendante (30°)",
+        "Strictement horizontale",
+        "Descendante (30°)",
+        "Latérale à 45°"
+      ],
+      "answers": [0],
+      "explanation": "Direction **légèrement ascendante (30°)**.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "men.pl.indication",
+      "type": "qcm",
+      "section": "pl",
+      "tags": [],
+      "question": "La ponction lombaire :",
+      "options": [
+        "Est indiquée devant tout syndrome méningé sans signe d'HTIC ni déficit focal",
+        "Est réalisée en urgence avant toute antibiothérapie (hors purpura)",
+        "Est contre-indiquée devant tout syndrome méningé",
+        "Doit toujours être différée de 48 heures"
+      ],
+      "answers": [0, 1],
+      "explanation": "PL indiquée devant tout syndrome méningé **sans HTIC ni déficit focal**, **en urgence avant toute antibiothérapie** (sauf purpura extensif/choc).",
+      "source": {
+        "page": 12
+      }
+    },
+    {
+      "id": "men.pl.scanner",
+      "type": "qcm",
+      "section": "pl",
+      "tags": [],
+      "question": "Un scanner cérébral préalable à la PL est nécessaire :",
+      "options": [
+        "Si des signes neurologiques sont présents",
+        "Si la fièvre est absente",
+        "Pour éliminer une cause chirurgicale",
+        "Pour éliminer un risque de hernie cérébelleuse",
+        "Systématiquement chez tous les patients"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Scanner préalable si **signes neurologiques** ou **absence de fièvre**, pour éliminer une **cause chirurgicale** ou une **hernie cérébelleuse**.",
+      "source": {
+        "page": 12
+      }
+    },
+    {
+      "id": "men.pl.ci",
+      "type": "qcm",
+      "section": "pl",
+      "tags": [],
+      "question": "Selon le résumé, la PL rapide est la règle devant un syndrome méningé, sauf :",
+      "options": [
+        "En cas d'HTIC",
+        "En cas de fièvre",
+        "En cas de céphalées",
+        "En cas de vomissements"
+      ],
+      "answers": [0],
+      "explanation": "« Urgence vitale nécessitant une **PL rapide sauf HTIC** ».",
+      "source": {
+        "page": 22
+      }
+    },
+    {
+      "id": "men.pl.pl-cloze",
+      "type": "cloze",
+      "section": "pl",
+      "tags": [],
+      "text": "La PL se fait entre {{c1::L4-L5}} (ou L3-L4, L5-S1), repéré sous la ligne joignant les deux {{c2::crêtes iliaques}}, aiguille dirigée de façon légèrement {{c3::ascendante}} (30°).",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "men.pl.scanner-cloze",
+      "type": "cloze",
+      "section": "pl",
+      "tags": [],
+      "text": "Un scanner cérébral avant la PL est nécessaire en présence de {{c1::signes neurologiques}} ou en l'absence de {{c2::fièvre}}.",
+      "source": {
+        "page": 12
+      }
+    },
+    {
+      "id": "men.lcr.normal",
+      "type": "qcm",
+      "section": "lcr",
+      "tags": [],
+      "question": "Le LCR normal :",
+      "options": [
+        "Est clair",
+        "Contient moins de 5 cellules/mm³",
+        "A une protéinorachie de 0,2 à 0,3 g/L",
+        "A une glycorachie de 0,5 à 0,6 g/L",
+        "Contient plus de 100 lymphocytes/mm³"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "LCR normal : **clair**, **< 5 cellules/mm³**, protéines **0,2-0,3 g/L**, glucose **0,5-0,6 g/L**.",
+      "source": {
+        "page": 13
+      }
+    },
+    {
+      "id": "men.lcr.normal-cell",
+      "type": "qcm",
+      "section": "lcr",
+      "tags": [],
+      "question": "Le nombre normal de cellules dans le LCR est :",
+      "options": [
+        "Inférieur à 5/mm³",
+        "Entre 50 et 100/mm³",
+        "Supérieur à 500/mm³",
+        "Supérieur à 1000/mm³"
+      ],
+      "answers": [0],
+      "explanation": "LCR normal : **moins de 5 cellules/mm³**.",
+      "source": {
+        "page": 13
+      }
+    },
+    {
+      "id": "men.lcr.aspect",
+      "type": "qcm",
+      "section": "lcr",
+      "tags": [],
+      "question": "Associations exactes (aspect du LCR → orientation) :",
+      "options": [
+        "Trouble → méningite bactérienne",
+        "Clair → méningite virale ou tuberculeuse",
+        "Sanglant incoagulable → hémorragie méningée",
+        "Trouble → méningite virale",
+        "Clair → hémorragie méningée"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Trouble** = bactérienne ; **clair** = virale ou tuberculeuse ; **sanglant incoagulable** = hémorragie méningée.",
+      "source": {
+        "page": 13
+      }
+    },
+    {
+      "id": "men.lcr.sanglant",
+      "type": "qcm",
+      "section": "lcr",
+      "tags": [],
+      "question": "Un LCR sanglant incoagulable évoque :",
+      "options": [
+        "Une hémorragie méningée",
+        "Une méningite virale",
+        "Une méningite à méningocoque",
+        "Un LCR normal"
+      ],
+      "answers": [0],
+      "explanation": "LCR **sanglant incoagulable** = **hémorragie méningée**.",
+      "source": {
+        "page": 13
+      }
+    },
+    {
+      "id": "men.lcr.purulente",
+      "type": "qcm",
+      "section": "lcr",
+      "tags": [],
+      "question": "La méningite purulente montre :",
+      "options": [
+        "Un LCR trouble",
+        "Plus de 1000 polynucléaires",
+        "Des protéines élevées",
+        "Un glucose bas",
+        "Un glucose normal"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Purulente : **trouble**, **> 1000 polynucléaires**, **protéines élevées**, **glucose bas** ; souvent bactérienne.",
+      "source": {
+        "page": 14
+      }
+    },
+    {
+      "id": "men.lcr.lympho",
+      "type": "qcm",
+      "section": "lcr",
+      "tags": [],
+      "question": "La méningite lymphocytaire :",
+      "options": [
+        "A un LCR clair",
+        "Contient moins de 500 lymphocytes",
+        "A des protéines modérées",
+        "A un glucose normal ou bas",
+        "Est souvent d'origine virale"
+      ],
+      "answers": [0, 1, 2, 3, 4],
+      "explanation": "Lymphocytaire : **clair**, **< 500 lymphocytes**, protéines **modérées**, glucose **normal ou bas** ; souvent **virale**.",
+      "source": {
+        "page": 14
+      }
+    },
+    {
+      "id": "men.lcr.panachee",
+      "type": "qcm",
+      "section": "lcr",
+      "tags": [],
+      "question": "La formule panachée du LCR :",
+      "options": [
+        "Associe lymphocytes et polynucléaires mélangés",
+        "Oriente vers la listeria",
+        "Oriente vers la tuberculose",
+        "Oriente vers le méningocoque exclusivement"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Formule **panachée** (lymphocytes + polynucléaires) → **listeria ou tuberculose**.",
+      "source": {
+        "page": 14
+      }
+    },
+    {
+      "id": "men.lcr.panachee-qcs",
+      "type": "qcm",
+      "section": "lcr",
+      "tags": [],
+      "question": "Une formule panachée du LCR oriente vers :",
+      "options": [
+        "Listeria ou tuberculose",
+        "Méningocoque ou pneumocoque",
+        "Hémorragie méningée",
+        "LCR normal"
+      ],
+      "answers": [0],
+      "explanation": "Formule panachée → **listeria** ou **tuberculose**.",
+      "source": {
+        "page": 14
+      }
+    },
+    {
+      "id": "men.lcr.glucose-bas",
+      "type": "qcm",
+      "section": "lcr",
+      "tags": [],
+      "question": "Une hypoglycorachie (glucose bas dans le LCR) se voit dans :",
+      "options": [
+        "La méningite purulente bactérienne",
+        "Certaines méningites lymphocytaires",
+        "Le LCR normal",
+        "L'hémorragie méningée uniquement"
+      ],
+      "answers": [0, 1],
+      "explanation": "Glucose **bas** dans la purulente ; **normal ou bas** dans la lymphocytaire (la tuberculose fait partie des méningites à liquide clair).",
+      "source": {
+        "page": 14
+      }
+    },
+    {
+      "id": "men.lcr.lcr-compare",
+      "type": "qcm",
+      "section": "lcr",
+      "tags": [],
+      "question": "Comparaison méningite purulente / lymphocytaire, propositions exactes :",
+      "options": [
+        "Purulente : > 1000 polynucléaires ; lymphocytaire : < 500 lymphocytes",
+        "Purulente : LCR trouble ; lymphocytaire : LCR clair",
+        "Purulente : protéines élevées ; lymphocytaire : protéines modérées",
+        "Purulente : glucose normal ; lymphocytaire : glucose très bas"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Purulente : trouble, > 1000 PNN, protéines **élevées**, glucose **bas**. Lymphocytaire : clair, < 500 lymphocytes, protéines **modérées**, glucose **normal ou bas**.",
+      "source": {
+        "page": 14
+      }
+    },
+    {
+      "id": "men.lcr.normal-cloze",
+      "type": "cloze",
+      "section": "lcr",
+      "tags": [],
+      "text": "LCR normal : clair, moins de {{c1::5}} cellules/mm³, protéines {{c2::0,2–0,3}} g/L, glucose {{c3::0,5–0,6}} g/L.",
+      "source": {
+        "page": 13
+      }
+    },
+    {
+      "id": "men.lcr.purulente-cloze",
+      "type": "cloze",
+      "section": "lcr",
+      "tags": [],
+      "text": "La méningite purulente a un LCR trouble avec plus de {{c1::1000}} polynucléaires ; la méningite lymphocytaire a moins de {{c2::500}} lymphocytes.",
+      "source": {
+        "page": 14
+      }
+    },
+    {
+      "id": "men.tableau.nouveau-ne",
+      "type": "qcm",
+      "section": "tableau",
+      "tags": [],
+      "question": "Signes de méningite chez le nouveau-né (tableau du cours) :",
+      "options": [
+        "Fièvre avec extrémités froides",
+        "Refus de manger",
+        "Gémissements fréquents et irritabilité",
+        "Rétraction de la nuque jusqu'à l'opisthotonos",
+        "Fontanelle bombante"
+      ],
+      "answers": [0, 1, 2, 3, 4],
+      "explanation": "Nouveau-né : fièvre + extrémités froides, refus de manger, gémissements, irritabilité, **opisthotonos**, hébétude, pâleur et moiteur, **fontanelle bombante**.",
+      "source": {
+        "page": 15
+      }
+    },
+    {
+      "id": "men.tableau.enfant-adulte",
+      "type": "qcm",
+      "section": "tableau",
+      "tags": [],
+      "question": "Signes de méningite chez l'enfant plus âgé et l'adulte (tableau) :",
+      "options": [
+        "Malaise général et température élevée",
+        "Maux de tête sévères",
+        "Raideur de nuque et photophobie",
+        "Somnolence, articulations douloureuses, convulsions",
+        "Fontanelle bombante"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Enfant/adulte : malaise, fièvre, céphalées sévères, raideur, photophobie, somnolence, arthralgies, convulsions.",
+      "source": {
+        "page": 15
+      }
+    },
+    {
+      "id": "men.tableau.choc",
+      "type": "qcm",
+      "section": "tableau",
+      "tags": [],
+      "question": "Signes du choc septique (à tout âge) :",
+      "options": [
+        "Pétéchies et purpura",
+        "Fièvre et extrémités froides",
+        "Rythme respiratoire élevé",
+        "Léthargie et tachycardie très élevée",
+        "Bradycardie"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Choc septique : **pétéchies, purpura**, fièvre, extrémités froides, polypnée, léthargie, **tachycardie très élevée**.",
+      "source": {
+        "page": 15
+      }
+    },
+    {
+      "id": "men.tableau.simultane",
+      "type": "qcm",
+      "section": "tableau",
+      "tags": [],
+      "question": "Méningite et septicémie :",
+      "options": [
+        "Peuvent survenir simultanément",
+        "Sont mutuellement exclusives",
+        "Ne concernent que le nouveau-né"
+      ],
+      "answers": [0],
+      "explanation": "Le tableau précise que méningite et septicémie **peuvent survenir simultanément**.",
+      "source": {
+        "page": 15
+      }
+    },
+    {
+      "id": "men.cas.cas-presentation",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un homme de 27 ans sans antécédent présente une fièvre à 40 °C, des céphalées intenses, des vomissements en jet, une photophobie, une raideur nucale, Kernig et Brudzinski positifs, un purpura extensif nécrotique, une TA à 85/50 mmHg et une tachycardie. Quelles propositions sont justes ?",
+      "options": [
+        "Le tableau évoque une méningite à méningocoque",
+        "Il existe un purpura fulminans",
+        "Il existe des signes de choc",
+        "Il faut réaliser la PL avant toute antibiothérapie",
+        "Le diagnostic n'est pas urgent"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Purpura fulminans + choc → **méningite à méningocoque** ; urgence absolue, antibiothérapie **sans attendre la PL**.",
+      "source": {
+        "page": 16
+      }
+    },
+    {
+      "id": "men.cas.cas-atb",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Dans ce cas de purpura fulminans, l'antibiothérapie :",
+      "options": [
+        "Est administrée immédiatement par voie IV",
+        "Repose sur la ceftriaxone",
+        "Est donnée sans attendre la ponction lombaire",
+        "S'accompagne de la réalisation d'hémocultures",
+        "Est différée après le scanner"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Ceftriaxone IV immédiate**, **sans attendre la PL** ; **hémocultures** réalisées.",
+      "source": {
+        "page": 17
+      }
+    },
+    {
+      "id": "men.cas.cas-stabilisation",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "La stabilisation du patient en choc comporte :",
+      "options": [
+        "Un remplissage vasculaire",
+        "Une oxygénation",
+        "L'alerte du service de réanimation",
+        "La priorité à la stabilisation hémodynamique avant le bilan complémentaire",
+        "La PL en premier"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Remplissage**, **oxygène**, **réanimation** ; la stabilisation hémodynamique **précède** le bilan.",
+      "source": {
+        "page": 17
+      }
+    },
+    {
+      "id": "men.cas.cas-lcr",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Après stabilisation, la PL montre (cas clinique) :",
+      "options": [
+        "Un LCR trouble",
+        "Une hyperprotéinorachie",
+        "Une hypoglycorachie",
+        "Des polynucléaires abondants",
+        "Une formule lymphocytaire pure"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "LCR **trouble**, **hyperprotéinorachie**, **hypoglycorachie**, **polynucléaires** abondants ; Gram : **diplocoques Gram négatif**.",
+      "source": {
+        "page": 18
+      }
+    },
+    {
+      "id": "men.cas.cas-gram",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "L'examen direct du LCR montre des diplocoques Gram négatif et l'hémoculture isole le germe. Il s'agit de :",
+      "options": [
+        "Neisseria meningitidis",
+        "Streptococcus pneumoniae",
+        "Listeria monocytogenes",
+        "Mycobacterium tuberculosis",
+        "Un entérovirus"
+      ],
+      "answers": [0],
+      "explanation": "Diplocoques Gram négatif + hémoculture → **Neisseria meningitidis** (méningocoque).",
+      "source": {
+        "page": 18
+      }
+    },
+    {
+      "id": "men.cas.cas-duree",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Dans le cas clinique, le traitement IV est poursuivi :",
+      "options": [
+        "7 à 10 jours avec surveillance en réanimation",
+        "24 heures",
+        "3 mois",
+        "Jusqu'à la normalisation de la sérologie virale"
+      ],
+      "answers": [0],
+      "explanation": "Traitement IV poursuivi **7 à 10 jours** avec surveillance en **réanimation**.",
+      "source": {
+        "page": 18
+      }
+    },
+    {
+      "id": "men.cas.cas-prevention",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Mesures de prévention autour d'un cas de méningite à méningocoque :",
+      "options": [
+        "Déclaration obligatoire",
+        "Prophylaxie des contacts",
+        "Vaccination le plus souvent des contacts",
+        "Aucune mesure n'est nécessaire"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Déclaration obligatoire** et **prophylaxie des contacts** (et souvent vaccination).",
+      "source": {
+        "page": 18
+      }
+    },
+    {
+      "id": "men.cas.purulentes-germes",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Selon l'infographie du cours, les méningites bactériennes purulentes peuvent être dues à :",
+      "options": ["Méningocoque", "Pneumocoque", "Haemophilus influenzae", "Virus ourlien"],
+      "answers": [0, 1, 2],
+      "explanation": "Infection par une bactérie : **méningocoque, pneumocoque ou Haemophilus influenzae**.",
+      "source": {
+        "page": 17
+      }
+    },
+    {
+      "id": "men.cas.etapes",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "La conduite pratique en 5 étapes devant un syndrome méningé :",
+      "options": [
+        "Repérer le syndrome méningé (céphalées, raideur, vomissements)",
+        "Évaluer la gravité (conscience, purpura, convulsions)",
+        "Réaliser la PL sans délai sauf contre-indication",
+        "Analyser le LCR (aspect, cytologie, chimie) puis traiter en urgence",
+        "Attendre l'évolution spontanée 48 h"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "1) Repérer ; 2) évaluer la gravité ; 3) PL sans délai sauf CI ; 4) analyser le LCR ; 5) traiter en urgence (antibiothérapie probabiliste, réanimation si choc, prophylaxie des contacts).",
+      "source": {
+        "page": 21
+      }
+    },
+    {
+      "id": "men.cas.traitement",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Le traitement des méningites bactériennes est :",
+      "options": [
+        "Probabiliste puis ciblé selon les résultats",
+        "Toujours différé jusqu'à l'antibiogramme",
+        "Uniquement symptomatique"
+      ],
+      "answers": [0],
+      "explanation": "Traitement **probabiliste**, puis **ciblé** selon les résultats.",
+      "source": {
+        "page": 20
+      }
+    },
+    {
+      "id": "men.cas.cas-virale",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un étudiant de 20 ans présente depuis 24 h des céphalées, une raideur de nuque et une fièvre à 38 °C ; plusieurs camarades ont eu une angine. Pas de purpura, pas de syndrome inflammatoire biologique. Le LCR est clair avec 200 lymphocytes/mm³ et un glucose normal. Quelles propositions sont justes ?",
+      "options": [
+        "Le tableau évoque une méningite virale",
+        "Le LCR correspond à une méningite lymphocytaire",
+        "L'évolution est souvent spontanément favorable",
+        "Il s'agit d'une méningite purulente",
+        "Le purpura manquant élimine toute méningite"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Fièvre modérée, contage, pas de syndrome inflammatoire, LCR **clair lymphocytaire** (< 500) → **virale**, évolution souvent favorable.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "men.cas.cas-listeria",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un homme de 70 ans présente un syndrome méningé fébrile avec atteinte de plusieurs nerfs crâniens (signes de rhombencéphalite). Le LCR montre une formule panachée. Le germe à évoquer en premier est :",
+      "options": ["Listeria", "Méningocoque", "Pneumocoque", "Virus herpès", "Haemophilus"],
+      "answers": [0],
+      "explanation": "Rhombencéphalite + formule **panachée** → **listeria**.",
+      "source": {
+        "page": 14
+      }
+    },
+    {
+      "id": "men.cas.cas-pneumo",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Une patiente de 50 ans, suivie pour otite chronique, présente brutalement une fièvre à 40 °C et un syndrome méningé. Le LCR est trouble avec 3000 polynucléaires, protéines élevées et glucose bas. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une méningite purulente",
+        "La porte d'entrée ORL oriente vers le pneumocoque",
+        "L'antibiothérapie doit être débutée en urgence",
+        "Il s'agit d'une méningite virale",
+        "La formule est panachée"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "LCR trouble, > 1000 PNN, hyperprotéinorachie, hypoglycorachie = **purulente** ; porte d'entrée **ORL** → **pneumocoque**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "men.cas.cas-nrs",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un nourrisson de 8 mois est fébrile, refuse de téter, pleure sans cesse ; il est hypotonique et la fontanelle antérieure est bombée. Quelles propositions sont justes ?",
+      "options": [
+        "Un syndrome méningé doit être évoqué",
+        "L'absence de raideur de nuque n'élimine pas le diagnostic",
+        "Le bombement de la fontanelle est un signe évocateur",
+        "Il faut attendre une raideur nette avant d'agir"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Chez le nourrisson, signes **trompeurs** : hostilité, refus de téter, pleurs, **hypotonie + fontanelle bombée**.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "men.cas.cas-scanner",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Une patiente présente un syndrome méningé sans fièvre, avec une hémiparésie droite. Avant la PL :",
+      "options": [
+        "Un scanner cérébral est nécessaire",
+        "Il faut éliminer une cause chirurgicale",
+        "Il faut éliminer un risque de hernie cérébelleuse",
+        "La PL peut être faite immédiatement sans imagerie"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Déficit focal** et **absence de fièvre** → **scanner préalable** (cause chirurgicale, hernie cérébelleuse).",
+      "source": {
+        "page": 12
+      }
+    }
+  ]
+}
