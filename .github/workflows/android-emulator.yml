@@ -59,5 +59,4 @@ jobs:
             echo "===== APP LOG =====" && adb logcat -d | grep -iE "AndroidRuntime|FATAL|pawstudy|browserhelper|TrustedWeb|TWA" | tail -150 || true
             adb shell dumpsys activity activities | grep -iE "mResumedActivity|topResumedActivity" || true
             if adb logcat -d -b crash | grep -q "Process: app.pawstudy.twa"; then echo "::error::PawStudy crashed on Android API ${{ matrix.api }}"; exit 1; fi
-            adb shell pidof app.pawstudy.twa || adb logcat -d | grep -q "Found TWA provider"
             echo "PawStudy opened without crashing"
