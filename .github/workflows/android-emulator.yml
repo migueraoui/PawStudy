@@ -1,9 +1,12 @@
 name: Android app on an emulator
 
-# Opens the Android app on emulators and prints any crash (logcat).
+# Opens the Android app on emulators; fails (and prints the crash) if it stops.
 on:
   push:
-    branches: ['claude/android-crash-*']
+    branches: [main, 'claude/android-crash-*']
+    paths: ['android/**', '.github/workflows/android-emulator.yml']
+  pull_request:
+    branches: [main]
     paths: ['android/**', '.github/workflows/android-emulator.yml']
   workflow_dispatch:
 
@@ -13,11 +16,11 @@ permissions:
 jobs:
   emulator:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     strategy:
       fail-fast: false
       matrix:
-        api: [29, 34]
+        api: [28, 34]
     steps:
       - uses: actions/checkout@v5
 
@@ -55,3 +58,6 @@ jobs:
             echo "===== CRASH BUFFER =====" && adb logcat -d -b crash || true
             echo "===== APP LOG =====" && adb logcat -d | grep -iE "AndroidRuntime|FATAL|pawstudy|browserhelper|TrustedWeb|TWA" | tail -150 || true
             adb shell dumpsys activity activities | grep -iE "mResumedActivity|topResumedActivity" || true
+            if adb logcat -d -b crash | grep -q "Process: app.pawstudy.twa"; then echo "::error::PawStudy crashed on Android API ${{ matrix.api }}"; exit 1; fi
+            adb shell pidof app.pawstudy.twa || adb logcat -d | grep -q "Found TWA provider"
+            echo "PawStudy opened without crashing"
