@@ -27,7 +27,7 @@ if (!key) {
 const credentials = JSON.parse(key) as { project_id: string };
 const { cert, initializeApp } = await import('firebase-admin/app');
 const { getFirestore } = await import('firebase-admin/firestore');
-const webpush = (await import('web-push')).default;
+const webpush = await import('web-push');
 
 initializeApp({ credential: cert(credentials as never), projectId: credentials.project_id });
 const fs = getFirestore();
