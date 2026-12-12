@@ -69,9 +69,9 @@ jobs:
       - id: deployment
         uses: actions/deploy-pages@v4
 
-  # Android app (Trusted Web Activity, android/): signed APK, published by the
-  # firebase job at https://pawstudy0107.firebaseapp.com/pawstudy.apk with its
-  # /.well-known/assetlinks.json. The signing key lives in Firestore (scripts/ci-keys.ts).
+  # Android app (Trusted Web Activity, android/): signed APK. The firebase job serves its
+  # /.well-known/assetlinks.json; android-release publishes the APK (Firebase's free plan
+  # refuses executables). The signing key lives in Firestore (scripts/ci-keys.ts).
   android:
     if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
@@ -120,7 +120,7 @@ jobs:
           echo "APK certificate SHA-256: $fp"
           grep -q "$fp" "$RUNNER_TEMP/keys/assetlinks.json"
           mkdir -p out
-          cp "$apk" out/pawstudy.apk
+          cp "$apk" out/PawStudy.apk
           cp "$RUNNER_TEMP/keys/assetlinks.json" out/assetlinks.json
           rm -rf "$RUNNER_TEMP/keys"
 
@@ -158,9 +158,8 @@ jobs:
           name: pawstudy-apk
           path: ${{ runner.temp }}/apk
 
-      - name: Add the Android app to the site
+      - name: Let the Android app open this site full screen
         run: |
-          cp "$RUNNER_TEMP/apk/pawstudy.apk" dist-firebase/pawstudy.apk
           mkdir -p dist-firebase/.well-known
           cp "$RUNNER_TEMP/apk/assetlinks.json" dist-firebase/.well-known/assetlinks.json
 
@@ -187,3 +186,28 @@ jobs:
           # '' is falsy in expressions, so name the preview channel explicitly
           channelId: ${{ github.event_name == 'pull_request' && format('pr-{0}', github.event.number) || 'live' }}
           expires: 7d
+
+  # The APK → GitHub release « android », asset PawStudy.apk (stable link used by the app's
+  # Réglages): https://github.com/<repo>/releases/download/android/PawStudy.apk
+  android-release:
+    if: github.event_name != 'pull_request'
+    needs: [android, firebase]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v5
+        with:
+          name: pawstudy-apk
+          path: apk
+
+      - name: Publish the APK
+        run: |
+          if ! gh release view android >/dev/null 2>&1; then
+            gh release create android --target "$GITHUB_SHA" --title "PawStudy pour Android" \
+              --notes "Télécharge PawStudy.apk sur ton téléphone Android, ouvre-le et autorise l'installation. L'application se met à jour en installant le nouveau fichier par-dessus."
+          fi
+          gh release upload android apk/PawStudy.apk --clobber
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}

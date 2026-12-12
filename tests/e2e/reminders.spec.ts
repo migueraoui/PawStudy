@@ -80,7 +80,7 @@ test('Android phones get the app download, but not inside the app', async ({ pag
   const download = page.getByRole('link', { name: 'Télécharger l’application' });
   await expect(download).toHaveAttribute(
     'href',
-    'https://pawstudy0107.firebaseapp.com/pawstudy.apk',
+    'https://github.com/migueraoui/PawStudy/releases/download/android/PawStudy.apk',
   );
 
   // opened from the Android app (Trusted Web Activity)

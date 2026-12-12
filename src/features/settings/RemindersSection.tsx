@@ -13,8 +13,9 @@ import buttonStyles from '../../ui/Button.module.css';
 import { SwitchRow } from './fields';
 import styles from './SettingsScreen.module.css';
 
-/** The Android app (Trusted Web Activity), served next to the site. */
-export const APK_URL = 'https://pawstudy0107.firebaseapp.com/pawstudy.apk';
+/** The Android app (Trusted Web Activity): a GitHub release asset, updated on each deploy. */
+export const APK_URL =
+  'https://github.com/migueraoui/PawStudy/releases/download/android/PawStudy.apk';
 
 /** « Rappels »: the daily revision notification for this phone. */
 export function RemindersSection() {

@@ -49,9 +49,9 @@ export default defineConfig({
         // daily revision reminder: shows the notification and opens the app on tap
         importScripts: ['push-sw.js'],
         navigateFallback: `${BASE}index.html`,
-        // Firebase Hosting's reserved /__/ URLs (Google sign-in handler), the Android
-        // app download and its Digital Asset Links file must reach the network
-        navigateFallbackDenylist: [/^\/__\//, /\.apk$/, /^\/\.well-known\//],
+        // Firebase Hosting's reserved /__/ URLs (Google sign-in handler) and the
+        // Android app's Digital Asset Links file must reach the network
+        navigateFallbackDenylist: [/^\/__\//, /^\/\.well-known\//],
         cleanupOutdatedCaches: true,
       },
     }),
