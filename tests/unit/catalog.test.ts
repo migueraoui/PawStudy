@@ -1,0 +1,90 @@
+import { describe, expect, it } from 'vitest';
+import indexJson from '../../content/decks/index.json';
+import conscience from '../../content/decks/neurologique/troubles-conscience.json';
+import { splitCourseTitle } from '../../src/content/courseTitle';
+import type { DeckFile, DeckIndex } from '../../src/content/types';
+import { buildIndex, searchCatalog } from '../../src/features/catalog/catalogSearch';
+import { shuffledOrder } from '../../src/features/review/qcm';
+import { fold, highlightParts, queryTokens } from '../../src/lib/search';
+
+const catalog = indexJson as DeckIndex;
+const titles = (r: ReturnType<typeof searchCatalog>) => r.courses.map((c) => c.deck.id);
+
+describe('search helpers', () => {
+  it('ignores accents, case and apostrophe style', () => {
+    expect(fold('Céphalées ET Migraines')).toBe('cephalees et migraines');
+    expect(fold('L’examen')).toBe("l'examen");
+    expect(queryTokens('  Céphalée  cephalee ')).toEqual(['cephalee']);
+  });
+
+  it('marks the matched letters of the original text', () => {
+    const parts = highlightParts('Syndrome cérébelleux', ['cereb']);
+    expect(parts).toEqual([
+      { text: 'Syndrome ', hit: false },
+      { text: 'céréb', hit: true },
+      { text: 'elleux', hit: false },
+    ]);
+  });
+});
+
+describe('catalog search', () => {
+  const decks = new Map<string, DeckFile>([['neuro.conscience', conscience as DeckFile]]);
+  const index = buildIndex(catalog.modules, decks);
+
+  it('finds a course by its title, without accents', () => {
+    expect(titles(searchCatalog(index, queryTokens('cerebelleux')))).toEqual(['neuro.cerebelleux']);
+  });
+
+  it('finds a course by its number', () => {
+    expect(titles(searchCatalog(index, queryTokens('cours 13')))).toEqual(['neuro.conscience']);
+  });
+
+  it('finds a course through one of its sections and says which', () => {
+    const r = searchCatalog(index, queryTokens('glasgow'));
+    expect(r.courses).toHaveLength(1);
+    expect(r.courses[0]?.deck.id).toBe('neuro.conscience');
+    expect(r.courses[0]?.section).toMatch(/Glasgow/);
+  });
+
+  it('lets a word match the module name, but not only the module name', () => {
+    expect(titles(searchCatalog(index, queryTokens('neuro vestibulaire')))).toEqual([
+      'neuro.vestibulaire',
+    ]);
+    const r = searchCatalog(index, queryTokens('neurologique'));
+    expect(r.modules.map((m) => m.id)).toEqual(['neuro']);
+    // « Examens complémentaires en neurologie » has the word in its own title
+    expect(titles(r)).not.toContain('neuro.vestibulaire');
+  });
+
+  it('lists title matches before section matches', () => {
+    const r = searchCatalog(index, queryTokens('conscience'));
+    expect(r.courses[0]?.section).toBeUndefined();
+  });
+});
+
+describe('course titles', () => {
+  it('splits the course number from its name', () => {
+    expect(splitCourseTitle('Cours 7 · Troubles de la sensibilité')).toEqual({
+      num: '7',
+      name: 'Troubles de la sensibilité',
+    });
+    expect(splitCourseTitle('Insuffisance cardiaque')).toEqual({
+      num: null,
+      name: 'Insuffisance cardiaque',
+    });
+  });
+});
+
+describe('QCM option order', () => {
+  it('is a permutation of every option', () => {
+    for (let n = 2; n <= 6; n++) {
+      expect([...shuffledOrder(n)].sort()).toEqual([...Array(n).keys()]);
+    }
+  });
+
+  it('does not keep the file order every time', () => {
+    const seen = new Set<string>();
+    for (let i = 0; i < 50; i++) seen.add(shuffledOrder(5).join());
+    expect(seen.size).toBeGreaterThan(10);
+  });
+});

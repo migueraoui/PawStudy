@@ -7,8 +7,9 @@
   margin-inline: auto;
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   justify-content: space-between;
-  gap: var(--space-3);
+  gap: var(--space-2) var(--space-3);
   padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
   font-size: var(--fs-sm);
   background: var(--glass-strong);
@@ -27,6 +28,7 @@
 .actions {
   display: flex;
   flex-shrink: 0;
+  margin-inline-start: auto;
   gap: var(--space-1);
 }
 
@@ -34,4 +36,16 @@
   min-block-size: var(--tap-min);
   padding-inline: var(--space-3);
   font-size: var(--fs-sm);
+}
+
+.text {
+  flex: 1 1 170px;
+  display: flex;
+  flex-direction: column;
+  min-inline-size: 0;
+}
+.text span {
+  font-weight: 500;
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
 }

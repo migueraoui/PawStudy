@@ -1,0 +1,1117 @@
+{
+  "schemaVersion": 1,
+  "id": "neuro.cephalee",
+  "title": "Cours 8 · Céphalées et migraines",
+  "source": "Cours de sémiologie neurologique – Céphalées et migraines",
+  "sections": [
+    {
+      "id": "gen",
+      "title": "Démarche diagnostique"
+    },
+    {
+      "id": "alarme",
+      "title": "Signes d'alarme"
+    },
+    {
+      "id": "nouvelle",
+      "title": "Céphalée nouvelle"
+    },
+    {
+      "id": "migraine",
+      "title": "Migraine"
+    },
+    {
+      "id": "tension",
+      "title": "Céphalée de tension"
+    },
+    {
+      "id": "dysauto",
+      "title": "Algie vasculaire et formes apparentées"
+    },
+    {
+      "id": "trijumeau",
+      "title": "Névralgie du trijumeau"
+    },
+    {
+      "id": "ccq",
+      "title": "CCQ et céphalées circonstancielles"
+    },
+    {
+      "id": "specialistes",
+      "title": "Céphalées des « spécialistes »"
+    },
+    {
+      "id": "cas",
+      "title": "Cas cliniques"
+    }
+  ],
+  "cards": [
+    {
+      "id": "ceph.gen.deux-types",
+      "type": "qcm",
+      "section": "gen",
+      "tags": [],
+      "question": "En pratique, on distingue deux types de céphalées :",
+      "options": [
+        "Les céphalées symptomatiques (secondaires), de mauvais pronostic vital ou fonctionnel",
+        "Les céphalées primitives, sans substratum lésionnel à l'exploration radiologique",
+        "Les céphalées primitives sont récurrentes et surviennent par crises",
+        "Les céphalées primitives ont toujours une lésion visible au scanner"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Secondaires** (symptomatiques, pronostic vital ou fonctionnel) vs **primitives** (sans lésion radiologique, **récurrentes**, par **crises**).",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "ceph.gen.interrogatoire",
+      "type": "qcm",
+      "section": "gen",
+      "tags": [],
+      "question": "L'interrogatoire d'un patient céphalalgique précise :",
+      "options": [
+        "Le mode d'installation et l'ancienneté de la céphalée",
+        "Le siège, le type et l'intensité (échelle de 0 à 10)",
+        "Les facteurs déclenchants et améliorants",
+        "Les médicaments pris par le patient",
+        "Uniquement l'intensité, le reste relevant de l'imagerie"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Interrogatoire : âge, antécédents, **terrain**, **médicaments**, antécédents familiaux, puis **installation, ancienneté, siège, type, intensité, évolution, facteurs déclenchants/améliorants, signes d'accompagnement**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "ceph.gen.accompagnement",
+      "type": "qcm",
+      "section": "gen",
+      "tags": [],
+      "question": "Signes d'accompagnement à rechercher à l'interrogatoire :",
+      "options": [
+        "Nausées ou vomissements",
+        "Gêne à la lumière ou aux bruits",
+        "Larmoiement, rougeur de l'œil, gonflement de la paupière",
+        "Aggravation par l'exercice physique de routine (montée des escaliers)"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Signes d'accompagnement : **nausées/vomissements**, **photo/phonophobie**, **signes dysautonomiques**, aggravation à l'**effort de routine**, retentissement, réponse aux traitements.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "ceph.gen.examen-neuro",
+      "type": "qcm",
+      "section": "gen",
+      "tags": [],
+      "question": "L'examen neurologique d'un céphalalgique comprend :",
+      "options": [
+        "L'appréciation du niveau de conscience et de l'orientation",
+        "La recherche d'un syndrome méningé",
+        "L'étude des nerfs crâniens, des ROT, des réflexes cornéens et la recherche d'un Babinski",
+        "Le fond d'œil à la recherche d'un œdème papillaire",
+        "Il peut se limiter à la palpation des sinus"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Examen **complet** : conscience, orientation, langage, **syndrome méningé**, motricité, équilibre, sensibilité (face), **nerfs crâniens**, ROT, cornéens, **Babinski**, **fond d'œil** (œdème papillaire = HTIC).",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "ceph.gen.examen-general",
+      "type": "qcm",
+      "section": "gen",
+      "tags": [],
+      "question": "Sur le plan général, l'examen d'un céphalalgique comprend :",
+      "options": [
+        "La prise de la température, de la tension artérielle et du pouls",
+        "La palpation des globes oculaires",
+        "La palpation des sinus",
+        "La palpation des artères temporales"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Examen général : **T°, TA, pouls**, palpation des **globes oculaires**, des **sinus** et des **artères temporales**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "ceph.gen.fo-cloze",
+      "type": "cloze",
+      "section": "gen",
+      "tags": [],
+      "text": "Le fond d'œil recherche des signes d'hypertension intracrânienne, notamment un {{c1::œdème papillaire}}.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "ceph.alarme.anamnestiques",
+      "type": "qcm",
+      "section": "alarme",
+      "tags": [],
+      "question": "Signes d'alarme anamnestiques devant une céphalée :",
+      "options": [
+        "Installation brutale d'une céphalée sévère",
+        "Aggravation progressive d'une céphalée permanente",
+        "Somnolence, obnubilation, pertes de mémoire",
+        "Altération de l'état général, amaigrissement, troubles visuels progressifs",
+        "Crises stéréotypées identiques depuis 10 ans avec examen normal"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Alarme : début **brutal sévère**, **aggravation progressive** d'une céphalée permanente, **somnolence/obnubilation**, **AEG**, **troubles visuels progressifs**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "ceph.alarme.examen",
+      "type": "qcm",
+      "section": "alarme",
+      "tags": [],
+      "question": "Signes d'alarme à l'examen clinique :",
+      "options": [
+        "Fièvre",
+        "Raideur de la nuque",
+        "Œdème papillaire",
+        "Asymétrie pupillaire",
+        "Artère temporale dure et douloureuse"
+      ],
+      "answers": [0, 1, 2, 3, 4],
+      "explanation": "Alarme à l'examen : **fièvre**, **raideur de nuque**, **signes focaux**, asymétrie des ROT, **Babinski**, **œdème papillaire**, **asymétrie pupillaire**, **artère temporale dure et douloureuse**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "ceph.alarme.examens-comp",
+      "type": "qcm",
+      "section": "alarme",
+      "tags": [],
+      "question": "Quand demander des examens complémentaires devant une céphalée ?",
+      "options": [
+        "Devant une céphalée de novo",
+        "Devant une céphalée qui change de caractères chez un céphalalgique connu",
+        "Devant des signes d'alarme",
+        "Systématiquement devant toute migraine typique connue et inchangée"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Examens complémentaires : céphalée **de novo**, céphalée qui **change de caractères**, **signes d'alarme**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "ceph.nouvelle.trois-situations",
+      "type": "qcm",
+      "section": "nouvelle",
+      "tags": [],
+      "question": "Trois situations orientent le diagnostic selon le mode évolutif :",
+      "options": [
+        "Céphalée de novo : toujours rechercher une céphalée symptomatique",
+        "Céphalée récurrente : le plus souvent primaire",
+        "Céphalée chronique quotidienne",
+        "Céphalée récurrente : toujours symptomatique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**De novo** → rechercher une cause **symptomatique** ; **récurrente** (épisodes identiques) → le plus souvent **primaire** ; **chronique quotidienne**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "ceph.nouvelle.novo-cloze",
+      "type": "cloze",
+      "section": "nouvelle",
+      "tags": [],
+      "text": "Toute céphalée nouvelle doit être considérée, jusqu'à preuve du contraire, comme {{c1::symptomatique}} ; son {{c2::mode de début}} est un des principaux éléments d'orientation.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "ceph.nouvelle.brutale",
+      "type": "qcm",
+      "section": "nouvelle",
+      "tags": [],
+      "question": "Céphalée brutale « en coup de poignard » :",
+      "options": [
+        "Il faut éliminer en priorité une hémorragie méningée",
+        "Elle impose une admission en urgence en milieu spécialisé",
+        "Une thrombose veineuse cérébrale peut se révéler ainsi",
+        "Une dissection artérielle fait partie des causes",
+        "Elle évoque d'abord une céphalée de tension"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Coup de poignard : **hémorragie méningée** en priorité (urgence) ; autres menaces vitales : **thrombose veineuse cérébrale**, **dissection artérielle**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "ceph.nouvelle.hsa-diag",
+      "type": "qcm",
+      "section": "nouvelle",
+      "tags": [],
+      "question": "Confirmation d'une hémorragie méningée :",
+      "options": [
+        "Hyperdensité des espaces sous-arachnoïdiens au scanner sans injection",
+        "Si le scanner est normal, présence de chromoprotéines dans le LCS",
+        "L'angioscanner, l'angio-IRM ou l'artériographie recherchent un anévrisme intracrânien",
+        "Un scanner normal élimine définitivement le diagnostic"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Scanner **sans injection** (hyperdensité sous-arachnoïdienne) ; s'il est normal → **PL** (chromoprotéines) ; puis recherche d'un **anévrisme** (angioscanner, angio-IRM, artériographie).",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "ceph.nouvelle.tvc-cloze",
+      "type": "cloze",
+      "section": "nouvelle",
+      "tags": [],
+      "text": "Une thrombose veineuse cérébrale peut se révéler par une céphalée brutale isolée ; le diagnostic est fait par l'{{c1::IRM}}.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "ceph.nouvelle.meningite",
+      "type": "qcm",
+      "section": "nouvelle",
+      "tags": [],
+      "question": "Céphalée progressive depuis quelques heures avec fièvre et discret syndrome méningé :",
+      "options": [
+        "Elle évoque une méningite",
+        "C'est une urgence diagnostique et thérapeutique",
+        "Elle nécessite une ponction lombaire en urgence",
+        "Elle évoque une céphalée de tension épisodique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Hyperthermie + syndrome méningé discret → **méningite** : **urgence**, **PL en urgence**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "ceph.nouvelle.htic",
+      "type": "qcm",
+      "section": "nouvelle",
+      "tags": [],
+      "question": "Céphalée évocatrice d'hypertension intracrânienne :",
+      "options": [
+        "Diffuse et permanente",
+        "Exacerbée par le moindre effort et la position allongée",
+        "S'aggravant progressivement au fil des jours",
+        "Un fond d'œil normal n'exclut pas le diagnostic",
+        "Un fond d'œil normal élimine le diagnostic"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "HTIC : céphalée **diffuse, permanente**, aggravée par **l'effort et le décubitus**, **progressive** ; le FO peut être **normal** ; le scanner recherche une masse (tumeur, hématome sous-dural chronique, abcès, hydrocéphalie).",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "ceph.nouvelle.htic-causes",
+      "type": "qcm",
+      "section": "nouvelle",
+      "tags": [],
+      "question": "Le scanner, devant une HTIC, peut mettre en évidence :",
+      "options": [
+        "Un processus expansif tumoral",
+        "Un hématome sous-dural chronique",
+        "Un abcès",
+        "Une hydrocéphalie subaiguë"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Volume expansif **tumoral ou non** : **hématome sous-dural chronique** (traumatisme passé inaperçu), **abcès**, **hydrocéphalie subaiguë**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "ceph.nouvelle.autres-causes",
+      "type": "qcm",
+      "section": "nouvelle",
+      "tags": [],
+      "question": "Autres causes de céphalée nouvelle citées dans le cours :",
+      "options": [
+        "Origine médicamenteuse (dérivés nitrés, vasodilatateurs)",
+        "Poussée hypertensive brutale et sévère (pression diastolique augmentée de plus de 25 %)",
+        "Méningite subaiguë ou décapitée d'évolution torpide",
+        "Hypertension artérielle chronique légère ou modérée"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Causes : **médicaments** (nitrés, vasodilatateurs), **poussée hypertensive sévère** (> 25 % de la diastolique), méningites **subaiguës/décapitées**. L'**HTA chronique légère ou modérée ne donne pas de céphalées**.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "ceph.nouvelle.horton",
+      "type": "qcm",
+      "section": "nouvelle",
+      "tags": [],
+      "question": "Maladie de Horton chez le sujet âgé :",
+      "options": [
+        "Céphalée temporale permanente, uni- ou bilatérale",
+        "Signes locaux d'artérite temporale et altération de l'état général",
+        "VS très accélérée",
+        "Le diagnostic est fait par la biopsie de l'artère temporale",
+        "Le diagnostic repose sur l'IRM cérébrale"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Sujet âgé : toujours penser à **Horton** — céphalée **temporale** permanente, artère temporale anormale, **AEG**, **VS très accélérée** ; diagnostic par **biopsie de l'artère temporale**.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "ceph.nouvelle.horton-cloze",
+      "type": "cloze",
+      "section": "nouvelle",
+      "tags": [],
+      "text": "Chez le sujet âgé, une céphalée temporale permanente doit faire rechercher une maladie de {{c1::Horton}}, dont le diagnostic est fait par la {{c2::biopsie de l'artère temporale}}.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "ceph.migraine.orientation-recurrentes",
+      "type": "qcm",
+      "section": "migraine",
+      "tags": [],
+      "question": "Orientation devant une céphalée récurrente — associations justes :",
+      "options": [
+        "Douleur avec nausées/vomissements et phono-photophobie : migraine",
+        "Douleur sans signes d'accompagnement : céphalée de tension épisodique",
+        "Douleurs très brèves dans le territoire d'un nerf sensitif : névralgie",
+        "Douleurs avec signes dysautonomiques : algie vasculaire de la face",
+        "Douleurs avec larmoiement et rhinorrhée : céphalée de tension"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Récurrentes : **migraine** (nausées, photo-phonophobie), **tension** (aucun signe associé), **névralgie** (très brève, territoire nerveux), **AVF/hémicrânie paroxystique** (signes **dysautonomiques**).",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "ceph.migraine.epidemio",
+      "type": "qcm",
+      "section": "migraine",
+      "tags": [],
+      "question": "Épidémiologie de la migraine :",
+      "options": [
+        "Elle touche environ 12 % de la population générale",
+        "Sex-ratio : 3 femmes pour 1 homme",
+        "À 40 ans, 1 femme sur 4 est migraineuse",
+        "Le diagnostic est exclusivement clinique",
+        "Le diagnostic repose sur l'IRM"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Migraine : **12 %**, **3 F / 1 H**, **1 femme sur 4 à 40 ans** ; diagnostic **exclusivement clinique** (critères IHS).",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "ceph.migraine.critere-crises",
+      "type": "qcm",
+      "section": "migraine",
+      "tags": [],
+      "question": "Critères IHS de la migraine sans aura — propositions justes :",
+      "options": [
+        "Au moins 5 crises",
+        "Crises durant de 4 à 72 h sans traitement",
+        "Au moins 2 caractéristiques parmi : unilatérale, pulsatile, modérée ou sévère, aggravée par l'activité physique",
+        "Au moins un signe parmi : nausées/vomissements ou photophobie et phonophobie",
+        "Au moins 2 crises durant moins d'une heure"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "IHS : **≥ 5 crises**, **4–72 h**, **≥ 2** caractères (unilatérale, pulsatile, modérée/sévère, aggravée par l'effort) et **≥ 1** signe (nausées/vomissements ou photo + phonophobie), sans cause organique.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "ceph.migraine.duree-cloze",
+      "type": "cloze",
+      "section": "migraine",
+      "tags": [],
+      "text": "Selon l'IHS, une crise de migraine sans aura dure de {{c1::4}} à {{c2::72}} heures sans traitement ; il faut au moins {{c3::5}} crises.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "ceph.migraine.caracteres-c",
+      "type": "qcm",
+      "section": "migraine",
+      "tags": [],
+      "question": "Parmi les caractéristiques de la céphalée retenues par le critère C de la migraine, on trouve :",
+      "options": [
+        "Unilatérale",
+        "Pulsatile",
+        "Intensité modérée ou sévère",
+        "Aggravée par la montée ou la descente des escaliers",
+        "Améliorée par l'activité physique"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Critère C : **unilatérale, pulsatile, modérée ou sévère, aggravée par l'activité physique de routine**.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "ceph.migraine.aura",
+      "type": "qcm",
+      "section": "migraine",
+      "tags": [],
+      "question": "L'aura migraineuse :",
+      "options": [
+        "Précède environ 20 % des crises de migraine",
+        "Est le plus souvent visuelle",
+        "Dure 10 à 20 minutes",
+        "Le scotome scintillant a des bords en ligne brisée qui s'élargit et se déplace",
+        "La céphalée survient avant le trouble visuel"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Aura (**20 %** des crises) : surtout **visuelle**, **10–20 min**, **scotome scintillant** en ligne brisée ; la céphalée **suit** l'aura quand le trouble s'estompe.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "ceph.migraine.auras-autres",
+      "type": "qcm",
+      "section": "migraine",
+      "tags": [],
+      "question": "Autres types d'auras possibles :",
+      "options": [
+        "Hémianopsie, flou visuel, phosphènes",
+        "Paresthésies unilatérales prédominant à la main et à l'hémilèvre",
+        "Troubles du langage",
+        "Hémiplégie définitive"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Autres auras : **visuelles** (hémianopsie, flou, phosphènes, déformations), **sensitives** (main et hémilèvre), **langage**.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "ceph.migraine.scotome-cloze",
+      "type": "cloze",
+      "section": "migraine",
+      "tags": [],
+      "text": "L'aura visuelle typique est un {{c1::scotome scintillant}} dont les bords dessinent une ligne brisée ; elle dure {{c2::10 à 20}} minutes.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "ceph.migraine.formes-graves",
+      "type": "qcm",
+      "section": "migraine",
+      "tags": [],
+      "question": "Formes graves exceptionnelles de migraine :",
+      "options": [
+        "Migraine hémiplégique",
+        "Migraine ophtalmoplégique",
+        "État de mal migraineux (au-delà de 72 h)",
+        "Migraine compliquée pouvant laisser des séquelles",
+        "Migraine sans aura de 6 heures typique"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Formes graves : signes bilatéraux + troubles de conscience, **hémiplégique**, **ophtalmoplégique**, **état de mal** (> 72 h), **compliquée** (séquelles) — toujours des examens complémentaires.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "ceph.migraine.traitement-crise",
+      "type": "qcm",
+      "section": "migraine",
+      "tags": [],
+      "question": "Traitement de la crise de migraine :",
+      "options": [
+        "Antalgiques usuels en première intention",
+        "Anti-inflammatoires après échec des antalgiques",
+        "Traitements spécifiques : dérivés de l'ergotamine et triptans",
+        "Bêtabloquants en traitement de crise"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Crise : **antalgiques** → **AINS** → traitements **spécifiques** (**ergotamine**, **triptans**). Les bêtabloquants sont un traitement **de fond**.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "ceph.migraine.traitement-fond",
+      "type": "qcm",
+      "section": "migraine",
+      "tags": [],
+      "question": "Traitements de fond de la migraine (crises fréquentes) :",
+      "options": [
+        "Bêtabloquants (propranolol, métoprolol)",
+        "Anti-sérotoninergiques (pizotifène, oxétorone)",
+        "Antiépileptiques (acide valproïque, topiramate)",
+        "Amitriptyline",
+        "Sumatriptan injectable"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Fond : **bêtabloquants**, **anti-sérotoninergiques**, **antiépileptiques** (valproate, topiramate), **amitriptyline**.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "ceph.tension.caracteres",
+      "type": "qcm",
+      "section": "tension",
+      "tags": [],
+      "question": "Céphalée de tension épisodique — caractères :",
+      "options": [
+        "Diffuse, en casque, ou occipitale et cervicale haute",
+        "Toujours bilatérale",
+        "À type de pression ou de serrement",
+        "Intensité jamais sévère",
+        "Pulsatile et unilatérale"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Tension : **bilatérale**, **en casque**, **pression/serrement**, intensité **jamais sévère**, parfois dysesthésies du cuir chevelu.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "ceph.tension.signes-associes",
+      "type": "qcm",
+      "section": "tension",
+      "tags": [],
+      "question": "Dans la céphalée de tension épisodique :",
+      "options": [
+        "La douleur n'est pas aggravée par l'activité physique",
+        "Elle ne s'accompagne ni de nausée ni de vomissement",
+        "Il n'y a pas de photophobie",
+        "Une gêne au bruit est possible",
+        "Les vomissements sont constants"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Pas d'aggravation à l'effort (parfois améliorée), **ni nausée, ni vomissement, ni photophobie** ; **phonophobie possible**.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "ceph.tension.duree-cloze",
+      "type": "cloze",
+      "section": "tension",
+      "tags": [],
+      "text": "La céphalée de tension épisodique dure de {{c1::30 minutes}} à {{c2::7 jours}}, par définition moins de {{c3::15}} jours par mois.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "ceph.tension.facteurs",
+      "type": "qcm",
+      "section": "tension",
+      "tags": [],
+      "question": "Céphalée de tension — propositions justes :",
+      "options": [
+        "Facteurs déclenchants : stress, éléments dépressifs, facteurs mécaniques",
+        "Exacerbations rythmées par les conflits affectifs ou professionnels",
+        "L'examen neurologique et général doit être rigoureusement normal",
+        "Un scanner doit être pratiqué au moindre doute",
+        "Ce diagnostic peut être posé largement sans surveillance"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Facteurs : **stress, dépression, mécaniques** ; diagnostic **non abusif** : examen **strictement normal**, scanner **au moindre doute**, surveillance étroite.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "ceph.tension.traitement",
+      "type": "qcm",
+      "section": "tension",
+      "tags": [],
+      "question": "La céphalée de tension répond bien :",
+      "options": [
+        "Aux anxiolytiques",
+        "Aux antidépresseurs tricycliques",
+        "À la relaxation et au biofeedback",
+        "À l'indométacine de façon spécifique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Tension : **anxiolytiques**, **tricycliques**, **relaxation**, **biofeedback**.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "ceph.dysauto.avf",
+      "type": "qcm",
+      "section": "dysauto",
+      "tags": [],
+      "question": "Algie vasculaire de la face :",
+      "options": [
+        "Touche avec prédilection l'homme jeune",
+        "Douleur unilatérale, autour de l'œil, d'intensité insupportable",
+        "Signes dysautonomiques homolatéraux : larmoiement, rougeur conjonctivale, gonflement palpébral",
+        "Plusieurs crises par jour (2 à 3), de moins d'une heure, souvent à heure fixe",
+        "Touche surtout la femme âgée"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "AVF : **homme jeune**, douleur **péri-orbitaire unilatérale insupportable**, **signes dysautonomiques homolatéraux**, **2–3 crises/j < 1 h**, **à heure fixe**.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "ceph.dysauto.avf-traitement",
+      "type": "qcm",
+      "section": "dysauto",
+      "tags": [],
+      "question": "Traitement de l'algie vasculaire de la face :",
+      "options": [
+        "Crise : sumatriptan injectable",
+        "Crise : inhalation d'oxygène",
+        "Fond de première intention : vérapamil",
+        "Fond de première intention : indométacine"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Crise : **sumatriptan injectable** + **oxygène** ; fond : **vérapamil**.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "ceph.dysauto.avf-cloze",
+      "type": "cloze",
+      "section": "dysauto",
+      "tags": [],
+      "text": "Dans l'algie vasculaire de la face, les formes {{c1::épisodiques}} sont les plus fréquentes ; les formes chroniques ({{c2::20}} % des cas) n'ont pas de rémission. Le traitement de fond de première intention est le {{c3::vérapamil}}.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "ceph.dysauto.hpc",
+      "type": "qcm",
+      "section": "dysauto",
+      "tags": [],
+      "question": "Hémicrânie paroxystique chronique :",
+      "options": [
+        "Ressemble beaucoup à l'algie vasculaire de la face",
+        "Crises plus courtes et plus nombreuses (souvent plus de 5 par jour)",
+        "Réponse remarquable à l'indométacine, critère diagnostique IHS",
+        "Résistance au sumatriptan",
+        "Signes dysautonomiques absents"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "HPC : comme l'AVF mais crises **plus courtes et plus nombreuses** (> 5/j), mêmes signes dysautonomiques ; **réponse à l'indométacine** (critère IHS), **résistance au sumatriptan**.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "ceph.dysauto.hpc-cloze",
+      "type": "cloze",
+      "section": "dysauto",
+      "tags": [],
+      "text": "Le caractère distinctif majeur de l'hémicrânie paroxystique chronique est la réponse remarquable à l'{{c1::indométacine}}.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "ceph.trijumeau.douleur",
+      "type": "qcm",
+      "section": "trijumeau",
+      "tags": [],
+      "question": "Névralgie du trijumeau (maladie de Trousseau) :",
+      "options": [
+        "Douleur paroxystique, brève, atroce, à type de décharge électrique",
+        "Survient le plus souvent chez la personne âgée, à prédominance masculine",
+        "Siège le plus souvent dans V2 et/ou V3",
+        "Débute habituellement par l'atteinte d'une seule branche",
+        "Siège le plus souvent dans le territoire de V1"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Trijumeau : douleur **fulgurante en décharge électrique**, **sujet âgé**, **homme**, surtout **V2/V3** (V1 rare), débute par **une seule branche**.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "ceph.trijumeau.gachette",
+      "type": "qcm",
+      "section": "trijumeau",
+      "tags": [],
+      "question": "Dans la névralgie du trijumeau :",
+      "options": [
+        "La crise dure de quelques secondes à moins de 2 minutes",
+        "Les accès sont déclenchés par une zone gâchette dans le territoire douloureux",
+        "La mastication, un frôlement de la peau, un courant d'air peuvent déclencher la douleur",
+        "Une brève phase d'inhibition suit la crise, permettant de s'alimenter",
+        "La crise dure typiquement 4 à 72 heures"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Crise **< 2 min**, **zone gâchette**, déclenchée par mastication, frôlement, courant d'air ; suivie d'une **période réfractaire** permettant de manger.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "ceph.trijumeau.gachette-cloze",
+      "type": "cloze",
+      "section": "trijumeau",
+      "tags": [],
+      "text": "Les accès de névralgie du trijumeau sont déclenchés par une {{c1::zone gâchette}} et suivis d'une brève phase d'{{c2::inhibition}}.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "ceph.trijumeau.essentielle",
+      "type": "qcm",
+      "section": "trijumeau",
+      "tags": [],
+      "question": "Critères de la névralgie essentielle du trijumeau :",
+      "options": [
+        "Entre les paroxysmes, le patient est asymptomatique",
+        "Pas de déficit neurologique",
+        "Crises stéréotypées pour chaque individu",
+        "Souvent due à un conflit vasculo-nerveux avec l'artère cérébelleuse supérieure",
+        "Persistance d'un fond douloureux entre les crises"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Essentielle : **asymptomatique entre les crises**, **examen normal**, crises **stéréotypées** ; souvent **conflit vasculo-nerveux** (artère cérébelleuse supérieure).",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "ceph.trijumeau.symptomatique",
+      "type": "qcm",
+      "section": "trijumeau",
+      "tags": [],
+      "question": "Une névralgie trigéminale symptomatique est évoquée devant :",
+      "options": [
+        "Un fond douloureux persistant entre les crises",
+        "Des anomalies à l'examen clinique",
+        "Elle peut être due à une sclérose en plaques",
+        "Elle peut être due à une tumeur de l'angle ponto-cérébelleux",
+        "Un examen neurologique strictement normal sans douleur intercritique"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Symptomatique : **fond douloureux intercritique** ou **anomalies d'examen** ; causes : **SEP**, infarctus du tronc, **tumeur de l'angle ponto-cérébelleux**, Sharp, Gougerot.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "ceph.trijumeau.traitement",
+      "type": "qcm",
+      "section": "trijumeau",
+      "tags": [],
+      "question": "La névralgie du trijumeau répond habituellement bien :",
+      "options": ["Aux antiépileptiques", "Aux triptans", "À l'oxygène", "Aux anxiolytiques seuls"],
+      "answers": [0],
+      "explanation": "La névralgie du trijumeau répond bien aux **antiépileptiques**.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "ceph.ccq.definition",
+      "type": "qcm",
+      "section": "ccq",
+      "tags": [],
+      "question": "Céphalées chroniques quotidiennes (CCQ) :",
+      "options": [
+        "Au moins 4 h par jour",
+        "Plus de 15 jours par mois",
+        "Depuis au moins 3 mois",
+        "Touchent 3 à 5 % de la population générale",
+        "Depuis au moins 1 semaine"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "CCQ : **≥ 4 h/j**, **> 15 j/mois**, **≥ 3 mois** ; **3–5 %** de la population.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "ceph.ccq.definition-cloze",
+      "type": "cloze",
+      "section": "ccq",
+      "tags": [],
+      "text": "On parle de CCQ lorsque le patient souffre au moins {{c1::4 h}} par jour, plus de {{c2::15}} jours par mois depuis au minimum {{c3::3 mois}}.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "ceph.ccq.varietes",
+      "type": "qcm",
+      "section": "ccq",
+      "tags": [],
+      "question": "CCQ — propositions justes :",
+      "options": [
+        "Deux variétés : céphalée de tension chronique et migraine transformée",
+        "Plus des trois quarts surviennent chez des migraineux (70 à 90 %)",
+        "L'abus d'antalgiques et/ou d'antimigraineux est un facteur de transformation",
+        "Une comorbidité psychiatrique est un facteur de transformation",
+        "Elles surviennent surtout chez des sujets sans antécédent de céphalée"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "CCQ : **tension chronique** et **migraine transformée** ; 70–90 % de migraineux ; facteurs : **abus médicamenteux** et **comorbidité psychiatrique**.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "ceph.ccq.abus",
+      "type": "qcm",
+      "section": "ccq",
+      "tags": [],
+      "question": "Céphalée par abus médicamenteux :",
+      "options": [
+        "Tous les antalgiques sont concernés, y compris caféine, paracétamol, aspirine et codéine",
+        "Les antimigraineux spécifiques sont aussi concernés",
+        "La prise en charge implique un sevrage brutal et total",
+        "Un traitement préventif par antidépresseurs tricycliques et un soutien psychologique sont associés",
+        "Le sevrage doit être très progressif sur plusieurs mois"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Abus : **tous les antalgiques** (et antimigraineux) ; traitement : **sevrage brutal et total**, **tricycliques**, **soutien psychologique**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "ceph.ccq.circonstancielles",
+      "type": "qcm",
+      "section": "ccq",
+      "tags": [],
+      "question": "Céphalées circonstancielles citées dans le cours :",
+      "options": [
+        "Céphalée bénigne à l'effort",
+        "Céphalée du coït",
+        "Céphalée du bandeau et céphalée liée au froid",
+        "Céphalée à la toux"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Circonstancielles : **effort**, **coït**, **bandeau**, **froid**, **toux** — éliminer d'abord les autres causes lors des premiers accès.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "ceph.ccq.coit-cloze",
+      "type": "cloze",
+      "section": "ccq",
+      "tags": [],
+      "text": "Une céphalée du coït doit faire éliminer une {{c1::hémorragie méningée}}.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "ceph.specialistes.orl",
+      "type": "qcm",
+      "section": "specialistes",
+      "tags": [],
+      "question": "Céphalées et sinus :",
+      "options": [
+        "Une sinusite aiguë peut entraîner des douleurs locales",
+        "La région du sinus infecté est sensible à la palpation",
+        "La sinusite chronique ne déclenche pas de céphalées, sauf lors d'une poussée aiguë",
+        "La sinusite chronique est une cause fréquente de céphalée permanente"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Sinusite **aiguë** : douleur locale, sinus sensible ; sinusite **chronique** : pas de céphalée sauf **poussée aiguë**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "ceph.specialistes.ophtalmo",
+      "type": "qcm",
+      "section": "specialistes",
+      "tags": [],
+      "question": "Céphalées d'origine ophtalmologique :",
+      "options": [
+        "Le glaucome aigu entraîne une douleur oculaire avec un globe dur et très sensible",
+        "Le glaucome chronique ne donne pas de douleur oculaire",
+        "Les troubles de la réfraction donnent des céphalées légères frontales, absentes au réveil",
+        "Les céphalées des troubles de l'accommodation sont améliorées en fermant un œil",
+        "Les céphalées des troubles de la réfraction sont maximales au réveil"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Glaucome aigu** (globe dur, douloureux) ; glaucome **chronique** indolore ; **réfraction** : céphalée frontale légère, **absente au réveil**, aggravée par les tâches visuelles ; **accommodation** : améliorée en **fermant un œil**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "ceph.specialistes.atm-dents",
+      "type": "qcm",
+      "section": "specialistes",
+      "tags": [],
+      "question": "Causes dentaires et articulation temporo-mandibulaire :",
+      "options": [
+        "Les affections dentaires donnent habituellement des douleurs faciales, rarement des céphalées",
+        "Le dysfonctionnement de l'ATM donne une douleur de la mâchoire au mouvement ou au serrement des dents",
+        "Il s'accompagne de craquements et d'une diminution d'amplitude des mouvements de la mâchoire",
+        "Les affections dentaires sont la première cause de céphalée chronique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Dents : douleurs **faciales**, rarement céphalées. **ATM** : douleur de mâchoire au **mouvement/serrement**, **craquements**, amplitude **diminuée**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "ceph.cas.cas-hsa",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Une femme de 42 ans ressent brutalement, lors d'un effort, une céphalée sévère en coup de poignard. L'examen trouve une raideur de nuque. Quelles propositions sont justes ?",
+      "options": [
+        "Il faut éliminer en priorité une hémorragie méningée",
+        "Le premier examen est un scanner cérébral sans injection",
+        "Si le scanner est normal, une ponction lombaire recherche des chromoprotéines",
+        "Un anévrisme intracrânien sera recherché par angioscanner ou angio-IRM",
+        "Il s'agit probablement d'une première crise de migraine, un antalgique suffit"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Céphalée **brutale** + syndrome méningé → **hémorragie méningée** jusqu'à preuve du contraire : **scanner sans injection**, PL si normal, recherche d'**anévrisme**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "ceph.cas.cas-horton",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un homme de 75 ans se plaint depuis 3 semaines d'une céphalée temporale droite permanente, avec amaigrissement et fatigue. L'artère temporale droite est indurée et douloureuse. Quelles propositions sont justes ?",
+      "options": [
+        "Il faut évoquer une maladie de Horton",
+        "On s'attend à une VS très accélérée",
+        "Le diagnostic sera fait par la biopsie de l'artère temporale",
+        "L'artère temporale dure et douloureuse est un signe d'alarme",
+        "Il s'agit d'une céphalée de tension du sujet âgé"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Sujet âgé, céphalée **temporale**, **AEG**, artère temporale **indurée** → **Horton** : **VS**, **biopsie de l'artère temporale**.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "ceph.cas.cas-migraine",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Une étudiante de 22 ans présente depuis 3 ans des crises de céphalée hémicrânienne pulsatile durant environ 12 h, aggravées par la montée des escaliers, avec nausées et besoin de rester dans le noir. L'examen est normal. Quelles propositions sont justes ?",
+      "options": [
+        "Le diagnostic évoqué est une migraine sans aura",
+        "Le diagnostic est exclusivement clinique",
+        "Une imagerie systématique n'est pas nécessaire en l'absence de signe d'alarme",
+        "En cas d'échec des antalgiques, on peut utiliser AINS puis triptans",
+        "Il s'agit d'une algie vasculaire de la face"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Crises **4–72 h**, **unilatérales, pulsatiles, aggravées par l'effort**, **nausées, photophobie**, examen normal → **migraine sans aura** (diagnostic clinique).",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "ceph.cas.cas-avf",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un homme de 30 ans est réveillé chaque nuit vers 2 h par une douleur atroce autour de l'œil gauche, durant 45 min, avec larmoiement, œil rouge et paupière gonflée à gauche. Cela dure depuis 3 semaines. Quelles propositions sont justes ?",
+      "options": [
+        "Le diagnostic évoqué est une algie vasculaire de la face",
+        "La crise peut être traitée par sumatriptan injectable",
+        "L'inhalation d'oxygène est efficace sur la crise",
+        "Le vérapamil est le traitement de fond de première intention",
+        "Le traitement de fond de choix est l'indométacine"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Homme jeune, douleur **péri-orbitaire** unilatérale **< 1 h à heure fixe**, **signes dysautonomiques homolatéraux** → **AVF** : sumatriptan SC + O₂ ; fond : **vérapamil**.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "ceph.cas.cas-trijumeau",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Une femme de 68 ans décrit des décharges électriques de quelques secondes dans la joue et la lèvre supérieure droites, déclenchées en se brossant les dents. Entre les crises elle n'a aucune douleur et l'examen neurologique est normal. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une névralgie du trijumeau",
+        "Le territoire atteint correspond à V2",
+        "Le profil est celui d'une névralgie essentielle",
+        "Un traitement antiépileptique est habituellement efficace",
+        "Un fond douloureux permanent serait attendu dans la forme essentielle"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Décharges **brèves** en **V2**, **zone gâchette** (brossage), **asymptomatique entre les crises**, examen normal → **névralgie essentielle du trijumeau** ; **antiépileptiques**.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "ceph.cas.cas-ccq",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Une migraineuse de 38 ans a mal à la tête presque tous les jours depuis 6 mois et prend du paracétamol codéiné quasi quotidiennement « dès la moindre alerte ». Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit de céphalées chroniques quotidiennes",
+        "L'abus médicamenteux est un facteur de transformation",
+        "La prise en charge comporte un sevrage brutal et total",
+        "Un traitement préventif par antidépresseur tricyclique est indiqué",
+        "Il faut augmenter les doses d'antalgiques pour casser le cycle"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Céphalée **quasi quotidienne** > 3 mois chez une **migraineuse** avec **abus d'antalgiques** → **CCQ (migraine transformée)** : **sevrage brutal et total**, tricycliques, soutien psychologique.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "ceph.cas.cas-htic",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un homme de 55 ans présente depuis 10 jours une céphalée diffuse, permanente, exacerbée par le moindre effort et en position allongée, s'aggravant chaque jour. Il a chuté il y a 2 mois. Quelles propositions sont justes ?",
+      "options": [
+        "Le tableau évoque une hypertension intracrânienne",
+        "Un fond d'œil normal n'élimine pas le diagnostic",
+        "Un hématome sous-dural chronique est une cause possible",
+        "Un scanner cérébral est indiqué",
+        "Il s'agit d'une céphalée de tension, l'imagerie est inutile"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Céphalée **progressive, permanente**, aggravée en **décubitus** → **HTIC** ; chute ancienne → **hématome sous-dural chronique** ; **scanner**.",
+      "source": {
+        "page": 4
+      }
+    }
+  ]
+}

@@ -80,3 +80,16 @@ export const LungsIcon = (p: IconProps) => (
     <path d="M15.5 7C18 7 21 11 21 16c0 2-1 3-2.5 3S15 18 15 16V8.5" />
   </Base>
 );
+
+export const SearchIcon = (p: IconProps) => (
+  <Base {...p}>
+    <circle cx="11" cy="11" r="6.5" />
+    <path d="m16 16 4.5 4.5" />
+  </Base>
+);
+
+export const CloseIcon = (p: IconProps) => (
+  <Base {...p}>
+    <path d="M6 6l12 12M18 6 6 18" />
+  </Base>
+);

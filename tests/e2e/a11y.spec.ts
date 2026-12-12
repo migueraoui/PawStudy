@@ -5,6 +5,7 @@ import { onboard, waitForIntro } from './helpers';
 const SCREENS = [
   '',
   '#/decks',
+  '#/decks/m/neuro',
   '#/decks/neuro.examen',
   '#/decks/neuro.examen/browse',
   '#/stats',
@@ -16,7 +17,7 @@ for (const theme of ['Nuit Rubis', 'Douceur Pastel'] as const) {
   test(`no serious accessibility issues — ${theme}`, async ({ page }) => {
     await onboard(page, theme);
     const problems: string[] = [];
-    for (const hash of [...SCREENS, '#/study', '#/review?deck=neuro.examen']) {
+    for (const hash of [...SCREENS, '#/study', '#/study/neuro', '#/review?deck=neuro.examen']) {
       await page.goto(`./${hash}`);
       if (hash.startsWith('#/review')) await waitForIntro(page);
       await page.waitForLoadState('networkidle');

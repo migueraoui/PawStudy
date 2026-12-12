@@ -1,5 +1,6 @@
 import { useId } from 'react';
 import { Link } from 'react-router';
+import { applyUpdate, usePwaState } from '../../app/pwaUpdate';
 import { useSettings } from '../../app/settingsContext';
 import { LogoMark } from '../../brand/Logo';
 import { AccountCard } from '../account/AccountCard';
@@ -21,6 +22,7 @@ const TRANSITIONS: { id: TransitionsLevel; label: string; hint: string }[] = [
 
 export default function SettingsScreen() {
   const { settings, update } = useSettings();
+  const pwa = usePwaState();
   const retentionId = useId();
   const systemReduced = prefersReducedMotion();
 
@@ -202,10 +204,18 @@ export default function SettingsScreen() {
           <LogoMark size={48} />
           <div>
             <p className={styles.appName}>{t.app.name}</p>
-            <p className={styles.hint}>{fmt(t.app.version, { version: __APP_VERSION__ })}</p>
+            <p className={styles.hint}>
+              {fmt(t.app.version, { version: __APP_VERSION__ })} ·{' '}
+              {pwa.needRefresh ? t.pwa.settingsReady : t.pwa.settingsUpToDate}
+            </p>
             <p className={styles.credits}>{t.app.credits}</p>
           </div>
         </div>
+        {pwa.needRefresh && (
+          <Button variant="primary" onClick={applyUpdate}>
+            {t.pwa.reload}
+          </Button>
+        )}
         <Button variant="ghost" onClick={() => void update({ hasSeenWelcome: false })}>
           {t.settings.replayIntro}
         </Button>

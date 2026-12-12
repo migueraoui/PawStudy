@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { Link, useParams, useSearchParams } from 'react-router';
+import { useParams, useSearchParams } from 'react-router';
 import { deckItems, itemText } from '../../content/items';
 import { useDeck } from '../../content/useContent';
 import { t } from '../../i18n';
@@ -27,10 +27,7 @@ export default function BrowseScreen() {
   }, [deck, query, section]);
 
   return (
-    <Page title={t.browse.title}>
-      <Link to={`/decks/${deckId}`} className={styles.back}>
-        ← {deck?.title}
-      </Link>
+    <Page title={t.browse.title} back={{ to: `/decks/${deckId}`, label: deck?.title ?? '' }}>
       <div className={styles.filters}>
         <label className={styles.search}>
           <span className="visually-hidden">{t.browse.search}</span>

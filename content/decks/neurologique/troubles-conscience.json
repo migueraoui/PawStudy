@@ -1,0 +1,855 @@
+{
+  "schemaVersion": 1,
+  "id": "neuro.conscience",
+  "title": "Cours 13 · Troubles de la conscience",
+  "source": "Cours de sémiologie neurologique – Troubles de la conscience",
+  "sections": [
+    {
+      "id": "breves",
+      "title": "Pertes de conscience brèves"
+    },
+    {
+      "id": "epilepsie",
+      "title": "Épilepsie"
+    },
+    {
+      "id": "coma",
+      "title": "Coma : définitions"
+    },
+    {
+      "id": "vigilance",
+      "title": "Étude de la vigilance"
+    },
+    {
+      "id": "neuro",
+      "title": "Examen neurologique du coma"
+    },
+    {
+      "id": "tronc",
+      "title": "Réflexes du tronc et pupilles"
+    },
+    {
+      "id": "glasgow",
+      "title": "Score de Glasgow et stades"
+    },
+    {
+      "id": "urgence",
+      "title": "Mesures d'urgence et causes"
+    },
+    {
+      "id": "cas",
+      "title": "Cas cliniques"
+    }
+  ],
+  "cards": [
+    {
+      "id": "consc.breves.groupes",
+      "type": "qcm",
+      "section": "breves",
+      "tags": [],
+      "question": "Les troubles de la conscience sont divisés selon leur durée :",
+      "options": [
+        "Pertes de conscience brèves : lipothymies, syncopes, épilepsies",
+        "Pertes de conscience prolongées : comas",
+        "Le coma est une perte de conscience brève",
+        "La lipothymie est une perte de conscience prolongée"
+      ],
+      "answers": [0, 1],
+      "explanation": "**Brèves** : lipothymie, syncope, épilepsie ; **prolongées** : coma.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "consc.breves.physio",
+      "type": "qcm",
+      "section": "breves",
+      "tags": [],
+      "question": "Physiopathologie des pertes de conscience brèves :",
+      "options": [
+        "Anoxie cérébrale entraînant une paralysie neuronale",
+        "L'anoxie est secondaire à une insuffisance respiratoire ou circulatoire",
+        "Décharge neuronale hypersynchrone dans l'épilepsie",
+        "Lésion structurelle définitive du tronc cérébral"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Anoxie cérébrale** (insuffisance respiratoire ou circulatoire) ou **décharge neuronale hypersynchrone** (épilepsie).",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "consc.breves.syncope",
+      "type": "qcm",
+      "section": "breves",
+      "tags": [],
+      "question": "La syncope :",
+      "options": [
+        "Est une perte de conscience totale",
+        "Dure de 10 à 60 secondes",
+        "S'accompagne de pâleur, disparition du pouls et TA imprenable",
+        "La récupération de la conscience est immédiate",
+        "Est suivie d'une amnésie post-critique prolongée"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Syncope : perte **totale**, **10–60 s**, **pâleur**, **pouls absent**, TA imprenable, **récupération immédiate**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "consc.breves.syncope-causes",
+      "type": "qcm",
+      "section": "breves",
+      "tags": [],
+      "question": "Causes de syncope citées :",
+      "options": [
+        "BAV du 3e degré",
+        "Rétrécissement aortique (RAO)",
+        "Hypotension orthostatique",
+        "Causes idiopathiques ou iatrogènes"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Syncope : **BAV 3**, **RAO**, **hypotension orthostatique**, idiopathique, iatrogène.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "consc.breves.syncope-cloze",
+      "type": "cloze",
+      "section": "breves",
+      "tags": [],
+      "text": "La syncope est une perte de conscience totale de {{c1::10 à 60}} secondes avec récupération {{c2::immédiate}}.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "consc.breves.lipothymie",
+      "type": "qcm",
+      "section": "breves",
+      "tags": [],
+      "question": "La lipothymie :",
+      "options": [
+        "Est une perte incomplète de la conscience",
+        "Début progressif avec angoisse, sueurs froides, voile blanc devant les yeux",
+        "Le pouls est petit mais reste perceptible",
+        "Dure 2-3 minutes, sans amnésie post-critique",
+        "Le pouls est imprenable"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Lipothymie : perte **incomplète**, début **progressif**, **sueurs**, **voile blanc**, pouls **perceptible**, **2–3 min**, **pas d'amnésie** ; cause : **hypotension orthostatique**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "consc.breves.lipo-cloze",
+      "type": "cloze",
+      "section": "breves",
+      "tags": [],
+      "text": "La lipothymie est une perte {{c1::incomplète}} de la conscience, de cause principale l'{{c2::hypotension orthostatique}}.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "consc.epilepsie.absence",
+      "type": "qcm",
+      "section": "epilepsie",
+      "tags": [],
+      "question": "Le petit mal (absence) :",
+      "options": [
+        "Suspension brève de la conscience de 5 à 10 secondes",
+        "D'apparition soudaine, sans prodromes",
+        "Sans chute, ni trouble du tonus, ni troubles sphinctériens",
+        "Suivie d'une reprise immédiate de l'activité ; se voit chez l'enfant",
+        "S'accompagne d'une chute et de secousses cloniques"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Absence** : **5–10 s**, soudaine, **sans chute ni clonies ni troubles sphinctériens**, reprise immédiate, **enfant**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "consc.epilepsie.grand-mal",
+      "type": "qcm",
+      "section": "epilepsie",
+      "tags": [],
+      "question": "La crise grand mal :",
+      "options": [
+        "Survient à tout âge",
+        "Perte de connaissance brutale sans prodromes avec chute",
+        "Évolue en 4 phases : tonique, clonique, stertoreuse, résolutive",
+        "Est suivie d'une amnésie post-critique",
+        "Ne se voit que chez l'enfant"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Grand mal : **tout âge**, perte de connaissance **brutale**, **chute**, **4 phases**, **amnésie post-critique**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "consc.epilepsie.phases",
+      "type": "qcm",
+      "section": "epilepsie",
+      "tags": [],
+      "question": "Phases de la crise grand mal :",
+      "options": [
+        "Phase tonique : hypertonie généralisée, apnée, cyanose, morsure de langue (10-20 s)",
+        "Phase clonique : secousses musculaires violentes synchrones, perte d'urines (≈ 10 s)",
+        "Phase stertoreuse : respiration ample et bruyante (30 s à 2 min)",
+        "Phase résolutive : retour progressif de la conscience",
+        "La morsure de langue survient en phase résolutive"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Tonique** (hypertonie, apnée, cyanose, **morsure de langue**) → **clonique** (secousses, **perte d'urines**) → **stertoreuse** → **résolutive**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "consc.epilepsie.phases-cloze",
+      "type": "cloze",
+      "section": "epilepsie",
+      "tags": [],
+      "text": "La crise grand mal évolue en quatre phases : {{c1::tonique}}, {{c2::clonique}}, {{c3::stertoreuse}} et résolutive.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "consc.epilepsie.amnesie-cloze",
+      "type": "cloze",
+      "section": "epilepsie",
+      "tags": [],
+      "text": "Après une crise grand mal, le patient présente une {{c1::amnésie post-critique}} : il ne se rappelle rien.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "consc.coma.definition",
+      "type": "qcm",
+      "section": "coma",
+      "tags": [],
+      "question": "Le coma :",
+      "options": [
+        "Est un trouble de la conscience et de la vigilance",
+        "N'est pas ou que partiellement réversible sous l'influence des stimulations",
+        "Est le plus souvent dû à un dysfonctionnement du SRAA",
+        "Peut résulter d'une souffrance cérébrale diffuse, du tronc cérébral ou métabolique",
+        "Est toujours totalement réversible aux stimulations"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Coma : trouble de la **conscience et de la vigilance** **non (ou partiellement) réversible** ; dysfonctionnement du **SRAA** (lésion diffuse, tronc, métabolique).",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "consc.coma.conscience-vigilance",
+      "type": "qcm",
+      "section": "coma",
+      "tags": [],
+      "question": "Conscience et vigilance :",
+      "options": [
+        "La conscience est la connaissance de soi et de son environnement",
+        "La conscience est assimilée à la réponse verbale et dépend du cortex",
+        "La vigilance est l'état d'éveil, évaluée par l'ouverture des yeux",
+        "La vigilance dépend du système réticulé activateur ascendant du tronc cérébral",
+        "La vigilance dépend uniquement du cortex frontal"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Conscience** = cortex (réponse verbale) ; **vigilance** = éveil (ouverture des yeux), **SRAA** du tronc cérébral.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "consc.coma.sraa-cloze",
+      "type": "cloze",
+      "section": "coma",
+      "tags": [],
+      "text": "La vigilance dépend du {{c1::système réticulé activateur ascendant}} du tronc cérébral, qui active les hémisphères.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "consc.coma.profondeur",
+      "type": "qcm",
+      "section": "coma",
+      "tags": [],
+      "question": "Selon la profondeur du trouble de la vigilance :",
+      "options": [
+        "Obnubilation : réaction aux ordres complexes conservée, orientation normale",
+        "Stupeur : persiste la réponse aux ordres simples et aux stimulations nociceptives",
+        "Coma constitué : seule une réponse aux stimulations nociceptives, abolie dans les stades sévères",
+        "Stupeur : réponse aux ordres complexes avec orientation normale"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Obnubilation** (ordres complexes), **stupeur** (ordres simples, douleur), **coma constitué** (douleur seule, puis rien).",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "consc.vigilance.perceptivite",
+      "type": "qcm",
+      "section": "vigilance",
+      "tags": [],
+      "question": "L'étude de la perceptivité comprend :",
+      "options": [
+        "Une réponse verbale simple à une question simple (âge, nom)",
+        "L'exécution d'un ordre simple (tirer la langue, fermer les yeux)",
+        "La recherche d'un clignement palpébral à la menace",
+        "Le pincement du mamelon"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Perceptivité : **question simple**, **ordre simple**, **clignement à la menace**. Le pincement explore la **réactivité**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "consc.vigilance.reactivite",
+      "type": "qcm",
+      "section": "vigilance",
+      "tags": [],
+      "question": "L'étude de la réactivité comprend :",
+      "options": [
+        "La réaction d'orientation : yeux ouverts, rotation vers le bruit",
+        "La réaction d'éveil : yeux fermés, ouverture des yeux au bruit",
+        "La réactivité à la douleur : pincement du mamelon",
+        "Trois réactions croissantes à la douleur : mimique, éveil, réaction motrice"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Réactivité : **orientation**, **éveil**, **douleur** (pincement du mamelon : **mimique**, **éveil**, **réaction motrice**).",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "consc.neuro.examen",
+      "type": "qcm",
+      "section": "neuro",
+      "tags": [],
+      "question": "L'examen neurologique du comateux recherche :",
+      "options": [
+        "Une hémiplégie (motricité)",
+        "Une hyper- ou hypotonie (tonus)",
+        "Des troubles végétatifs respiratoires, circulatoires et de la thermorégulation",
+        "Une dysmétrie à l'épreuve doigt-nez"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Coma : **motricité** (hémiplégie), **tonus**, **troubles végétatifs** (respiration, circulation, thermorégulation).",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "consc.neuro.reponse-motrice",
+      "type": "qcm",
+      "section": "neuro",
+      "tags": [],
+      "question": "Réponse motrice à la stimulation douloureuse :",
+      "options": [
+        "Réponse appropriée bilatérale avec retrait : voies sensitives et motrices grossièrement conservées",
+        "Abolition unilatérale de la réponse appropriée : hémiplégie (voie cortico-spinale)",
+        "Abolition bilatérale : atteinte bilatérale des voies cortico-spinales",
+        "Abolition unilatérale : atteinte bilatérale des voies cortico-spinales"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Bilatérale adaptée = voies conservées ; **unilatérale abolie** = **hémiplégie** ; **bilatérale abolie** = atteinte **bilatérale** cortico-spinale.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "consc.neuro.testing",
+      "type": "qcm",
+      "section": "neuro",
+      "tags": [],
+      "question": "Cotation du testing musculaire :",
+      "options": [
+        "0 : absence de contraction volontaire",
+        "2 : déplacement possible si la gravité est éliminée",
+        "3 : mouvement actif contre la gravité",
+        "5 : mouvement possible contre résistance (normal)",
+        "3 : contraction faible sans déplacement"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Testing : **0** rien, **1** contraction sans déplacement, **2** sans gravité, **3** contre gravité, **4** contre résistance partielle, **5** normal.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "consc.neuro.respiration",
+      "type": "qcm",
+      "section": "neuro",
+      "tags": [],
+      "question": "Types respiratoires et niveau lésionnel :",
+      "options": [
+        "Cheyne-Stokes : lésion mésencéphalique supérieure, diencéphalique, souffrance hémisphérique bilatérale",
+        "Apneustique : lésion protubérantielle basse",
+        "Ataxique (superficielle, anarchique) : souffrance du bulbe",
+        "Kussmaul : coma métabolique",
+        "Ataxique : lésion diencéphalique"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Cheyne-Stokes** (diencéphale, hémisphères), **apneustique** (protubérance basse), **ataxique** (**bulbe**), **Kussmaul** (métabolique), hyperventilation neurogène (tronc).",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "consc.neuro.ataxique-cloze",
+      "type": "cloze",
+      "section": "neuro",
+      "tags": [],
+      "text": "La respiration {{c1::ataxique}}, superficielle et anarchique, traduit une souffrance du {{c2::bulbe}}.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "consc.neuro.glasgow8-cloze",
+      "type": "cloze",
+      "section": "neuro",
+      "tags": [],
+      "text": "La profondeur du coma est évaluée par l'échelle de Glasgow : on parle de coma pour un score inférieur ou égal à {{c1::8}}.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "consc.tronc.deglutition",
+      "type": "qcm",
+      "section": "tronc",
+      "tags": [],
+      "question": "Étude de la déglutition chez le comateux :",
+      "options": [
+        "Elle comporte 3 temps",
+        "Le 1er temps, buccal, est volontaire",
+        "L'abolition du 2e temps (bucco-pharyngé, automatique) indique un coma profond",
+        "L'abolition du 3e temps (pharyngé, réflexe) se manifeste par des fausses routes",
+        "Le 3e temps est volontaire"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Déglutition : **buccal** (volontaire), **bucco-pharyngé** (automatique, aboli = **coma profond**), **pharyngé** (réflexe, aboli = **fausses routes**).",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "consc.tronc.pupilles",
+      "type": "qcm",
+      "section": "tronc",
+      "tags": [],
+      "question": "Examen des pupilles dans le coma — associations justes :",
+      "options": [
+        "Mydriase unilatérale aréactive : atteinte du III (engagement temporal)",
+        "Myosis ponctiforme bilatéral sans RPM : atteinte protubérantielle",
+        "Myosis bilatéral avec RPM conservé : atteinte du diencéphale",
+        "Pupille intermédiaire sans RPM : lésion du mésencéphale",
+        "Mydriase unilatérale aréactive : atteinte protubérantielle"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Mydriase unilatérale aréactive** = **III** (engagement temporal) ; **myosis serré** = **protubérance** ; myosis réactif = **diencéphale** ; intermédiaire aréactive = **mésencéphale**.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "consc.tronc.mydriase-bilat",
+      "type": "qcm",
+      "section": "tronc",
+      "tags": [],
+      "question": "La mydriase bilatérale aréactive :",
+      "options": [
+        "Traduit des lésions étendues du système nerveux, généralement irréversibles",
+        "Peut se voir dans l'engagement temporal terminal",
+        "Peut se voir dans l'hypothermie et l'intoxication barbiturique",
+        "Traduit une lésion hémisphérique simple bénigne"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Mydriase **bilatérale aréactive** : lésions **étendues**, engagement terminal, hypothermie, barbituriques.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "consc.tronc.pupilles-toxiques",
+      "type": "qcm",
+      "section": "tronc",
+      "tags": [],
+      "question": "Pupilles normales et réactives dans un coma :",
+      "options": [
+        "Évoquent une lésion hémisphérique",
+        "Évoquent un coma toxique ou métabolique",
+        "Un myosis serré bilatéral peut traduire une intoxication morphinique",
+        "Traduisent un engagement temporal"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Pupilles **normales réactives** = lésion **hémisphérique** ou coma **toxique/métabolique** ; myosis serré = pont ou **morphiniques**.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "consc.tronc.corneen",
+      "type": "qcm",
+      "section": "tronc",
+      "tags": [],
+      "question": "Réflexe cornéen :",
+      "options": [
+        "Voie afférente : nerf V",
+        "Voie efférente : nerf VII (orbiculaire de l'œil)",
+        "On touche la cornée et non la conjonctive",
+        "Approche latérale pour éviter un réflexe visuel d'évitement",
+        "Voie afférente : nerf III"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Cornéen : **afférent V**, **efférent VII** ; toucher la **cornée**, approche **latérale**.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "consc.tronc.corneen-cloze",
+      "type": "cloze",
+      "section": "tronc",
+      "tags": [],
+      "text": "Le réflexe cornéen a pour voie afférente le nerf {{c1::V}} et pour voie efférente le nerf {{c2::VII}}.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "consc.tronc.cutanes",
+      "type": "qcm",
+      "section": "tronc",
+      "tags": [],
+      "question": "Réflexes cutanés et muqueux :",
+      "options": [
+        "Cutané plantaire normal : flexion du gros orteil",
+        "Signe de Babinski : extension lente et majestueuse du gros orteil, éventail des autres orteils",
+        "Cutanés abdominaux (D6-D12) : abolis en cas d'atteinte pyramidale",
+        "Réflexe crémastérien : L1-L2",
+        "Le signe de Babinski est une flexion du gros orteil"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Babinski** = extension du gros orteil (atteinte **pyramidale**) ; abdominaux **D6-D12** ; crémastérien **L1-L2** ; défense = **triple retrait**.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "consc.glasgow.yeux",
+      "type": "qcm",
+      "section": "glasgow",
+      "tags": [],
+      "question": "Score de Glasgow — ouverture des yeux (E/4) :",
+      "options": [
+        "Spontanée : 4",
+        "Sur ordre (stimulation verbale) : 3",
+        "À la stimulation douloureuse : 2",
+        "Absente : 1",
+        "Spontanée : 6"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**E** : spontanée **4**, sur ordre **3**, à la douleur **2**, absente **1**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "consc.glasgow.verbal",
+      "type": "qcm",
+      "section": "glasgow",
+      "tags": [],
+      "question": "Score de Glasgow — réponse verbale (V/5) :",
+      "options": [
+        "Orientée, cohérente : 5",
+        "Confuse : 4",
+        "Inappropriée : 3",
+        "Incompréhensible : 2",
+        "Confuse : 2"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**V** : orientée **5**, confuse **4**, inappropriée **3**, incompréhensible **2**, absente **1**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "consc.glasgow.moteur",
+      "type": "qcm",
+      "section": "glasgow",
+      "tags": [],
+      "question": "Score de Glasgow — réponse motrice (M/6) :",
+      "options": [
+        "Exécute les ordres simples : 6",
+        "Orientée (adaptée) à la douleur : 5",
+        "Retrait en flexion (évitement) : 4",
+        "Décortication (flexion anormale lente) : 3 ; décérébration (extension stéréotypée) : 2",
+        "Décérébration : 3"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**M** : ordres **6**, orientée **5**, évitement **4**, **décortication 3**, **décérébration 2**, absente **1**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "consc.glasgow.deco-cloze",
+      "type": "cloze",
+      "section": "glasgow",
+      "tags": [],
+      "text": "Dans le score de Glasgow, la flexion anormale lente ({{c1::décortication}}) cote 3 et l'extension stéréotypée ({{c2::décérébration}}) cote 2.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "consc.glasgow.interpretation",
+      "type": "qcm",
+      "section": "glasgow",
+      "tags": [],
+      "question": "Interprétation du score de Glasgow :",
+      "options": [
+        "Il s'échelonne de 3 à 15",
+        "15 : normal ; 13-14 : confusion mentale",
+        "5 à 8 : coma",
+        "3 : coma aréactif",
+        "Le score minimal est 0"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Glasgow **3–15** : **15** normal, **13–14** confusion, **9–12** obnubilation/stupeur, **5–8** coma, **4–5** coma profond, **3** aréactif.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "consc.glasgow.bornes-cloze",
+      "type": "cloze",
+      "section": "glasgow",
+      "tags": [],
+      "text": "Le score de Glasgow s'échelonne de {{c1::3}} (coma très profond) à {{c2::15}} (pas de trouble de la conscience).",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "consc.glasgow.stades",
+      "type": "qcm",
+      "section": "glasgow",
+      "tags": [],
+      "question": "Classification des comas — propositions justes :",
+      "options": [
+        "Stade 1 (coma vigile) : réponses possibles aux stimulations répétées, défense adaptée",
+        "Stade 2 (coma léger) : disparition de l'éveil, réponse inadaptée, pas de troubles neurovégétatifs",
+        "Stade 3 (coma profond, carus) : aucune réaction adaptée, troubles neurovégétatifs",
+        "Stade 4 (coma dépassé, mort cérébrale) : aréactivité, hypotonie, mydriase, abolition des fonctions végétatives",
+        "Stade 2 : troubles neurovégétatifs majeurs"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**1** vigile ; **2** léger (pas de troubles neurovégétatifs) ; **3** **carus** (troubles neurovégétatifs) ; **4** **dépassé** = mort cérébrale.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "consc.glasgow.carus-cloze",
+      "type": "cloze",
+      "section": "glasgow",
+      "tags": [],
+      "text": "Le stade 3 est le coma profond ou coma {{c1::carus}} ; le stade 4 est le coma {{c2::dépassé}} (mort cérébrale).",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "consc.urgence.mesures",
+      "type": "qcm",
+      "section": "urgence",
+      "tags": [],
+      "question": "Mesures d'urgence devant un coma :",
+      "options": [
+        "Position latérale de sécurité si vomissement ou risque d'inhalation",
+        "Vérifier la liberté des voies aériennes, O2 ou intubation si besoin",
+        "Dosage de la glycémie capillaire",
+        "Surveillance T°, TA, FC, SaO2 et stabilisation hémodynamique",
+        "Attendre l'imagerie avant toute mesure de réanimation"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Urgence : **PLS**, **voies aériennes / O2 / intubation**, **hémodynamique**, **glycémie capillaire**, surveillance, bilan sanguin.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "consc.urgence.antidotes",
+      "type": "qcm",
+      "section": "urgence",
+      "tags": [],
+      "question": "Selon le contexte, on peut administrer :",
+      "options": [
+        "Un soluté glucosé",
+        "De la naloxone en cas d'intoxication aux opiacés",
+        "Du flumazénil en cas d'intoxication aux benzodiazépines",
+        "Un traitement d'état de mal épileptique",
+        "De la naloxone en cas d'intoxication aux benzodiazépines"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Naloxone** = opiacés ; **flumazénil** = BZD ; **glucosé** ; traitement d'un état de mal.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "consc.urgence.naloxone-cloze",
+      "type": "cloze",
+      "section": "urgence",
+      "tags": [],
+      "text": "En cas de suspicion d'intoxication aux opiacés on administre la {{c1::naloxone}} ; aux benzodiazépines, le {{c2::flumazénil}}.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "consc.urgence.causes",
+      "type": "qcm",
+      "section": "urgence",
+      "tags": [],
+      "question": "Causes des comas :",
+      "options": [
+        "Neurologiques : traumatisme crânien, AVC hémorragique ou ischémique, méningite, encéphalopathie",
+        "Métaboliques : diabète, insuffisances rénale, respiratoire, hépatique",
+        "Métaboliques : hypoglycémie, insuffisance thyroïdienne et antéhypophysaire",
+        "Toxiques : barbituriques, intoxication au CO"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Causes **neurologiques**, **métaboliques** (diabète, IR, hépatique, hypoglycémie, endocrines), **toxiques** (barbituriques, **CO**).",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "consc.cas.cas-syncope",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un homme de 70 ans perd brutalement connaissance 30 secondes ; on note une pâleur, un pouls imprenable, puis il reprend immédiatement conscience. L'ECG montre un BAV du 3e degré. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une syncope",
+        "Le BAV du 3e degré est une cause de syncope",
+        "La récupération immédiate est caractéristique",
+        "Il s'agit d'une lipothymie",
+        "Une amnésie post-critique prolongée est attendue"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Perte **totale** brève, **pouls imprenable**, récupération **immédiate** → **syncope** (BAV 3).",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "consc.cas.cas-lipo",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Une jeune femme se lève rapidement et ressent une angoisse, des sueurs froides et un voile blanc devant les yeux ; elle doit s'asseoir, son pouls est petit mais perçu, tout rentre dans l'ordre en 2 minutes. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une lipothymie",
+        "La cause probable est une hypotension orthostatique",
+        "Il n'y a pas d'amnésie post-critique",
+        "Il s'agit d'une crise grand mal"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Début **progressif**, **voile blanc**, pouls **perçu**, **2 min** → **lipothymie** par **hypotension orthostatique**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "consc.cas.cas-grand-mal",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un adolescent tombe brutalement, se raidit, devient cyanosé et se mord la langue, puis présente des secousses des quatre membres avec perte d'urines, une respiration bruyante, et se réveille sans souvenir. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une crise grand mal",
+        "La morsure de langue survient à la phase tonique",
+        "La respiration bruyante correspond à la phase stertoreuse",
+        "L'absence de souvenir correspond à l'amnésie post-critique",
+        "Il s'agit d'une absence (petit mal)"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Chute, **tonique** (cyanose, morsure), **clonique** (perte d'urines), **stertoreuse**, **amnésie** → **grand mal**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "consc.cas.cas-glasgow",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un traumatisé crânien ouvre les yeux à la douleur, émet des sons incompréhensibles et présente un retrait en flexion à la douleur. Quelles propositions sont justes ?",
+      "options": [
+        "E = 2",
+        "V = 2",
+        "M = 4",
+        "Le score de Glasgow est de 8 : il est dans le coma",
+        "Le score de Glasgow est de 11"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**E2** (douleur) + **V2** (incompréhensible) + **M4** (évitement) = **8** → **coma** (≤ 8).",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "consc.cas.cas-engagement",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Chez un patient comateux, apparaît une mydriase unilatérale aréactive gauche. Quelles propositions sont justes ?",
+      "options": [
+        "Elle traduit une atteinte du III",
+        "Elle évoque un engagement temporal",
+        "C'est un signe de gravité",
+        "Elle traduit une lésion protubérantielle isolée"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Mydriase unilatérale aréactive** → **III** comprimé, **engagement temporal** : urgence.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "consc.cas.cas-opiaces",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un jeune homme est retrouvé comateux avec un myosis serré bilatéral et une bradypnée ; des seringues sont à côté de lui. Quelles propositions sont justes ?",
+      "options": [
+        "Une intoxication morphinique est évoquée",
+        "La naloxone est l'antidote à administrer",
+        "Il faut vérifier la liberté des voies aériennes et la glycémie capillaire",
+        "Le flumazénil est l'antidote des opiacés"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Myosis serré** + contexte → **opiacés** : **naloxone** ; liberté des VAS, glycémie.",
+      "source": {
+        "page": 6
+      }
+    }
+  ]
+}

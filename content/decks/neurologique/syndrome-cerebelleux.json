@@ -1,0 +1,786 @@
+{
+  "schemaVersion": 1,
+  "id": "neuro.cerebelleux",
+  "title": "Cours 10 · Syndrome cérébelleux",
+  "source": "Cours de sémiologie neurologique – Syndrome cérébelleux",
+  "sections": [
+    {
+      "id": "anat",
+      "title": "Définition et rappel anatomo-clinique"
+    },
+    {
+      "id": "statique",
+      "title": "Ataxie statique"
+    },
+    {
+      "id": "cinetique",
+      "title": "Ataxie cinétique"
+    },
+    {
+      "id": "autres",
+      "title": "Parole, écriture, oculomotricité"
+    },
+    {
+      "id": "hypotonie",
+      "title": "Hypotonie et tremblement"
+    },
+    {
+      "id": "topo",
+      "title": "Formes topographiques"
+    },
+    {
+      "id": "etio",
+      "title": "Formes étiologiques et traitement"
+    },
+    {
+      "id": "cas",
+      "title": "Cas cliniques"
+    }
+  ],
+  "cards": [
+    {
+      "id": "cereb.anat.definition",
+      "type": "qcm",
+      "section": "anat",
+      "tags": [],
+      "question": "Le syndrome cérébelleux :",
+      "options": [
+        "Résulte d'une atteinte du cervelet lui-même",
+        "Peut résulter d'une atteinte des voies cérébelleuses",
+        "Les voies cérébelleuses passent par les pédoncules cérébelleux supérieur, moyen et inférieur",
+        "Résulte exclusivement d'une atteinte du cortex frontal"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Syndrome cérébelleux : atteinte du **cervelet** ou des **voies cérébelleuses** (pédoncules supérieur, moyen, inférieur).",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "cereb.anat.fonctions",
+      "type": "qcm",
+      "section": "anat",
+      "tags": [],
+      "question": "Le cervelet intervient dans :",
+      "options": [
+        "La coordination des mouvements",
+        "Le contrôle de la posture et de la marche",
+        "La régulation du tonus musculaire",
+        "La sensibilité thermo-algique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Le cervelet est un organe **moteur** : **coordination**, **posture et marche**, **tonus**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "cereb.anat.externe",
+      "type": "qcm",
+      "section": "anat",
+      "tags": [],
+      "question": "Anatomie externe du cervelet :",
+      "options": [
+        "Il est situé dans la fosse cérébrale postérieure, en arrière du tronc cérébral",
+        "Le vermis médian régule la statique et la marche",
+        "Les deux hémisphères latéraux coordonnent l'activité cinétique",
+        "Le vermis coordonne surtout les gestes fins des membres"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Vermis** = statique et marche ; **hémisphères** = activité **cinétique** (membres).",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "cereb.anat.pedoncules",
+      "type": "qcm",
+      "section": "anat",
+      "tags": [],
+      "question": "Les pédoncules cérébelleux rattachent le cervelet :",
+      "options": [
+        "Inférieur : au bulbe",
+        "Moyen : à la protubérance",
+        "Supérieur : au mésencéphale",
+        "Moyen : au mésencéphale"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "PCI → **bulbe** ; PCM → **protubérance** ; PCS → **mésencéphale**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "cereb.anat.pedoncules-cloze",
+      "type": "cloze",
+      "section": "anat",
+      "tags": [],
+      "text": "Le pédoncule cérébelleux inférieur réunit le cervelet au {{c1::bulbe}}, le moyen à la {{c2::protubérance}} et le supérieur au {{c3::mésencéphale}}.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "cereb.anat.noyaux",
+      "type": "qcm",
+      "section": "anat",
+      "tags": [],
+      "question": "Les trois paires de noyaux du cervelet sont :",
+      "options": [
+        "Les noyaux du faîte (fastigiaux)",
+        "Les noyaux interposés (globuleux et emboliforme)",
+        "Les noyaux dentelés",
+        "Les noyaux gracile et cunéiforme"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Noyaux : **fastigiaux**, **interposés** (globuleux, emboliforme), **dentelés**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "cereb.anat.lobes",
+      "type": "qcm",
+      "section": "anat",
+      "tags": [],
+      "question": "Division fonctionnelle du cervelet :",
+      "options": [
+        "Lobe flocculo-nodulaire (archéocérébellum) : équilibre et statique",
+        "Paléocérébellum (spinocervelet) : tonus et synergie musculaire",
+        "Néocérébellum : coordination des mouvements volontaires et automatiques, apprentissage moteur",
+        "Archéocérébellum : apprentissage moteur"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Archéo** (flocculo-nodulaire) = équilibre ; **paléo** (spinocervelet) = tonus, synergie ; **néo** = coordination volontaire, apprentissage.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "cereb.anat.lobes-cloze",
+      "type": "cloze",
+      "section": "anat",
+      "tags": [],
+      "text": "L'{{c1::archéocérébellum}} (lobe flocculo-nodulaire) intervient dans l'équilibre ; le {{c2::néocérébellum}} assure la coordination des mouvements volontaires.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "cereb.anat.vascu",
+      "type": "qcm",
+      "section": "anat",
+      "tags": [],
+      "question": "Vascularisation du cervelet :",
+      "options": [
+        "Artère cérébelleuse supérieure",
+        "Artère cérébelleuse antéro-inférieure",
+        "Artère cérébelleuse postéro-inférieure",
+        "Artère cérébrale moyenne"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Trois artères : **cérébelleuse supérieure**, **antéro-inférieure**, **postéro-inférieure** (territoire postérieur).",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "cereb.statique.triade",
+      "type": "qcm",
+      "section": "statique",
+      "tags": [],
+      "question": "Le syndrome cérébelleux associe :",
+      "options": [
+        "Une ataxie cérébelleuse",
+        "Une hypotonie",
+        "Un tremblement d'attitude et d'intention",
+        "Une hypertonie spastique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Triade : **ataxie**, **hypotonie**, **tremblement d'attitude et d'intention**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "cereb.statique.constant-cloze",
+      "type": "cloze",
+      "section": "statique",
+      "tags": [],
+      "text": "L'{{c1::ataxie cérébelleuse}} est le signe le plus constant du syndrome cérébelleux ; elle est statique et cinétique.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "cereb.statique.station",
+      "type": "qcm",
+      "section": "statique",
+      "tags": [],
+      "question": "Station debout dans le syndrome cérébelleux :",
+      "options": [
+        "Élargissement du polygone de sustentation",
+        "Oscillations sans chute",
+        "La fermeture des yeux n'aggrave pas",
+        "Danse des tendons (contractions permanentes des jambiers antérieurs)",
+        "Aggravation nette à la fermeture des yeux (Romberg)"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Station : **polygone élargi**, **oscillations sans chute**, **pas d'aggravation yeux fermés**, **danse des tendons**. Troubles surtout marqués dans l'atteinte du **vermis**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "cereb.statique.danse-cloze",
+      "type": "cloze",
+      "section": "statique",
+      "tags": [],
+      "text": "La « {{c1::danse des tendons}} » correspond aux contractions permanentes des jambiers antérieurs en station debout.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "cereb.statique.marche",
+      "type": "qcm",
+      "section": "statique",
+      "tags": [],
+      "question": "Marche cérébelleuse :",
+      "options": [
+        "Élargissement du polygone, bras écartés du tronc",
+        "Enjambées irrégulières, pieds jetés trop haut, embardées",
+        "Démarche ébrieuse, comme un homme ivre ou un petit enfant",
+        "Marche à petits pas avec bras collés au corps"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Marche **ébrieuse** : polygone **élargi**, bras **écartés**, enjambées **irrégulières**, **embardées**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "cereb.statique.formes-mineures",
+      "type": "qcm",
+      "section": "statique",
+      "tags": [],
+      "question": "Dans les formes mineures, on dépiste un syndrome cérébelleux :",
+      "options": [
+        "Lors de l'arrêt brusque qui déséquilibre le patient",
+        "Lors du demi-tour, qui est décomposé",
+        "Lors de la marche sur une ligne droite, qui est festonnée",
+        "Uniquement en position assise"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Formes mineures : **arrêt brusque**, **demi-tour décomposé**, marche **festonnée** sur une ligne.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "cereb.cinetique.dysmetrie",
+      "type": "qcm",
+      "section": "cinetique",
+      "tags": [],
+      "question": "La dysmétrie (hypermétrie) :",
+      "options": [
+        "Témoigne de la démesure des mouvements",
+        "Est liée à une exagération de leur amplitude",
+        "Entraîne un dépassement de la cible avec conservation de la direction",
+        "Se recherche par doigt-nez, talon-genou, épreuve des lignes horizontales",
+        "Se manifeste par une déviation de la direction du geste"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Dysmétrie** : amplitude **exagérée**, **dépassement** de la cible, direction **conservée** (doigt-nez, talon-genou, lignes horizontales).",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "cereb.cinetique.asynergie",
+      "type": "qcm",
+      "section": "cinetique",
+      "tags": [],
+      "question": "L'asynergie (décomposition du mouvement) se manifeste par :",
+      "options": [
+        "Une rétropulsion du tronc sans flexion des genoux en station debout",
+        "Un accroupissement sans décollement des talons",
+        "Un décollement exagéré des talons quand le sujet s'assoit depuis le décubitus",
+        "Une perte de la séquence temporo-spatiale du mouvement",
+        "Un retard à l'initiation et à l'arrêt du mouvement"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Asynergie** : perte de la séquence temporo-spatiale ; le retard d'initiation et d'arrêt définit la **dyschronométrie**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "cereb.cinetique.dyschrono",
+      "type": "qcm",
+      "section": "cinetique",
+      "tags": [],
+      "question": "La dyschronométrie :",
+      "options": [
+        "Est un retard à l'initiation et à l'arrêt du mouvement",
+        "Se recherche en portant simultanément les deux index sur le nez",
+        "Se recherche par l'épreuve de la poignée de main de Gordon Holmes",
+        "Correspond à un dépassement de la cible"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Dyschronométrie** : **retard** au départ et à l'arrêt ; deux index sur le nez, **poignée de main de Gordon Holmes**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "cereb.cinetique.adiado",
+      "type": "qcm",
+      "section": "cinetique",
+      "tags": [],
+      "question": "L'adiadococinésie :",
+      "options": [
+        "Est une difficulté à exécuter des mouvements rapides alternatifs",
+        "Se recherche par l'épreuve des marionnettes",
+        "Se recherche par le moulinet, l'applaudissement ou le battement de la mesure du pied",
+        "Se recherche par l'épreuve du verre d'eau"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Adiadococinésie** : mouvements **rapides alternatifs** (marionnettes, moulinet, applaudir, battre la mesure).",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "cereb.cinetique.adiado-cloze",
+      "type": "cloze",
+      "section": "cinetique",
+      "tags": [],
+      "text": "La difficulté à exécuter des mouvements rapides alternatifs s'appelle l'{{c1::adiadococinésie}} ; on la recherche par l'épreuve des {{c2::marionnettes}}.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "cereb.cinetique.dysmetrie-cloze",
+      "type": "cloze",
+      "section": "cinetique",
+      "tags": [],
+      "text": "La {{c1::dysmétrie}} entraîne un dépassement de la cible avec conservation de sa direction intentionnelle.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "cereb.autres.dysarthrie",
+      "type": "qcm",
+      "section": "autres",
+      "tags": [],
+      "question": "Dysarthrie cérébelleuse :",
+      "options": [
+        "Lenteur de la parole (bradylalie)",
+        "Parole brusque, scandée, explosive",
+        "Parole irrégulière",
+        "Parole monotone et à voix basse continue"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Dysarthrie cérébelleuse : **bradylalie**, parole **scandée, explosive, irrégulière**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "cereb.autres.ecriture",
+      "type": "qcm",
+      "section": "autres",
+      "tags": [],
+      "question": "L'écriture cérébelleuse est :",
+      "options": [
+        "Saccadée",
+        "Faite de grandes lettres inégales",
+        "Irrégulièrement espacée",
+        "Micrographique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Écriture **saccadée**, **grandes lettres** inégales, espacement irrégulier (≠ micrographie parkinsonienne).",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "cereb.autres.oculo",
+      "type": "qcm",
+      "section": "autres",
+      "tags": [],
+      "question": "Troubles oculomoteurs cérébelleux :",
+      "options": [
+        "Nystagmus de fixation multidirectionnel",
+        "Décomposition de la poursuite oculaire (mouvements saccadés)",
+        "Rarement un vertige par lésion du nodulus",
+        "Le vertige est le signe le plus fréquent"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Nystagmus **de fixation multidirectionnel**, poursuite **saccadée** ; **rarement vertige** (lésion du **nodulus**, tumeurs du plancher du V4).",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "cereb.autres.nodulus-cloze",
+      "type": "cloze",
+      "section": "autres",
+      "tags": [],
+      "text": "Un vertige est rarement observé, par lésion du {{c1::nodulus}} (tumeurs du plancher du 4e ventricule).",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "cereb.hypotonie.hypotonie",
+      "type": "qcm",
+      "section": "hypotonie",
+      "tags": [],
+      "question": "L'hypotonie cérébelleuse :",
+      "options": [
+        "Est une flaccidité musculaire sans hyperextensibilité articulaire",
+        "Exagère l'amplitude des mouvements passifs",
+        "Augmente le ballant du poignet quand on secoue l'avant-bras",
+        "Donne des réflexes tendineux pendulaires",
+        "S'accompagne d'une hyperextensibilité articulaire"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Hypotonie : flaccidité **sans hyperextensibilité**, **ballant** augmenté, ROT **pendulaires**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "cereb.hypotonie.stewart",
+      "type": "qcm",
+      "section": "hypotonie",
+      "tags": [],
+      "question": "Manœuvre de Stewart-Holmes :",
+      "options": [
+        "Flexion de l'avant-bras contre résistance puis lâcher brutal",
+        "La main du patient frappe l'épaule ou le thorax",
+        "Traduit l'abolition des réflexes de posture (absence de contraction des antagonistes)",
+        "Explore la sensibilité vibratoire"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Stewart-Holmes** : lâcher brutal de la résistance → la main **frappe l'épaule** (pas de freinage des antagonistes).",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "cereb.hypotonie.stewart-cloze",
+      "type": "cloze",
+      "section": "hypotonie",
+      "tags": [],
+      "text": "L'abolition des réflexes de posture est mise en évidence par la manœuvre de {{c1::Stewart-Holmes}}.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "cereb.hypotonie.tremblement",
+      "type": "qcm",
+      "section": "hypotonie",
+      "tags": [],
+      "question": "Le tremblement cérébelleux :",
+      "options": [
+        "Est cinétique et intentionnel",
+        "Est absent au repos",
+        "Apparaît au maintien d'attitude et s'amplifie au cours du geste",
+        "Est particulièrement ample à l'approche du but",
+        "Est maximal au repos"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Tremblement cérébelleux : **intentionnel**, **absent au repos**, d'**attitude**, **ample à l'approche du but** (≠ tremblement de repos parkinsonien).",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "cereb.hypotonie.freq-cloze",
+      "type": "cloze",
+      "section": "hypotonie",
+      "tags": [],
+      "text": "Le tremblement cérébelleux est lent ({{c1::1 à 3}} Hz) ; il est mis en évidence par l'épreuve du {{c2::verre d'eau}} ou l'épreuve doigt-nez.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "cereb.topo.vermien",
+      "type": "qcm",
+      "section": "topo",
+      "tags": [],
+      "question": "Syndrome cérébelleux vermien (axial) :",
+      "options": [
+        "Prédominance statique",
+        "Troubles bilatéraux, plus ou moins symétriques",
+        "Dominé par les troubles de la station debout, de la marche et la dysarthrie",
+        "Prédominance cinétique homolatérale"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Vermien** (axial) : **statique**, **bilatéral**, station/marche, adaptations posturales, dysarthrie.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "cereb.topo.hemispherique",
+      "type": "qcm",
+      "section": "topo",
+      "tags": [],
+      "question": "Syndrome cérébelleux hémisphérique (latéral) :",
+      "options": [
+        "Prédominance cinétique",
+        "Homolatéral à la lésion",
+        "Incoordination des membres",
+        "Hypotonie plus nette au membre supérieur",
+        "Controlatéral à la lésion"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Hémisphérique** : **cinétique**, **homolatéral**, incoordination, hypotonie surtout au **MS**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "cereb.topo.hemi-cloze",
+      "type": "cloze",
+      "section": "topo",
+      "tags": [],
+      "text": "Le syndrome cérébelleux hémisphérique est à prédominance {{c1::cinétique}} et {{c2::homolatéral}} à la lésion.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "cereb.topo.bulbe-protu",
+      "type": "qcm",
+      "section": "topo",
+      "tags": [],
+      "question": "Atteinte des voies cérébelleuses dans le tronc cérébral :",
+      "options": [
+        "Lésion bulbaire (PCI) : prédominance statique, souvent syndrome cérébello-vestibulaire",
+        "Lésion protubérantielle (PCM) : prédominance cinétique homolatérale",
+        "Lésion pédonculaire (PCS) : importance du tremblement intentionnel aux membres supérieurs",
+        "Lésion bulbaire : syndrome cinétique controlatéral"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Bulbe** (PCI) : statique, cérébello-vestibulaire, homolatéral ; **protubérance** (PCM) : cinétique homolatéral ; **pédoncule** (PCS) : cinétique, **tremblement intentionnel**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "cereb.topo.wernekink",
+      "type": "qcm",
+      "section": "topo",
+      "tags": [],
+      "question": "Lésion pédonculaire (pédoncule cérébelleux supérieur) :",
+      "options": [
+        "Signes homolatéraux si la lésion est sous la commissure de Wernekink",
+        "Signes controlatéraux si la lésion est au-dessus de la commissure de Wernekink",
+        "Prédominance cinétique",
+        "Toujours homolatéral quel que soit le niveau"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "PCS : côté selon la **commissure de Wernekink** (décussation) : en dessous → **homolatéral** ; au-dessus → **controlatéral**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "cereb.topo.wernekink-cloze",
+      "type": "cloze",
+      "section": "topo",
+      "tags": [],
+      "text": "Dans les lésions du pédoncule cérébelleux supérieur, les signes sont controlatéraux si la lésion est située au-dessus de la commissure de {{c1::Wernekink}}.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "cereb.topo.thalamus-moelle",
+      "type": "qcm",
+      "section": "topo",
+      "tags": [],
+      "question": "Autres localisations :",
+      "options": [
+        "Lésion thalamo-hypothalamique : syndrome cérébelleux cinétique controlatéral",
+        "Elle touche le noyau ventrolatéral du thalamus",
+        "Lésion médullaire : s'extériorise rarement du fait de l'atteinte pyramidale associée",
+        "Lésion médullaire : se traduit par une ataxie statique",
+        "Lésion thalamique : syndrome cérébelleux homolatéral"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Thalamus (**noyau ventrolatéral**) : cinétique **controlatéral** ; moelle : rare (masqué par le pyramidal), **ataxie statique**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "cereb.etio.aigu",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Causes de syndrome cérébelleux aigu :",
+      "options": [
+        "Alcool",
+        "Lithium, barbituriques, phénytoïne et autres antiépileptiques",
+        "Cérébellite post-infectieuse",
+        "AVC",
+        "Maladie de Friedreich"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Aigu : **alcool**, **lithium**, barbituriques, **phénytoïne**, Diamox, **cérébellite post-infectieuse**, mercure, toluène, **AVC**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "cereb.etio.subaigu",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Causes de syndrome cérébelleux subaigu :",
+      "options": [
+        "Tumeurs cérébelleuses (médulloblastome, astrocytome, hémangioblastome)",
+        "Affection paranéoplasique",
+        "Abcès cérébelleux",
+        "Maladie de Creutzfeldt-Jakob, maladie de Whipple, SEP",
+        "Malformation de Chiari"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Subaigu : **tumeurs** (médulloblastome, astrocytome, hémangioblastome), **paranéoplasique**, Creutzfeldt-Jakob, **abcès**, Whipple, **SEP**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "cereb.etio.chronique",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Causes de syndrome cérébelleux chronique :",
+      "options": [
+        "Maladie de Friedreich",
+        "Déficit en vitamine E",
+        "Ataxie-télangiectasie de l'enfant",
+        "Malformations de Dandy-Walker et de Chiari",
+        "Intoxication aiguë au lithium"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Chronique : **Friedreich**, **déficit en vitamine E**, ataxies dégénératives, **ataxie-télangiectasie**, X fragile adulte, agénésie, **Dandy-Walker**, **Chiari**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "cereb.etio.traitement",
+      "type": "qcm",
+      "section": "etio",
+      "tags": [],
+      "question": "Traitements étiologiques cités :",
+      "options": [
+        "Déficit en vitamine E : supplémentation",
+        "Ataxie périodique familiale : acétazolamide",
+        "Ataxie alcoolo-carentielle : thiamine à forte dose",
+        "Ataxie alcoolo-carentielle : lithium"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Vit. E → **supplémentation** ; ataxie périodique familiale → **acétazolamide** ; alcoolo-carentielle → **thiamine (B1) à forte dose**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "cereb.etio.thiamine-cloze",
+      "type": "cloze",
+      "section": "etio",
+      "tags": [],
+      "text": "L'ataxie alcoolo-carentielle est traitée par la {{c1::thiamine}} à forte dose.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "cereb.cas.cas-alcool",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un homme de 50 ans, alcoolique chronique, marche les jambes écartées, les bras éloignés du tronc, en faisant des embardées. Debout, il oscille sans tomber, et fermer les yeux n'aggrave pas l'instabilité. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une ataxie cérébelleuse statique",
+        "L'absence d'aggravation yeux fermés oriente vers une origine cérébelleuse",
+        "Le tableau évoque une atteinte vermienne",
+        "Le traitement comporte de la thiamine à forte dose",
+        "Le signe de Romberg est typiquement positif"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Ataxie **statique**, polygone **élargi**, **non aggravée yeux fermés** → cérébelleux **vermien** ; alcoolo-carentiel → **thiamine**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "cereb.cas.cas-hemisph",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Une femme de 35 ans présente, à droite seulement, un dépassement du nez à l'épreuve doigt-nez, une maladresse aux marionnettes et un tremblement qui s'amplifie à l'approche du but. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'un syndrome cérébelleux hémisphérique droit",
+        "La lésion est homolatérale aux signes (hémisphère cérébelleux droit)",
+        "Le dépassement de la cible correspond à une dysmétrie",
+        "La maladresse aux marionnettes correspond à une adiadococinésie",
+        "La lésion cérébelleuse est à gauche"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Signes **cinétiques unilatéraux** → **hémisphérique** ; le syndrome hémisphérique est **homolatéral** à la lésion.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "cereb.cas.cas-tremblement",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un patient présente un tremblement absent au repos, qui apparaît quand il tend les bras et devient très ample lorsqu'il porte un verre d'eau à sa bouche. Quelles propositions sont justes ?",
+      "options": [
+        "Le tremblement est de type cérébelleux",
+        "Il est intentionnel et d'attitude",
+        "Sa fréquence est lente (1 à 3 Hz)",
+        "Il s'agit d'un tremblement de repos parkinsonien"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Absent au repos, d'**attitude**, **ample à l'approche du but** (verre d'eau) → tremblement **cérébelleux** lent.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "cereb.cas.cas-enfant",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un enfant de 6 ans développe en quelques semaines des troubles de la marche avec instabilité, des céphalées et des vomissements. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'un syndrome cérébelleux d'installation subaiguë",
+        "Une tumeur cérébelleuse comme le médulloblastome doit être évoquée",
+        "Un abcès cérébelleux fait partie des causes subaiguës",
+        "La maladie de Friedreich est la cause la plus probable d'une installation en quelques semaines"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Installation **subaiguë** → **tumeurs** (médulloblastome, astrocytome), abcès, paranéoplasique… Friedreich est **chronique**.",
+      "source": {
+        "page": 4
+      }
+    }
+  ]
+}

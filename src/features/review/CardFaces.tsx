@@ -1,8 +1,10 @@
+import { useMemo } from 'react';
 import type { ReviewItem } from '../../content/types';
 import { t } from '../../i18n';
 import { renderCloze } from '../../srs/cloze';
 import { Markdown } from '../../ui/Markdown';
 import { markdownInline } from '../../ui/markdownInline';
+import { shuffledOrder } from './qcm';
 import styles from './ReviewScreen.module.css';
 
 function Cloze({ item, revealed }: { item: ReviewItem; revealed: boolean }) {
@@ -64,6 +66,13 @@ interface QcmProps {
 
 export function QcmBody({ item, selected, validated, onToggle }: QcmProps) {
   const c = item.card;
+  // A new option order each time the card is shown, so the answer is never learnt
+  // by its place (the deck files often list the right options first). Answers keep
+  // their original indexes: only the display order and the letters change.
+  const order = useMemo(
+    () => shuffledOrder(item.card.type === 'qcm' ? item.card.options.length : 0),
+    [item],
+  );
   if (c.type !== 'qcm') return null;
   const letters = 'ABCDEFGH';
   return (
@@ -71,7 +80,8 @@ export function QcmBody({ item, selected, validated, onToggle }: QcmProps) {
       <Markdown className={styles.cardText} text={c.question} />
       <fieldset className={styles.qcmOptions} disabled={validated}>
         <legend className="visually-hidden">{t.review.qcmLegend}</legend>
-        {c.options.map((opt, i) => {
+        {order.map((i, pos) => {
+          const opt = c.options[i] ?? '';
           const isSel = selected.includes(i);
           const isAns = c.answers.includes(i);
           const state = !validated
@@ -92,7 +102,7 @@ export function QcmBody({ item, selected, validated, onToggle }: QcmProps) {
                 className="visually-hidden"
               />
               <span className={styles.qcmLetter} aria-hidden>
-                {letters[i]}
+                {letters[pos]}
               </span>
               <span className={styles.qcmText}>{markdownInline(opt, `o${i}`)}</span>
               {validated && (isAns || isSel) && (

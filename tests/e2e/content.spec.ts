@@ -67,6 +67,7 @@ test('new courses published in Firebase appear in the app without an update', as
 
   await page.getByRole('link', { name: 'Decks' }).click();
   await expect(page.getByRole('heading', { name: 'Cardiologie' })).toBeVisible();
+  await page.getByRole('link', { name: /Cardiologie/ }).click();
   await page.getByRole('link', { name: /Insuffisance cardiaque/ }).click();
   await expect(page.getByRole('heading', { name: 'Insuffisance cardiaque' })).toBeVisible();
 
