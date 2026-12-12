@@ -5,7 +5,7 @@ export interface SettingsContextValue {
   settings: Settings;
   /** true once the real values have been read from IndexedDB */
   loaded: boolean;
-  /** theme currently applied (after « Suivre le système ») */
+  /** theme currently applied: always the chosen one */
   activeTheme: ThemeId;
   update: (patch: Partial<Settings>) => Promise<void>;
 }

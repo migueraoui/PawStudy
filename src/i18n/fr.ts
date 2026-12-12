@@ -304,8 +304,6 @@ export const fr = {
     title: 'Réglages',
     appearance: 'Apparence',
     theme: 'Thème',
-    followSystem: 'Suivre le système',
-    followSystemHint: 'Sombre → Nuit Rubis, clair → Douceur Pastel',
     study: 'Étude',
     newPerDay: 'Nouvelles cartes / jour',
     maxReviews: 'Révisions max / jour',

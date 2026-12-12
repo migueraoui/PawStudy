@@ -1,7 +1,8 @@
 /* ───────────── Nuit Rubis: dark grey / red ───────────── */
 :root[data-theme='nuit-rubis'],
 [data-theme='nuit-rubis'] {
-  color-scheme: dark;
+  /* « only »: the phone's dark mode never recolours a theme (see themeMeta.ts) */
+  color-scheme: only dark;
   --bg: #0f0b0c;
   /* soft glass: translucent layers over the fixed mesh background */
   --surface: rgb(255 255 255 / 0.06);
@@ -64,7 +65,7 @@
 /* ───────────── Douceur Pastel: light pink / yellow ───────────── */
 :root[data-theme='douceur-pastel'],
 [data-theme='douceur-pastel'] {
-  color-scheme: light;
+  color-scheme: only light;
   --bg: #fff5ee;
   --surface: rgb(255 255 255 / 0.62);
   --surface-2: rgb(253 230 236 / 0.75);
@@ -134,4 +135,18 @@
     border-color var(--dur-slow) var(--ease-in-out),
     fill var(--dur-slow) var(--ease-in-out),
     stroke var(--dur-slow) var(--ease-in-out) !important;
+}
+
+/*
+ * Samsung Internet (which can also run the Android app) skips its own forced dark
+ * mode on sites that style dark mode themselves; this block says PawStudy does,
+ * and keeps each theme exactly as chosen.
+ */
+@media (prefers-color-scheme: dark) {
+  :root[data-theme='nuit-rubis'] {
+    color-scheme: only dark;
+  }
+  :root[data-theme='douceur-pastel'] {
+    color-scheme: only light;
+  }
 }
