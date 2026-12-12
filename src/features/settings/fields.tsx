@@ -9,11 +9,13 @@ export function SwitchRow({
   hint,
   checked,
   onChange,
+  disabled,
 }: {
   label: string;
   hint?: ReactNode;
   checked: boolean;
   onChange: (v: boolean) => void;
+  disabled?: boolean;
 }) {
   const id = useId();
   return (
@@ -33,6 +35,7 @@ export function SwitchRow({
         className={styles.switch}
         aria-describedby={hint ? `${id}-hint` : undefined}
         checked={checked}
+        disabled={disabled}
         onChange={(e) => onChange(e.currentTarget.checked)}
       />
     </div>

@@ -3,6 +3,7 @@ import { liveQuery } from 'dexie';
 import { refreshContent } from '../content/remote';
 import { db } from '../db/db';
 import { clearLocalProgress } from '../db/profile';
+import { disablePush, refreshPush, type PushStore } from '../notifications/push';
 import { CloudContext, OFFLINE, UNSAVED, type CloudApi, type CloudStatus } from './cloudContext';
 import { cloudErrorText } from './errors';
 import type { CloudUser } from './firebase';
@@ -47,6 +48,12 @@ const fingerprint = async () =>
       db.settings.get('app'),
     ]),
   );
+
+const pushStore = (b: Backend, uid: string): PushStore => ({
+  publicKey: () => b.pushPublicKey(),
+  save: (id, device) => b.savePush(uid, id, device),
+  remove: (id) => b.deletePush(uid, id),
+});
 
 /** Wrap a Firebase failure as an Error whose message is ready to show ('' = cancelled). */
 const friendly = (e: unknown) => new Error(cloudErrorText(e));
@@ -143,6 +150,7 @@ export function CloudProvider({ children }: { children: ReactNode }) {
             await runSync();
             setRestoring(false);
             void updateContent(b);
+            void refreshPush(pushStore(b, u.uid)).catch(() => undefined);
           })();
         });
         b.finishRedirect().catch((e: unknown) => {
@@ -214,10 +222,21 @@ export function CloudProvider({ children }: { children: ReactNode }) {
       lastSyncAt,
       syncCount,
       syncError,
+      push: user
+        ? {
+            publicKey: async () => (await load()).pushPublicKey(),
+            save: async (id, device) => (await load()).savePush(user.uid, id, device),
+            remove: async (id) => (await load()).deletePush(user.uid, id),
+          }
+        : null,
       signInGoogle: () => act((b) => b.signInGoogle()),
       signOut: async (force = false) => {
         if (!force && store.current && !(await runSync())) throw new Error(UNSAVED);
-        await act((b) => b.logOut());
+        // the next account on this phone must not get this one's reminders
+        await act(async (b) => {
+          if (user) await disablePush(pushStore(b, user.uid)).catch(() => undefined);
+          await b.logOut();
+        });
         store.current = null;
         await clearLocalProgress();
         writeLS(UID, null);

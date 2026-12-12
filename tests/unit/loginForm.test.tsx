@@ -16,6 +16,7 @@ function api(over: Partial<CloudApi> = {}): CloudApi {
     syncError: null,
     signInGoogle: vi.fn(async () => undefined),
     signOut: vi.fn(async () => undefined),
+    push: null,
     ...over,
   };
 }

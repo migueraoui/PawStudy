@@ -6,17 +6,25 @@ service cloud.firestore {
     // Each signed-in account can read and write only its own data:
     //   users/{uid}             profile, settings, card states
     //   users/{uid}/days/{day}  that day's review history
+    //   users/{uid}/push/{id}   a phone's daily reminder subscription
     match /users/{uid}/{document=**} {
       allow read, write: if request.auth != null && request.auth.uid == uid;
     }
 
-    // Courses and questions: any signed-in student can read them; only
-    // scripts/upload-content.mjs (admin key, which bypasses these rules) writes them.
-    //   content/catalog             module and deck list
+    // Courses and questions: any signed-in student can read them; only the admin
+    // scripts (admin key, which bypasses these rules) write them.
+    //   content/catalog             module and deck list   (scripts/upload-content.ts)
     //   content/catalog/decks/{id}  one deck
+    //   content/push                reminders' public key  (scripts/ci-keys.ts)
     match /content/{document=**} {
       allow read: if request.auth != null;
       allow write: if false;
+    }
+
+    // CI keys (Android signing key, push key pair): admin key only, never the app.
+    //   private/android, private/vapid   (scripts/ci-keys.ts)
+    match /private/{document=**} {
+      allow read, write: if false;
     }
   }
 }

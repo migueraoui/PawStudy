@@ -69,11 +69,72 @@ jobs:
       - id: deployment
         uses: actions/deploy-pages@v4
 
+  # Android app (Trusted Web Activity, android/): signed APK, published by the
+  # firebase job at https://pawstudy0107.firebaseapp.com/pawstudy.apk with its
+  # /.well-known/assetlinks.json. The signing key lives in Firestore (scripts/ci-keys.ts).
+  android:
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: gradle/actions/setup-gradle@v5
+        with:
+          gradle-version: '8.11.1'
+
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Signing and push keys
+        run: node scripts/ci-keys.ts --android "$RUNNER_TEMP/keys"
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+
+      - name: Build APK
+        working-directory: android
+        run: |
+          ANDROID_KEYSTORE_PASSWORD="$(cat "$RUNNER_TEMP/keys/password")"
+          echo "::add-mask::$ANDROID_KEYSTORE_PASSWORD"
+          export ANDROID_KEYSTORE_PASSWORD
+          gradle assembleRelease --no-daemon --stacktrace
+        env:
+          VERSION_CODE: ${{ github.run_number }}
+          ANDROID_KEYSTORE: ${{ runner.temp }}/keys/pawstudy.jks
+
+      # The app only opens full screen if the site lists this exact certificate
+      - name: Check the signature matches assetlinks.json
+        run: |
+          apk=android/app/build/outputs/apk/release/app-release.apk
+          tools=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          fp=$("$tools/apksigner" verify --print-certs "$apk" | grep -m1 'SHA-256 digest' | awk '{print $NF}' | tr a-f A-F | sed 's/../&:/g; s/:$//')
+          echo "APK certificate SHA-256: $fp"
+          grep -q "$fp" "$RUNNER_TEMP/keys/assetlinks.json"
+          mkdir -p out
+          cp "$apk" out/pawstudy.apk
+          cp "$RUNNER_TEMP/keys/assetlinks.json" out/assetlinks.json
+          rm -rf "$RUNNER_TEMP/keys"
+
+      - uses: actions/upload-artifact@v5
+        with:
+          name: pawstudy-apk
+          path: out/
+          retention-days: 30
+
   # Firebase Hosting: live site on main, a temporary preview URL on each pull request.
   # Needs the FIREBASE_SERVICE_ACCOUNT repository secret (Firebase → Project settings →
   # Service accounts → Generate new private key).
   firebase:
-    needs: [build, e2e]
+    needs: [build, e2e, android]
     if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     permissions:
@@ -90,6 +151,18 @@ jobs:
 
       - run: npm ci
       - run: npm run build:firebase
+
+      - name: Get the Android app
+        uses: actions/download-artifact@v5
+        with:
+          name: pawstudy-apk
+          path: ${{ runner.temp }}/apk
+
+      - name: Add the Android app to the site
+        run: |
+          cp "$RUNNER_TEMP/apk/pawstudy.apk" dist-firebase/pawstudy.apk
+          mkdir -p dist-firebase/.well-known
+          cp "$RUNNER_TEMP/apk/assetlinks.json" dist-firebase/.well-known/assetlinks.json
 
       # main only: PR runs never touch the live database
       - name: Deploy Firestore rules

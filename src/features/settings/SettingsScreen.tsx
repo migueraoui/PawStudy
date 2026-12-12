@@ -10,6 +10,7 @@ import { THEMES } from '../../theme/resolveTheme';
 import { Button } from '../../ui/Button';
 import { Page } from '../../ui/Page';
 import { NumberRow, StepsRow, SwitchRow } from './fields';
+import { RemindersSection } from './RemindersSection';
 import styles from './SettingsScreen.module.css';
 
 const TRANSITIONS: { id: TransitionsLevel; label: string; hint: string }[] = [
@@ -190,6 +191,8 @@ export default function SettingsScreen() {
           onChange={(v) => void update({ haptics: v })}
         />
       </section>
+
+      <RemindersSection />
 
       <section className={styles.section} aria-labelledby="about">
         <h2 id="about" className={styles.heading}>

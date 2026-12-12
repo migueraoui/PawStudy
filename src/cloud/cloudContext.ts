@@ -1,4 +1,5 @@
 import { createContext, useContext } from 'react';
+import type { PushStore } from '../notifications/push';
 import type { CloudUser } from './firebase';
 
 export type CloudStatus = 'loading' | 'signedOut' | 'signedIn';
@@ -22,6 +23,8 @@ export interface CloudApi {
    * answers could not be saved (offline): pass `force` to sign out anyway.
    */
   signOut(force?: boolean): Promise<void>;
+  /** where this phone's reminder subscription is kept (signed in only) */
+  push: PushStore | null;
 }
 
 export const OFFLINE = 'offline';

@@ -1,0 +1,52 @@
+name: Daily revision reminders
+
+# Every hour, at :50. Each phone gets one notification a day, from 15 minutes
+# before its reminder hour (19 h, phone's time zone): see scripts/reminder-core.ts.
+on:
+  schedule:
+    - cron: '50 * * * *'
+  workflow_dispatch:
+    inputs:
+      test:
+        description: 'Send a test notification to every phone now'
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+  actions: write # keep this schedule enabled (below)
+
+concurrency:
+  group: reminders
+  cancel-in-progress: false
+
+jobs:
+  send:
+    if: github.repository_owner == 'migueraoui'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Send reminders
+        run: node scripts/send-reminders.ts ${{ inputs.test && '--test' || '' }}
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+
+      # GitHub pauses schedules after 60 days without commits: re-enable it each day.
+      - name: Keep the schedule on
+        if: github.event_name == 'schedule' && github.event.schedule == '50 * * * *'
+        continue-on-error: true
+        run: |
+          if [ "$(date -u +%H)" = "12" ]; then
+            gh api -X PUT "repos/${{ github.repository }}/actions/workflows/reminders.yml/enable"
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}
