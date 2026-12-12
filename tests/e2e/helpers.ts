@@ -45,10 +45,11 @@ export async function waitForIntro(page: Page) {
   await expect(page.getByRole('status', { name: 'C’est parti !' })).toBeHidden({ timeout: 6000 });
 }
 
-/** Home → Réviser maintenant → pick the neurology deck → intro → first card. */
+/** Home → Réviser maintenant → Neurologique → first course → intro → first card. */
 export async function startReview(page: Page) {
   await page.getByRole('link', { name: 'Réviser maintenant' }).click();
   await expect(page.getByRole('heading', { name: 'Réviser', exact: true })).toBeVisible();
+  await page.getByRole('link', { name: /Neurologique/ }).click();
   await page.getByRole('link', { name: /examen neurologique/ }).click();
   await waitForIntro(page);
 }

@@ -3,6 +3,7 @@ import { Outlet } from 'react-router';
 import { PwaPrompt } from '../ui/PwaPrompt';
 import { TabBar } from '../ui/TabBar';
 import styles from './AppLayout.module.css';
+import { useScrollMemory } from './useScrollMemory';
 
 function ScreenSkeleton() {
   return (
@@ -15,6 +16,7 @@ function ScreenSkeleton() {
 }
 
 export function AppLayout() {
+  useScrollMemory();
   return (
     <>
       <main id="main" className={styles.main}>

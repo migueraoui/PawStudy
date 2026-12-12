@@ -2,7 +2,7 @@ import { lazy, Suspense, useCallback, useEffect, useState } from 'react';
 import { HashRouter, Route, Routes } from 'react-router';
 import { domMax, LazyMotion, MotionConfig } from 'motion/react';
 import HomeScreen from '../features/home/HomeScreen';
-import DecksScreen from '../features/decks/DecksScreen';
+import DecksScreen, { DecksModuleScreen } from '../features/decks/DecksScreen';
 import { Splash } from '../features/splash/Splash';
 import { DEFAULT_DECK_ID, loadDeck } from '../content/loader';
 import { setHapticsEnabled } from '../lib/haptics';
@@ -23,6 +23,9 @@ const StatsScreen = lazy(() => import('../features/stats/StatsScreen'));
 const SettingsScreen = lazy(() => import('../features/settings/SettingsScreen'));
 const LabScreen = lazy(() => import('../features/lab/LabScreen'));
 const ReviewPicker = lazy(() => import('../features/review/ReviewPicker'));
+const ReviewModuleScreen = lazy(() =>
+  import('../features/review/ReviewPicker').then((m) => ({ default: m.ReviewModuleScreen })),
+);
 const WelcomeScreen = lazy(() => import('../features/welcome/WelcomeScreen'));
 const LoginScreen = lazy(() => import('../features/login/LoginScreen'));
 const RestoringScreen = lazy(() =>
@@ -51,7 +54,9 @@ export function AppRoutes() {
       <Route element={<AppLayout />}>
         <Route index element={<HomeScreen />} />
         <Route path="study" element={<ReviewPicker />} />
+        <Route path="study/:moduleId" element={<ReviewModuleScreen />} />
         <Route path="decks" element={<DecksScreen />} />
+        <Route path="decks/m/:moduleId" element={<DecksModuleScreen />} />
         <Route path="decks/:deckId" element={<DeckScreen />} />
         <Route path="decks/:deckId/browse" element={<BrowseScreen />} />
         <Route path="stats" element={<StatsScreen />} />

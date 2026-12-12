@@ -1,64 +1,35 @@
-import { Link } from 'react-router';
+import { useParams } from 'react-router';
 import { useCatalog } from '../../content/useContent';
 import { t } from '../../i18n';
-import { BrainIcon, HeartIcon, LungsIcon } from '../../ui/icons';
 import { Page } from '../../ui/Page';
-import { ProgressRing } from '../../ui/ProgressRing';
-import { useDueCounts } from '../home/useDueCounts';
-import styles from './DecksScreen.module.css';
+import { ModuleCourses } from '../catalog/ModuleCourses';
+import { ModuleList } from '../catalog/ModuleList';
+import { isOpen } from '../catalog/useCatalogData';
 
-const ICONS = { brain: BrainIcon, heart: HeartIcon, lungs: LungsIcon } as const;
-
-function DeckRow({ deckId, title }: { deckId: string; title: string }) {
-  const c = useDueCounts(deckId);
-  const ratio = c ? c.seen / Math.max(1, c.total) : 0;
+/** Decks tab: the modules, with a search across modules, courses and sections. */
+export default function DecksScreen() {
   return (
-    <Link to={`/decks/${deckId}`} className={styles.deck}>
-      <ProgressRing ratio={ratio} size={44} label={`${Math.round(ratio * 100)} %`} />
-      <span className={styles.deckText}>
-        <span className={styles.title}>{title}</span>
-        {c && (
-          <span className={styles.meta}>
-            {c.seen}/{c.total} {t.decks.seen} · <b className={styles.dueNew}>{c.new}</b>{' '}
-            <b className={styles.dueLearn}>{c.learning}</b>{' '}
-            <b className={styles.dueRev}>{c.review}</b>
-          </span>
-        )}
-      </span>
-      <span aria-hidden className={styles.chev}>
-        ›
-      </span>
-    </Link>
+    <Page title={t.decks.title}>
+      <ModuleList kind="decks" />
+    </Page>
   );
 }
 
-export default function DecksScreen() {
-  const modules = [...useCatalog().modules].sort((a, b) => a.order - b.order);
+/** One module's courses (Decks tab). */
+export function DecksModuleScreen() {
+  const { moduleId = '' } = useParams();
+  const mod = useCatalog().modules.find((m) => m.id === moduleId);
+  const back = { to: '/decks', label: t.catalog.allModules };
+  if (!mod || !isOpen(mod)) {
+    return (
+      <Page title={t.decks.title} back={back}>
+        <p>{t.catalog.moduleNotFound}</p>
+      </Page>
+    );
+  }
   return (
-    <Page title={t.decks.title}>
-      <ul className={styles.list}>
-        {modules.map((mod) => {
-          const Icon = ICONS[mod.icon];
-          return (
-            <li
-              key={mod.id}
-              className={mod.comingSoon ? `${styles.module} ${styles.soon}` : styles.module}
-              aria-disabled={mod.comingSoon || undefined}
-            >
-              <div className={styles.moduleHead}>
-                <span className={styles.icon}>
-                  <Icon />
-                </span>
-                <h2 className={styles.moduleTitle}>{mod.title}</h2>
-                {mod.comingSoon && <span className={styles.badge}>{t.decks.soon}</span>}
-              </div>
-              {mod.decks.map((d) => (
-                <DeckRow key={d.id} deckId={d.id} title={d.title} />
-              ))}
-            </li>
-          );
-        })}
-      </ul>
+    <Page title={mod.title} back={back}>
+      <ModuleCourses key={mod.id} kind="decks" mod={mod} />
     </Page>
   );
 }

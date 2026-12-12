@@ -12,6 +12,13 @@ test('Réviser asks for a module, then plays the intro before the first question
   await expect(page.getByRole('heading', { name: 'Cardiologie' })).toBeVisible();
   await expect(page.getByText('Bientôt').first()).toBeVisible();
 
+  // a module opens its own page with its courses (no long page of every course)
+  await expect(page.getByRole('link', { name: /examen neurologique/ })).toHaveCount(0);
+  await page.getByRole('link', { name: /Neurologique/ }).click();
+  await expect(page).toHaveURL(/#\/study\/neuro/);
+  await expect(page.getByRole('heading', { level: 1, name: 'Neurologique' })).toBeVisible();
+  await expect(page.getByRole('link', { name: /Cours 14/ })).toBeVisible();
+
   // study / free review switch
   const cram = page.getByRole('radio', { name: /Révision libre/ });
   await cram.click();

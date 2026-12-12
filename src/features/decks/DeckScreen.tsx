@@ -43,10 +43,10 @@ export default function DeckScreen() {
   if (!entry) return <Page title={t.decks.title}>{t.decks.notFound}</Page>;
 
   return (
-    <Page title={entry.deck.title}>
-      <Link to="/decks" className={styles.back}>
-        ← {entry.module.title}
-      </Link>
+    <Page
+      title={entry.deck.title}
+      back={{ to: `/decks/m/${entry.module.id}`, label: entry.module.title }}
+    >
       <div className={styles.actionsTop}>
         <Link className={styles.primary} to={`/review?deck=${deckId}`}>
           {t.decks.studyAll}

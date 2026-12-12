@@ -25,11 +25,10 @@ if (typeof window.matchMedia !== 'function') {
   });
 }
 
-// The service-worker registration hook is a build-time virtual module.
-vi.mock('virtual:pwa-register/react', () => ({
-  useRegisterSW: () => ({
-    needRefresh: [false, vi.fn()],
-    offlineReady: [false, vi.fn()],
-    updateServiceWorker: vi.fn(),
-  }),
+// The service-worker registration is a build-time virtual module.
+vi.mock('virtual:pwa-register', () => ({
+  registerSW: () => vi.fn(),
 }));
+
+// jsdom has no layout: scrolling is a no-op
+window.scrollTo = vi.fn() as unknown as typeof window.scrollTo;
