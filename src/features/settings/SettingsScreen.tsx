@@ -7,11 +7,12 @@ import { AccountCard } from '../account/AccountCard';
 import type { ThemeId, TransitionsLevel } from '../../db/types';
 import { fmt, t } from '../../i18n';
 import { prefersReducedMotion } from '../../lib/motionPrefs';
+import { browserName, isSamsungInternet, isTwa } from '../../lib/twa';
 import { THEMES } from '../../theme/themeMeta';
 import { Button } from '../../ui/Button';
 import { Page } from '../../ui/Page';
 import { NumberRow, StepsRow, SwitchRow } from './fields';
-import { RemindersSection } from './RemindersSection';
+import { APK_URL, RemindersSection } from './RemindersSection';
 import styles from './SettingsScreen.module.css';
 
 const TRANSITIONS: { id: TransitionsLevel; label: string; hint: string }[] = [
@@ -19,6 +20,14 @@ const TRANSITIONS: { id: TransitionsLevel; label: string; hint: string }[] = [
   { id: 'short', label: t.settings.transitionsShort, hint: t.settings.transitionsShortHint },
   { id: 'off', label: t.settings.transitionsOff, hint: t.settings.transitionsOffHint },
 ];
+
+/** Where the app runs, e.g. « Application Android · Chrome 143 »: helps tell what a phone uses. */
+function runningIn(): string {
+  const browser = browserName() ?? '?';
+  return isTwa()
+    ? `${t.settings.inAndroidApp} · ${browser}`
+    : fmt(t.settings.inBrowser, { browser });
+}
 
 export default function SettingsScreen() {
   const { settings, update } = useSettings();
@@ -64,6 +73,14 @@ export default function SettingsScreen() {
             </label>
           ))}
         </fieldset>
+        {isSamsungInternet() && (
+          <p className={styles.note}>
+            {t.settings.samsungDark}{' '}
+            <a href={APK_URL} download>
+              {t.settings.androidAppDownload}
+            </a>
+          </p>
+        )}
       </section>
 
       <section className={styles.section} aria-labelledby="study">
@@ -199,9 +216,10 @@ export default function SettingsScreen() {
           <div>
             <p className={styles.appName}>{t.app.name}</p>
             <p className={styles.hint}>
-              {fmt(t.app.version, { version: __APP_VERSION__ })} ·{' '}
+              {fmt(t.app.version, { version: __APP_VERSION__, build: __APP_BUILD__ })} ·{' '}
               {pwa.needRefresh ? t.pwa.settingsReady : t.pwa.settingsUpToDate}
             </p>
+            <p className={styles.hint}>{runningIn()}</p>
             <p className={styles.credits}>{t.app.credits}</p>
           </div>
         </div>

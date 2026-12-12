@@ -11,6 +11,8 @@ export default defineConfig({
   base: BASE,
   define: {
     __APP_VERSION__: JSON.stringify(pkg.version),
+    // the commit deployed, to tell from Réglages whether a phone has the latest build
+    __APP_BUILD__: JSON.stringify((process.env.GITHUB_SHA ?? 'dev').slice(0, 7)),
   },
   plugins: [
     react(),
