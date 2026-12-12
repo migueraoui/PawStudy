@@ -1,0 +1,54 @@
+// PawStudy Android app (Trusted Web Activity). Built by CI (.github/workflows/deploy.yml):
+//   VERSION_CODE=<n> ANDROID_KEYSTORE=<path> ANDROID_KEYSTORE_PASSWORD=<pw> gradle assembleRelease
+// The signing key is a repository secret only; its certificate fingerprint is in
+// public/.well-known/assetlinks.json.
+plugins {
+    id 'com.android.application'
+}
+
+def versionCodeEnv = (System.getenv('VERSION_CODE') ?: '1') as int
+def keystorePath = System.getenv('ANDROID_KEYSTORE')
+
+android {
+    namespace 'app.pawstudy.twa'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'app.pawstudy.twa'
+        minSdk 24
+        targetSdk 35
+        versionCode versionCodeEnv
+        versionName "1.0.${versionCodeEnv}"
+    }
+
+    signingConfigs {
+        release {
+            if (keystorePath) {
+                storeFile file(keystorePath)
+                storePassword System.getenv('ANDROID_KEYSTORE_PASSWORD')
+                keyAlias 'pawstudy'
+                keyPassword System.getenv('ANDROID_KEYSTORE_PASSWORD')
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (keystorePath) signingConfig signingConfigs.release
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    lint {
+        checkReleaseBuilds false
+    }
+}
+
+dependencies {
+    implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.8.0'
+}

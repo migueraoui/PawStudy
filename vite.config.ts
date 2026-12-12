@@ -45,9 +45,13 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,ico,woff2,json}'],
+        globIgnores: ['**/.well-known/**', 'push-sw.js'],
+        // daily revision reminder: shows the notification and opens the app on tap
+        importScripts: ['push-sw.js'],
         navigateFallback: `${BASE}index.html`,
-        // Firebase Hosting's reserved /__/ URLs (Google sign-in handler) must reach the network
-        navigateFallbackDenylist: [/^\/__\//],
+        // Firebase Hosting's reserved /__/ URLs (Google sign-in handler) and the
+        // Android app's Digital Asset Links file must reach the network
+        navigateFallbackDenylist: [/^\/__\//, /^\/\.well-known\//],
         cleanupOutdatedCaches: true,
       },
     }),

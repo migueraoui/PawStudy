@@ -16,8 +16,10 @@ import {
   signOut,
   type User,
 } from 'firebase/auth';
-import { doc, getDoc, getFirestore, writeBatch } from 'firebase/firestore/lite';
+import { deleteDoc, doc, getDoc, getFirestore, setDoc, writeBatch } from 'firebase/firestore/lite';
 import type { ContentSource, RemoteCatalog, RemoteDeck } from '../content/remote';
+import { isTwa } from '../lib/twa';
+import type { PushDevice } from '../notifications/push';
 import { firebaseConfig } from './config';
 import type { RemoteMain, RemoteStore } from './sync';
 
@@ -50,6 +52,12 @@ export async function finishRedirect(): Promise<void> {
 export async function signInGoogle(): Promise<void> {
   const provider = new GoogleAuthProvider();
   provider.setCustomParameters({ prompt: 'select_account' });
+  // Inside the Android app (Chrome TWA) a popup opens in a separate tab that cannot
+  // hand the result back: go through Google in the same tab instead.
+  if (isTwa()) {
+    await signInWithRedirect(auth, provider);
+    return;
+  }
   try {
     await signInWithPopup(auth, provider);
   } catch (e) {
@@ -68,6 +76,23 @@ export async function signInGoogle(): Promise<void> {
 
 export async function logOut(): Promise<void> {
   await signOut(auth);
+}
+
+/** Web Push public key for the daily reminders (written by scripts/ci-keys.ts). */
+export async function pushPublicKey(): Promise<string> {
+  const key = (await getDoc(doc(fs, 'content', 'push'))).data()?.vapidPublicKey;
+  if (typeof key !== 'string' || !key) throw new Error('push key missing');
+  return key;
+}
+
+/** This phone's address for daily reminders: users/{uid}/push/{deviceId} (scripts/send-reminders.ts). */
+export async function savePush(uid: string, id: string, device: PushDevice): Promise<void> {
+  // merge: keeps `lastSent`, written by the reminder sender
+  await setDoc(doc(fs, 'users', uid, 'push', id), device, { merge: true });
+}
+
+export async function deletePush(uid: string, id: string): Promise<void> {
+  await deleteDoc(doc(fs, 'users', uid, 'push', id));
 }
 
 /** Course content (read-only for students; see src/content/remote.ts). */

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- PawStudy paw (src/brand/logoShapes.ts), white: Android tints notification icons. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <group android:translateX="48" android:translateY="65.25">
+        <path android:fillColor="#FFFFFFFF" android:pathData="M-42,-28a10,10 0 1,0 20,0a10,10 0 1,0 -20,0ZM-22.5,-45a10.5,10.5 0 1,0 21,0a10.5,10.5 0 1,0 -21,0ZM1.5,-45a10.5,10.5 0 1,0 21,0a10.5,10.5 0 1,0 -21,0ZM22,-28a10,10 0 1,0 20,0a10,10 0 1,0 -20,0Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="24"
+            android:strokeLineJoin="round"
+            android:pathData="M-16,9L0,-13L16,9Z" />
+    </group>
+</vector>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="appName">PawStudy</string>
+    <string name="launchUrl">https://pawstudy0107.firebaseapp.com/?source=twa</string>
+    <string name="hostName">pawstudy0107.firebaseapp.com</string>
+    <string name="providerAuthority">app.pawstudy.twa.fileprovider</string>
+    <!--
+      The site this app opens full screen (no browser bar). The site confirms it
+      with /.well-known/assetlinks.json (public/.well-known/assetlinks.json).
+    -->
+    <string name="assetStatements" translatable="false">
+        [{
+            \"relation\": [\"delegate_permission/common.handle_all_urls\"],
+            \"target\": {
+                \"namespace\": \"web\",
+                \"site\": \"https://pawstudy0107.firebaseapp.com\"
+            }
+        }]
+    </string>
+</resources>

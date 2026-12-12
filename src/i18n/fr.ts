@@ -316,6 +316,17 @@ export const fr = {
     hapticsHint: 'Sur les téléphones compatibles',
     replayIntro: "Revoir l'introduction",
     about: 'À propos',
+    reminders: 'Rappels',
+    dailyReminder: 'Rappel quotidien',
+    dailyReminderHint: 'Chaque jour à {hour} h, Dr. Paw te rappelle ta révision.',
+    reminderDenied:
+      'Notifications bloquées : autorise-les pour PawStudy dans les réglages du téléphone.',
+    reminderUnsupported:
+      'Les notifications ne sont pas disponibles ici. Installe l’application Android pour les recevoir.',
+    reminderError: 'Impossible d’activer le rappel. Vérifie ta connexion et réessaie.',
+    androidApp: 'Application Android',
+    androidAppHint: 'Installe PawStudy sur ton téléphone pour recevoir les rappels.',
+    androidAppDownload: 'Télécharger l’application',
   },
   account: {
     heading: 'Compte',

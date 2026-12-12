@@ -5,6 +5,7 @@
  * Production builds never include this file (the import is compiled away).
  */
 import type { ContentSource, RemoteCatalog, RemoteDeck } from '../content/remote';
+import type { PushDevice } from '../notifications/push';
 import type { CloudUser } from './firebase';
 import type { RemoteMain, RemoteStore } from './sync';
 
@@ -12,6 +13,8 @@ const USER = 'ps.fake.user';
 const CLOUD = 'ps.fake.cloud';
 /** { catalog, decks: { [id]: { hash, json } } }: what Firestore `content/` would hold */
 const CONTENT = 'ps.fake.content';
+/** { [uid]: { [deviceId]: PushDevice } }: what Firestore `users/{uid}/push` would hold */
+const PUSH = 'ps.fake.push';
 
 const read = <T>(k: string, fallback: T): T => {
   try {
@@ -69,4 +72,22 @@ export function contentSource(): ContentSource {
     catalog: async () => get().catalog,
     deck: async (id) => get().decks[id] ?? null,
   };
+}
+
+type Push = Record<string, Record<string, PushDevice>>;
+
+export async function pushPublicKey(): Promise<string> {
+  return 'BFakeKeyForEndToEndTestsOnly';
+}
+
+export async function savePush(uid: string, id: string, device: PushDevice): Promise<void> {
+  const all = read<Push>(PUSH, {});
+  write(PUSH, { ...all, [uid]: { ...all[uid], [id]: device } });
+}
+
+export async function deletePush(uid: string, id: string): Promise<void> {
+  const all = read<Push>(PUSH, {});
+  const mine = { ...all[uid] };
+  delete mine[id];
+  write(PUSH, { ...all, [uid]: mine });
 }
