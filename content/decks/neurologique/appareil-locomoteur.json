@@ -1,0 +1,611 @@
+{
+  "schemaVersion": 1,
+  "id": "neuro.locomoteur",
+  "title": "Cours 9 · Sémiologie de l'appareil locomoteur",
+  "source": "Cours de sémiologie – Sémiologie ostéo-articulaire",
+  "sections": [
+    {
+      "id": "gen",
+      "title": "Généralités et nosologie"
+    },
+    {
+      "id": "douleur",
+      "title": "Douleur et signes fonctionnels"
+    },
+    {
+      "id": "inspection",
+      "title": "Inspection et démarche"
+    },
+    {
+      "id": "deformations",
+      "title": "Déformations pathologiques"
+    },
+    {
+      "id": "palpation",
+      "title": "Palpation"
+    },
+    {
+      "id": "cas",
+      "title": "Cas cliniques"
+    }
+  ],
+  "cards": [
+    {
+      "id": "loco.gen.pronostic",
+      "type": "qcm",
+      "section": "gen",
+      "tags": [],
+      "question": "Les maladies ostéo-articulaires :",
+      "options": [
+        "Mettent rarement en jeu le pronostic vital",
+        "Compromettent le pronostic fonctionnel",
+        "Retentissent sur l'activité professionnelle et quotidienne",
+        "Mettent habituellement en jeu le pronostic vital"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Rarement le pronostic **vital**, mais le pronostic **fonctionnel** et l'activité **professionnelle et quotidienne**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "loco.gen.meca-inflam",
+      "type": "qcm",
+      "section": "gen",
+      "tags": [],
+      "question": "En pratique clinique, on distingue :",
+      "options": [
+        "Les pathologies mécaniques : arthroses et tendinopathies",
+        "Les pathologies inflammatoires d'étiologies diverses",
+        "Les causes inflammatoires peuvent être auto-immunes, infectieuses ou métaboliques",
+        "L'arthrose est une pathologie inflammatoire auto-immune"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Mécaniques** (arthroses, tendinopathies) vs **inflammatoires** (auto-immunes, infectieuses, métaboliques).",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "loco.gen.nosologie",
+      "type": "qcm",
+      "section": "gen",
+      "tags": [],
+      "question": "Rappel nosologique — propositions justes :",
+      "options": [
+        "Arthralgie : douleur articulaire (gonalgie, scapulalgie, métatarsalgie)",
+        "Rachialgie : douleur rachidienne (cervicalgie, dorsalgie, lombalgie)",
+        "Arthrite (synovite) : atteinte inflammatoire d'une articulation",
+        "Une arthralgie implique toujours une tuméfaction articulaire"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Arthralgie** = douleur articulaire ; **rachialgie** = douleur rachidienne ; **arthrite = synovite** = inflammation articulaire (rougeur, chaleur, raideur, tuméfaction).",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "loco.gen.arthrite-cloze",
+      "type": "cloze",
+      "section": "gen",
+      "tags": [],
+      "text": "L'arthrite (ou {{c1::synovite}}) est une atteinte inflammatoire d'une articulation : rougeur, {{c2::chaleur}}, raideur, {{c3::tuméfaction}}.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "loco.gen.nombre",
+      "type": "qcm",
+      "section": "gen",
+      "tags": [],
+      "question": "Selon le nombre d'articulations touchées :",
+      "options": [
+        "Monoarthrite : une seule articulation",
+        "Oligoarthrite : moins de 4 articulations",
+        "Polyarthrite : plus de 4 articulations",
+        "Oligoarthrite : plus de 10 articulations"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Mono** = 1 ; **oligo** = < 4 ; **poly** = > 4 articulations.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "loco.gen.nombre-cloze",
+      "type": "cloze",
+      "section": "gen",
+      "tags": [],
+      "text": "Une {{c1::oligoarthrite}} touche moins de 4 articulations ; une {{c2::polyarthrite}} en touche plus de 4.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "loco.gen.vocab",
+      "type": "qcm",
+      "section": "gen",
+      "tags": [],
+      "question": "Associez chaque terme à sa localisation. Propositions justes :",
+      "options": [
+        "Gonalgie : genou",
+        "Scapulalgie : épaule",
+        "Métatarsalgie : avant-pied",
+        "Gonalgie : hanche"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Gonalgie** = genou ; **scapulalgie** = épaule ; **métatarsalgie** = métatarses (avant-pied).",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "loco.douleur.mecanique",
+      "type": "qcm",
+      "section": "douleur",
+      "tags": [],
+      "question": "Douleur articulaire de type mécanique :",
+      "options": [
+        "Elle est diurne",
+        "Elle est maximale après les efforts",
+        "Elle disparaît au repos allongé",
+        "Elle réveille le malade en seconde partie de nuit"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Mécanique : **diurne**, **maximale après l'effort**, **calmée par le repos allongé**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "loco.douleur.inflammatoire",
+      "type": "qcm",
+      "section": "douleur",
+      "tags": [],
+      "question": "Douleur articulaire de type inflammatoire :",
+      "options": [
+        "Elle est maximale en seconde partie de nuit",
+        "Elle réveille le malade",
+        "Elle s'accompagne d'un dérouillage matinal",
+        "Il faut préciser le nombre de réveils nocturnes et la durée du dérouillage",
+        "Elle disparaît au repos allongé"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Inflammatoire : **seconde partie de nuit**, **réveils nocturnes**, **dérouillage matinal** (en préciser la durée).",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "loco.douleur.derouillage-cloze",
+      "type": "cloze",
+      "section": "douleur",
+      "tags": [],
+      "text": "Dans la douleur inflammatoire, on observe un enraidissement articulaire au réveil qui disparaît progressivement : c'est le {{c1::dérouillage matinal}}.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "loco.douleur.eva-cloze",
+      "type": "cloze",
+      "section": "douleur",
+      "tags": [],
+      "text": "La douleur peut être évaluée sur une {{c1::échelle visuelle analogique}} (EVA).",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "loco.douleur.osseuse",
+      "type": "qcm",
+      "section": "douleur",
+      "tags": [],
+      "question": "La douleur osseuse est observée au cours :",
+      "options": [
+        "Des fractures",
+        "Des infections osseuses (ostéomyélite aiguë)",
+        "Des tumeurs osseuses, le plus souvent malignes secondaires",
+        "Des tendinopathies"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Douleur osseuse : **fractures**, **ostéomyélite aiguë**, **tumeurs osseuses** (surtout **métastases**).",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "loco.douleur.diff-neuro",
+      "type": "qcm",
+      "section": "douleur",
+      "tags": [],
+      "question": "Diagnostic différentiel : douleur neurologique (névralgie) :",
+      "options": [
+        "Elle accompagne l'atteinte d'un tronc nerveux",
+        "Sa topographie correspond à la distribution sensitive du nerf",
+        "L'exemple type est la névralgie sciatique",
+        "Dans la sciatique, la cause est en fait vertébrale",
+        "Sa topographie est strictement articulaire"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Névralgie : topographie du **territoire sensitif du nerf** ; exemple : **sciatique**, de cause **vertébrale**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "loco.douleur.diff-vasc",
+      "type": "qcm",
+      "section": "douleur",
+      "tags": [],
+      "question": "Diagnostic différentiel : douleur d'origine vasculaire :",
+      "options": [
+        "La claudication intermittente de l'artérite oblitérante des membres inférieurs en est l'exemple artériel",
+        "Elle réalise une crampe sans contracture apparaissant à la marche",
+        "Elle disparaît au repos",
+        "La phlébite donne une douleur d'origine veineuse",
+        "Elle s'aggrave au repos et disparaît à la marche"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Artérielle : **claudication intermittente** (crampe **à la marche**, cède **au repos**) ; veineuse : **phlébite**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "loco.douleur.gene",
+      "type": "qcm",
+      "section": "douleur",
+      "tags": [],
+      "question": "La gêne fonctionnelle :",
+      "options": [
+        "Est souvent due à la raideur par contracture des muscles péri-articulaires",
+        "Peut être une sensation subjective de perte de force accompagnant la douleur",
+        "Peut se traduire par une boiterie ou un dérobement du membre inférieur",
+        "Peut se traduire par une impossibilité de lever le bras"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Gêne fonctionnelle : **raideur** (contracture péri-articulaire), **perte de force subjective** objectivée (boiterie, dérobement, impossibilité de lever le bras).",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "loco.douleur.rapportee",
+      "type": "qcm",
+      "section": "douleur",
+      "tags": [],
+      "question": "La douleur rapportée :",
+      "options": [
+        "Est due à une affection à distance des membres",
+        "Exemple : douleur du bord interne du membre supérieur gauche dans l'angine de poitrine",
+        "Exemple : douleur des deux membres supérieurs lors de l'infarctus du myocarde",
+        "Traduit toujours une lésion de l'articulation douloureuse"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Douleur **rapportée** : cause **à distance** (angor : bord interne du MS gauche ; IDM : deux MS).",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "loco.inspection.points",
+      "type": "qcm",
+      "section": "inspection",
+      "tags": [],
+      "question": "L'inspection de l'appareil locomoteur s'intéresse :",
+      "options": [
+        "À la coloration des téguments (rougeur de l'inflammation)",
+        "Aux tuméfactions articulaires (synovite et/ou épanchement)",
+        "Aux déformations osseuses ou articulaires",
+        "Aux attitudes vicieuses réductibles ou irréductibles",
+        "À la recherche du choc rotulien"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Inspection : **coloration**, **tuméfactions**, **déformations** (osseuses : Paget ; articulaires : polyarthrite), **attitudes vicieuses**, **démarche**. Le choc rotulien relève de la **palpation**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "loco.inspection.paget-cloze",
+      "type": "cloze",
+      "section": "inspection",
+      "tags": [],
+      "text": "Les déformations peuvent être osseuses, comme dans la maladie de {{c1::Paget}}, ou articulaires, comme dans la {{c2::polyarthrite}}.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "loco.inspection.claudication",
+      "type": "qcm",
+      "section": "inspection",
+      "tags": [],
+      "question": "La claudication (boiterie) peut être secondaire :",
+      "options": [
+        "À une douleur réduisant la période d'appui du côté douloureux",
+        "À un raccourcissement d'un membre",
+        "À une réduction de la mobilité articulaire (capsule, ligaments, tendons)",
+        "À une atteinte neurologique (cérébelleuse, polynévrite)"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Boiterie : **douleur** (appui raccourci), **raccourcissement**, **raideur articulaire**, **atteinte neurologique**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "loco.inspection.claud-cloze",
+      "type": "cloze",
+      "section": "inspection",
+      "tags": [],
+      "text": "Dans la boiterie d'origine douloureuse, la période d'{{c1::appui}} est diminuée du côté du membre douloureux.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "loco.deformations.varus-valgus",
+      "type": "qcm",
+      "section": "deformations",
+      "tags": [],
+      "question": "Déformations — propositions justes :",
+      "options": [
+        "Varus : déviation anormale du membre vers la ligne médiane (en dedans)",
+        "Valgus : déviation anormale du membre à l'opposé de la ligne médiane (en dehors)",
+        "Équin : le pied pointe vers le bas",
+        "Talus : le pied pointe vers le haut, le talon repose sur le sol",
+        "Varus : déviation en dehors de la ligne médiane"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Varus** = en dedans ; **valgus** = en dehors ; **équin** = pied vers le bas ; **talus** = pied vers le haut.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "loco.deformations.varus-cloze",
+      "type": "cloze",
+      "section": "deformations",
+      "tags": [],
+      "text": "Le {{c1::varus}} est une déviation du membre vers la ligne médiane ; le {{c2::valgus}} est une déviation à l'opposé de la ligne médiane.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "loco.deformations.equin",
+      "type": "qcm",
+      "section": "deformations",
+      "tags": [],
+      "question": "Déformation en équin :",
+      "options": [
+        "Le pied pointe vers le bas",
+        "Le pied n'est plus à angle droit sur la jambe",
+        "Le talon repose sur le sol par sa partie la plus distale",
+        "Le pied pointe vers le haut"
+      ],
+      "answers": [0, 1],
+      "explanation": "**Équin** : pied vers le **bas**, plus à angle droit. Le talon en appui distal et le pied vers le haut définissent le **talus**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "loco.deformations.pied-bot",
+      "type": "qcm",
+      "section": "deformations",
+      "tags": [],
+      "question": "Le pied bot :",
+      "options": [
+        "Peut être congénital ou acquis (notamment après un traumatisme)",
+        "Est le plus souvent de type varus équin",
+        "Est beaucoup plus rarement de type talus valgus",
+        "Est le plus souvent de type talus valgus"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Pied bot : **congénital ou acquis**, le plus souvent **varus équin**, rarement talus valgus.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "loco.deformations.pied-bot-cloze",
+      "type": "cloze",
+      "section": "deformations",
+      "tags": [],
+      "text": "Le pied bot est le plus souvent de type {{c1::varus équin}}, beaucoup plus rarement de type {{c2::talus valgus}}.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "loco.palpation.principes",
+      "type": "qcm",
+      "section": "palpation",
+      "tags": [],
+      "question": "La palpation ostéo-articulaire :",
+      "options": [
+        "Doit être comparative (droite/gauche)",
+        "Recherche une augmentation de la chaleur locale",
+        "Précise les repères anatomiques et leur caractère douloureux",
+        "Compare la mobilisation passive et active",
+        "Doit être réalisée d'un seul côté pour gagner du temps"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Palpation : **comparative**, **chaleur locale**, **repères** douloureux, douleurs aux mouvements (**passif vs actif**).",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "loco.palpation.laxite",
+      "type": "qcm",
+      "section": "palpation",
+      "tags": [],
+      "question": "La palpation recherche aussi :",
+      "options": [
+        "Des mouvements anormaux ou une laxité témoignant d'une destruction ligamentaire",
+        "Un mouvement de tiroir au genou",
+        "Une raideur articulaire (limitation de la mobilité)",
+        "Un épanchement articulaire"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Palpation : **laxité** (tiroir au genou = lésion ligamentaire), **raideur**, **épanchement** (choc rotulien).",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "loco.palpation.raideur",
+      "type": "qcm",
+      "section": "palpation",
+      "tags": [],
+      "question": "La raideur articulaire :",
+      "options": [
+        "Est une limitation de la mobilité articulaire",
+        "Lorsqu'elle est ancienne, peut s'accompagner d'une amyotrophie",
+        "Est une mobilité excessive de l'articulation",
+        "Témoigne toujours d'une rupture ligamentaire"
+      ],
+      "answers": [0, 1],
+      "explanation": "Raideur = **limitation de la mobilité** ; ancienne → **amyotrophie**. La mobilité excessive est une **laxité**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "loco.palpation.choc-rotulien",
+      "type": "qcm",
+      "section": "palpation",
+      "tags": [],
+      "question": "Recherche du choc rotulien :",
+      "options": [
+        "Le membre est en extension et en relâchement musculaire",
+        "L'examinateur empaume le cul-de-sac sous-quadricipital et le cul-de-sac inférieur",
+        "Avec l'index, il appuie brusquement sur la face antérieure de la rotule",
+        "Il confirme un épanchement liquidien intra-articulaire du genou",
+        "Le genou doit être fléchi à 90°"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Choc rotulien : genou **en extension et relâché**, les deux culs-de-sac empaumés, **pression brusque** sur la rotule → **épanchement** du genou.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "loco.palpation.ponction-cloze",
+      "type": "cloze",
+      "section": "palpation",
+      "tags": [],
+      "text": "L'épanchement intra-articulaire du genou est vérifié par la recherche du {{c1::choc rotulien}} ; sa nature est précisée par la {{c2::ponction articulaire}}.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "loco.palpation.tiroir-cloze",
+      "type": "cloze",
+      "section": "palpation",
+      "tags": [],
+      "text": "Un mouvement de {{c1::tiroir}} au genou témoigne d'une destruction ligamentaire.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "loco.cas.cas-inflam",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Une femme de 45 ans se plaint de douleurs des mains qui la réveillent vers 4 h du matin et d'une raideur au réveil durant une heure. Plusieurs articulations interphalangiennes des deux mains sont tuméfiées (plus de 4). Quelles propositions sont justes ?",
+      "options": [
+        "La douleur est de type inflammatoire",
+        "Il s'agit d'une polyarthrite",
+        "La raideur matinale correspond au dérouillage matinal, dont on précise la durée",
+        "On précise le nombre de réveils nocturnes",
+        "Il s'agit d'une douleur mécanique"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Douleur de **seconde partie de nuit** + **dérouillage matinal** = **inflammatoire** ; **> 4 articulations** = **polyarthrite**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "loco.cas.cas-meca",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un homme de 65 ans a mal au genou droit en fin de journée, surtout après la marche ; la douleur disparaît la nuit au repos allongé. Quelles propositions sont justes ?",
+      "options": [
+        "La douleur est de type mécanique",
+        "Le terme « gonalgie » désigne cette douleur",
+        "L'arthrose fait partie des pathologies mécaniques",
+        "Il faut s'attendre à un dérouillage matinal prolongé"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Douleur **diurne**, **après l'effort**, calmée au **repos** = **mécanique** ; douleur du genou = **gonalgie** ; arthrose = pathologie **mécanique**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "loco.cas.cas-genou",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un jeune homme a un genou gauche augmenté de volume après une chute. Genou en extension et relâché, l'appui brusque sur la rotule provoque un choc. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'un choc rotulien",
+        "Il traduit un épanchement intra-articulaire",
+        "La nature de l'épanchement sera précisée par la ponction articulaire",
+        "Il faut aussi rechercher un mouvement de tiroir (lésion ligamentaire)",
+        "Le choc rotulien témoigne d'une fracture de rotule"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Augmentation de volume + **choc rotulien** → **épanchement** ; ponction pour la nature ; en traumatologie, rechercher une **laxité** (tiroir).",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "loco.cas.cas-claudication",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un fumeur de 60 ans ressent une crampe du mollet après 200 m de marche, qui disparaît en quelques minutes à l'arrêt. L'examen articulaire est normal. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une claudication intermittente",
+        "Elle évoque une artérite oblitérante des membres inférieurs",
+        "C'est un diagnostic différentiel de la douleur ostéo-articulaire",
+        "La douleur est d'origine articulaire mécanique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Crampe **à la marche** cédant **au repos** = **claudication intermittente** d'origine **artérielle** (AOMI), diagnostic différentiel.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "loco.cas.cas-angor",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un homme de 58 ans consulte pour une douleur du bord interne du bras gauche survenant à l'effort. L'examen de l'épaule et du coude est normal. Quelles propositions sont justes ?",
+      "options": [
+        "Il peut s'agir d'une douleur rapportée",
+        "Une angine de poitrine doit être évoquée",
+        "Cette douleur peut être d'origine extra-articulaire",
+        "Il s'agit forcément d'une arthrite du coude"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Bord interne du **MS gauche** à l'effort, examen articulaire normal → **douleur rapportée** d'**angor**.",
+      "source": {
+        "page": 2
+      }
+    }
+  ]
+}

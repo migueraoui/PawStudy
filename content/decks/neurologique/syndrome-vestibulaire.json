@@ -1,0 +1,689 @@
+{
+  "schemaVersion": 1,
+  "id": "neuro.vestibulaire",
+  "title": "Cours 6 · Syndrome vestibulaire",
+  "source": "Cours de sémiologie 3e année – Syndrome vestibulaire",
+  "sections": [
+    {
+      "id": "def",
+      "title": "Définition et physiologie"
+    },
+    {
+      "id": "signes",
+      "title": "Vertige et nystagmus"
+    },
+    {
+      "id": "periph",
+      "title": "Syndrome vestibulaire périphérique"
+    },
+    {
+      "id": "central",
+      "title": "Syndrome vestibulaire central"
+    },
+    {
+      "id": "conduite",
+      "title": "Examens et conduite à tenir"
+    },
+    {
+      "id": "cas",
+      "title": "Cas cliniques"
+    }
+  ],
+  "cards": [
+    {
+      "id": "vest.def.definition",
+      "type": "qcm",
+      "section": "def",
+      "tags": [],
+      "question": "Le syndrome vestibulaire :",
+      "options": [
+        "Est un ensemble de symptômes dus à une atteinte du système vestibulaire",
+        "Se manifeste par des vertiges",
+        "Se manifeste par un déséquilibre postural",
+        "Comporte un nystagmus",
+        "Est toujours d'origine centrale"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Atteinte du **système vestibulaire** (labyrinthe, nerf vestibulaire, noyaux vestibulaires) → **vertiges**, **déséquilibre postural** et **nystagmus**. Il peut être **périphérique** ou **central**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "vest.def.structures-def",
+      "type": "qcm",
+      "section": "def",
+      "tags": [],
+      "question": "Selon la définition du cours, le système vestibulaire comprend :",
+      "options": [
+        "Le labyrinthe",
+        "Le nerf vestibulaire",
+        "Les noyaux vestibulaires",
+        "Le faisceau pyramidal",
+        "Le locus niger"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Le système vestibulaire comprend le **labyrinthe**, le **nerf vestibulaire** et les **noyaux vestibulaires**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "vest.def.composantes",
+      "type": "qcm",
+      "section": "def",
+      "tags": [],
+      "question": "Composantes du système vestibulaire :",
+      "options": [
+        "Les canaux semi-circulaires",
+        "Les otoconies du labyrinthe",
+        "Les noyaux vestibulaires",
+        "Les connexions cérébelleuses",
+        "Les noyaux gris centraux"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Composantes : **canaux semi-circulaires**, **otoconies** du labyrinthe, **nerf vestibulaire**, **noyaux vestibulaires** et **connexions cérébelleuses**.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "vest.def.fonctions",
+      "type": "qcm",
+      "section": "def",
+      "tags": [],
+      "question": "Le système vestibulaire assure :",
+      "options": [
+        "L'équilibre statique",
+        "La coordination oculaire",
+        "La perception de la position de la tête dans l'espace",
+        "L'audition",
+        "La sensibilité thermo-algique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Fonctions : **équilibre statique**, **coordination oculaire** et **perception de la position de la tête** dans l'espace.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "vest.def.synergie",
+      "type": "qcm",
+      "section": "def",
+      "tags": [],
+      "question": "Le système vestibulaire fonctionne en synergie avec :",
+      "options": ["La vision", "La proprioception", "L'olfaction", "Le goût"],
+      "answers": [0, 1],
+      "explanation": "Il fonctionne en synergie avec la **vision** et la **proprioception** pour maintenir l'équilibre.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "vest.def.role-cloze",
+      "type": "cloze",
+      "section": "def",
+      "tags": [],
+      "text": "Le système vestibulaire joue un rôle essentiel dans le maintien de l'{{c1::équilibre}} et la {{c2::stabilité posturale}}, en intégrant les informations {{c3::sensorielles}} et en adaptant les réponses {{c4::motrices}}.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "vest.def.importance-cloze",
+      "type": "cloze",
+      "section": "def",
+      "tags": [],
+      "text": "Il est crucial de distinguer les formes {{c1::périphériques}} des formes {{c2::centrales}} pour établir un diagnostic précis et une prise en charge thérapeutique adaptée.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "vest.signes.vertige-def",
+      "type": "qcm",
+      "section": "signes",
+      "tags": [],
+      "question": "Le vertige :",
+      "options": [
+        "Est une sensation illusoire de mouvement",
+        "Est souvent rotatoire",
+        "Peut être déclenché par les changements de position",
+        "Est une perte de connaissance brève",
+        "Est un mouvement oculaire involontaire"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Le vertige est une **sensation illusoire de mouvement**, souvent **rotatoire**, parfois **déclenchée par les changements de position**. Le mouvement oculaire rythmique est le nystagmus.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "vest.signes.vertige-signes",
+      "type": "qcm",
+      "section": "signes",
+      "tags": [],
+      "question": "Le vertige peut s'accompagner de :",
+      "options": ["Nausées", "Vomissements", "Sueurs", "Sentiment de chute", "Fièvre"],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Signes d'accompagnement : **nausées, vomissements, sueurs** et **sentiment de chute**.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "vest.signes.vertige-cloze",
+      "type": "cloze",
+      "section": "signes",
+      "tags": [],
+      "text": "Le vertige est une sensation {{c1::illusoire}} de mouvement, souvent {{c2::rotatoire}}, accompagnée de nausées, de vomissements, de sueurs et d'un sentiment de {{c3::chute}}.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "vest.signes.nystagmus-def",
+      "type": "qcm",
+      "section": "signes",
+      "tags": [],
+      "question": "Le nystagmus vestibulaire :",
+      "options": [
+        "Est un mouvement oculaire rythmique",
+        "Est involontaire",
+        "Comporte une phase lente et une phase rapide",
+        "Est un mouvement oculaire volontaire",
+        "Ne comporte qu'une seule phase"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Nystagmus : mouvement oculaire **rythmique involontaire** avec une **phase lente** et une **phase rapide**.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "vest.signes.nystagmus-cloze",
+      "type": "cloze",
+      "section": "signes",
+      "tags": [],
+      "text": "Le nystagmus est un mouvement oculaire {{c1::rythmique}} {{c2::involontaire}} avec une phase {{c3::lente}} et une phase {{c4::rapide}}.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "vest.signes.nystagmus-caract",
+      "type": "qcm",
+      "section": "signes",
+      "tags": [],
+      "question": "Caractéristiques du nystagmus vestibulaire :",
+      "options": [
+        "Il est amplifié par le regard vers le côté de la phase rapide",
+        "Il est diminué par la fixation visuelle",
+        "Il aide à différencier les formes périphériques des formes centrales",
+        "Il est augmenté par la fixation visuelle",
+        "Il est amplifié par le regard vers le côté de la phase lente"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Le nystagmus est **amplifié par le regard vers le côté rapide** et **diminué par la fixation visuelle** ; c'est un signe important pour **différencier périphérique et central**.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "vest.signes.nystagmus-direction",
+      "type": "qcm",
+      "section": "signes",
+      "tags": [],
+      "question": "Direction du nystagmus :",
+      "options": [
+        "Il est horizontal dans les formes périphériques",
+        "Il peut être torsional dans les formes centrales",
+        "Il peut être vertical dans les formes centrales",
+        "Un nystagmus vertical oriente vers une forme périphérique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Nystagmus **horizontal** → forme **périphérique** ; **vertical ou torsional** → forme **centrale**.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "vest.signes.nystagmus-fixation-cloze",
+      "type": "cloze",
+      "section": "signes",
+      "tags": [],
+      "text": "Le nystagmus vestibulaire est amplifié par le regard vers le côté {{c1::rapide}} et diminué par la {{c2::fixation visuelle}}.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "vest.signes.triade",
+      "type": "qcm",
+      "section": "signes",
+      "tags": [],
+      "question": "Le syndrome vestibulaire se reconnaît par :",
+      "options": [
+        "Un vertige",
+        "Un déséquilibre",
+        "Un nystagmus",
+        "Une raideur de nuque",
+        "Une hypertonie plastique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Résumé : le syndrome vestibulaire se reconnaît par **vertige, déséquilibre et nystagmus**.",
+      "source": {
+        "page": 17
+      }
+    },
+    {
+      "id": "vest.periph.svp-symptomes",
+      "type": "qcm",
+      "section": "periph",
+      "tags": [],
+      "question": "Le syndrome vestibulaire périphérique provoque :",
+      "options": [
+        "Des vertiges rotatoires intenses",
+        "Un déséquilibre latéralisé",
+        "Un nystagmus horizontal",
+        "Des nausées fréquentes",
+        "Un nystagmus vertical"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "SVP : **vertiges rotatoires intenses**, **déséquilibre latéralisé**, **nystagmus horizontal** et **nausées** fréquentes.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "vest.periph.svp-caract",
+      "type": "qcm",
+      "section": "periph",
+      "tags": [],
+      "question": "Dans le syndrome vestibulaire périphérique :",
+      "options": [
+        "Les symptômes sont souvent aggravés par les changements de position",
+        "Le vertige est brutal",
+        "Le vertige est isolé, sans signes neurologiques centraux",
+        "Une ataxie et des troubles oculomoteurs sont habituels",
+        "Le vertige est discret"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "SVP : vertige **brutal et isolé**, **sans signes neurologiques centraux**, aggravé par les **changements de position**. Le vertige discret avec ataxie évoque une forme centrale.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "vest.periph.svp-cloze",
+      "type": "cloze",
+      "section": "periph",
+      "tags": [],
+      "text": "Le syndrome vestibulaire périphérique provoque des vertiges {{c1::rotatoires intenses}}, un déséquilibre {{c2::latéralisé}}, un nystagmus {{c3::horizontal}} et des nausées fréquentes.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "vest.periph.svp-examen",
+      "type": "qcm",
+      "section": "periph",
+      "tags": [],
+      "question": "L'examen clinique d'un syndrome vestibulaire périphérique peut inclure :",
+      "options": [
+        "Le test de Romberg",
+        "L'épreuve des index",
+        "La recherche du signe de Kernig",
+        "La manœuvre de Mingazzini"
+      ],
+      "answers": [0, 1],
+      "explanation": "L'examen inclut le **test de Romberg** et l'**épreuve des index** pour évaluer l'orientation et l'équilibre.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "vest.periph.svp-causes",
+      "type": "qcm",
+      "section": "periph",
+      "tags": [],
+      "question": "Causes principales du syndrome vestibulaire périphérique :",
+      "options": [
+        "La névrite vestibulaire",
+        "La maladie de Ménière",
+        "La sclérose en plaques",
+        "L'infarctus du tronc cérébral",
+        "Les tumeurs du cervelet"
+      ],
+      "answers": [0, 1],
+      "explanation": "Causes périphériques : **névrite vestibulaire** et **maladie de Ménière**. SEP, accidents vasculaires du tronc et tumeurs sont des causes **centrales**.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "vest.periph.nevrite",
+      "type": "qcm",
+      "section": "periph",
+      "tags": [],
+      "question": "La névrite vestibulaire aiguë :",
+      "options": [
+        "Est une cause fréquente de syndrome vestibulaire périphérique",
+        "Provoque un vertige soudain",
+        "Donne un vertige isolé, sans signes neurologiques associés",
+        "Associe une surdité progressive et des acouphènes",
+        "Est une cause de syndrome vestibulaire central"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Névrite vestibulaire aiguë : cause **fréquente**, vertige **soudain et isolé**, **sans signes neurologiques**. Surdité + acouphènes → maladie de Ménière.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "vest.periph.meniere",
+      "type": "qcm",
+      "section": "periph",
+      "tags": [],
+      "question": "La maladie de Ménière est caractérisée par :",
+      "options": [
+        "Des vertiges récurrents",
+        "Une surdité progressive",
+        "Des acouphènes",
+        "Un nystagmus vertical",
+        "Des signes neurologiques centraux"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Ménière : **vertiges récurrents**, **surdité progressive** et **acouphènes** ; c'est une cause **périphérique**.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "vest.periph.meniere-cloze",
+      "type": "cloze",
+      "section": "periph",
+      "tags": [],
+      "text": "La maladie de Ménière associe des vertiges {{c1::récurrents}}, une {{c2::surdité progressive}} et des {{c3::acouphènes}}.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "vest.periph.nevrite-cloze",
+      "type": "cloze",
+      "section": "periph",
+      "tags": [],
+      "text": "La {{c1::névrite vestibulaire}} aiguë provoque un vertige soudain et isolé, sans signes neurologiques associés.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "vest.central.svc-symptomes",
+      "type": "qcm",
+      "section": "central",
+      "tags": [],
+      "question": "Le syndrome vestibulaire central s'accompagne de :",
+      "options": [
+        "Vertiges discrets",
+        "Déséquilibre multidirectionnel",
+        "Nystagmus vertical ou torsional",
+        "Vertiges rotatoires intenses et isolés",
+        "Déséquilibre latéralisé"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "SVC : **vertiges discrets**, **déséquilibre multidirectionnel**, **nystagmus vertical ou torsional**.",
+      "source": {
+        "page": 13
+      }
+    },
+    {
+      "id": "vest.central.svc-associes",
+      "type": "qcm",
+      "section": "central",
+      "tags": [],
+      "question": "Signes pouvant être associés à un syndrome vestibulaire central :",
+      "options": [
+        "Troubles oculomoteurs",
+        "Ataxie",
+        "Autres signes neurologiques centraux",
+        "Absence de tout signe neurologique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Le SVC peut inclure des **troubles oculomoteurs**, une **ataxie** et d'autres **signes neurologiques centraux**.",
+      "source": {
+        "page": 13
+      }
+    },
+    {
+      "id": "vest.central.svc-cloze",
+      "type": "cloze",
+      "section": "central",
+      "tags": [],
+      "text": "Le syndrome vestibulaire central s'accompagne de vertiges {{c1::discrets}}, d'un déséquilibre {{c2::multidirectionnel}} et d'un nystagmus {{c3::vertical ou torsional}}.",
+      "source": {
+        "page": 13
+      }
+    },
+    {
+      "id": "vest.central.svc-causes",
+      "type": "qcm",
+      "section": "central",
+      "tags": [],
+      "question": "Causes principales du syndrome vestibulaire central :",
+      "options": [
+        "Les infarctus du tronc cérébral",
+        "Les hémorragies du tronc cérébral",
+        "La sclérose en plaques",
+        "Les tumeurs du tronc cérébral ou du cervelet",
+        "La névrite vestibulaire"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Causes centrales : **vasculaires** (infarctus, hémorragies du tronc), **sclérose en plaques**, **tumeurs** du tronc ou du cervelet.",
+      "source": {
+        "page": 14
+      }
+    },
+    {
+      "id": "vest.central.sep-cloze",
+      "type": "cloze",
+      "section": "central",
+      "tags": [],
+      "text": "La {{c1::sclérose en plaques}} peut provoquer des lésions au niveau des {{c2::noyaux vestibulaires}}.",
+      "source": {
+        "page": 14
+      }
+    },
+    {
+      "id": "vest.central.vasc-cloze",
+      "type": "cloze",
+      "section": "central",
+      "tags": [],
+      "text": "Les causes vasculaires de syndrome vestibulaire central incluent les {{c1::infarctus}} et les {{c2::hémorragies}} du {{c3::tronc cérébral}}.",
+      "source": {
+        "page": 14
+      }
+    },
+    {
+      "id": "vest.central.orientent-central",
+      "type": "qcm",
+      "section": "central",
+      "tags": [],
+      "question": "Orientent vers un syndrome vestibulaire CENTRAL :",
+      "options": [
+        "Nystagmus torsional",
+        "Déséquilibre multidirectionnel",
+        "Ataxie associée",
+        "Vertige rotatoire intense et isolé",
+        "Nystagmus horizontal sans autre signe"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Central : nystagmus **vertical/torsional**, déséquilibre **multidirectionnel**, signes **associés** (ataxie, troubles oculomoteurs).",
+      "source": {
+        "page": 13
+      }
+    },
+    {
+      "id": "vest.central.orientent-periph",
+      "type": "qcm",
+      "section": "central",
+      "tags": [],
+      "question": "Orientent vers un syndrome vestibulaire PÉRIPHÉRIQUE :",
+      "options": [
+        "Vertige rotatoire intense et brutal",
+        "Déséquilibre latéralisé",
+        "Nystagmus horizontal",
+        "Absence de signes neurologiques centraux",
+        "Nystagmus vertical"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Périphérique : vertige **rotatoire intense, brutal, isolé**, déséquilibre **latéralisé**, nystagmus **horizontal**, **pas de signes centraux**.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "vest.central.desequilibre-cloze",
+      "type": "cloze",
+      "section": "central",
+      "tags": [],
+      "text": "Le déséquilibre est {{c1::latéralisé}} dans le syndrome vestibulaire périphérique et {{c2::multidirectionnel}} dans le syndrome vestibulaire central.",
+      "source": {
+        "page": 13
+      }
+    },
+    {
+      "id": "vest.conduite.tests",
+      "type": "qcm",
+      "section": "conduite",
+      "tags": [],
+      "question": "Tests cliniques vestibulaires utiles pour évaluer l'équilibre :",
+      "options": [
+        "Le signe de Romberg",
+        "L'épreuve des index",
+        "La marche en étoile de Babinski-Weill",
+        "Le signe de Babinski",
+        "Le signe de Brudzinski"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Tests vestibulaires : **Romberg**, **épreuve des index**, **marche en étoile de Babinski-Weill**. Le signe de Babinski (cutané plantaire) explore le faisceau pyramidal.",
+      "source": {
+        "page": 16
+      }
+    },
+    {
+      "id": "vest.conduite.babinski-weill-cloze",
+      "type": "cloze",
+      "section": "conduite",
+      "tags": [],
+      "text": "La marche en étoile de {{c1::Babinski-Weill}} est un test utile pour évaluer l'équilibre et orienter le diagnostic.",
+      "source": {
+        "page": 16
+      }
+    },
+    {
+      "id": "vest.conduite.conduite",
+      "type": "qcm",
+      "section": "conduite",
+      "tags": [],
+      "question": "Pour confirmer l'origine d'un syndrome vestibulaire et guider le traitement étiologique, sont essentiels :",
+      "options": [
+        "L'examen neurologique",
+        "Les tests vestibulaires",
+        "L'IRM",
+        "La ponction lombaire systématique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Conduite : **examen neurologique**, **tests vestibulaires** et **IRM** pour confirmer l'origine et guider le **traitement étiologique**.",
+      "source": {
+        "page": 17
+      }
+    },
+    {
+      "id": "vest.conduite.conduite-cloze",
+      "type": "cloze",
+      "section": "conduite",
+      "tags": [],
+      "text": "L'examen neurologique, les tests vestibulaires et l'{{c1::IRM}} sont essentiels pour confirmer l'origine et guider le traitement {{c2::étiologique}}.",
+      "source": {
+        "page": 17
+      }
+    },
+    {
+      "id": "vest.cas.cas-nevrite",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un homme de 35 ans présente depuis la veille un vertige rotatoire brutal et intense avec nausées et vomissements. On note un nystagmus horizontal et un déséquilibre latéralisé. Le reste de l'examen neurologique est normal. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'un syndrome vestibulaire périphérique",
+        "Une névrite vestibulaire aiguë est compatible",
+        "L'absence de signes neurologiques centraux oriente vers une forme périphérique",
+        "Le nystagmus horizontal oriente vers une forme centrale",
+        "Le tableau évoque une maladie de Ménière car il est isolé"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Vertige **brutal, intense, isolé**, nystagmus **horizontal**, déséquilibre **latéralisé**, examen neurologique normal → **SVP**, évoquant une **névrite vestibulaire aiguë**.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "vest.cas.cas-meniere",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Une femme de 42 ans décrit des crises répétées de vertige rotatoire, avec des bourdonnements d'oreille et une baisse progressive de l'audition. L'examen neurologique est normal. Quelles propositions sont justes ?",
+      "options": [
+        "Le tableau évoque une maladie de Ménière",
+        "Les bourdonnements d'oreille correspondent à des acouphènes",
+        "Il s'agit d'une cause de syndrome vestibulaire périphérique",
+        "Une sclérose en plaques est la cause la plus probable",
+        "Le caractère récurrent oriente vers une névrite vestibulaire"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Vertiges récurrents + surdité progressive + acouphènes** → **maladie de Ménière**, cause **périphérique**.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "vest.cas.cas-central",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un homme de 68 ans hypertendu consulte pour une instabilité. Il décrit des vertiges discrets ; on retrouve un déséquilibre multidirectionnel, un nystagmus vertical, une ataxie et des troubles oculomoteurs. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'un syndrome vestibulaire central",
+        "Une cause vasculaire du tronc cérébral doit être recherchée",
+        "L'IRM fait partie des examens essentiels",
+        "Une névrite vestibulaire est l'hypothèse la plus probable",
+        "Le nystagmus vertical oriente vers une forme périphérique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Vertiges **discrets**, déséquilibre **multidirectionnel**, nystagmus **vertical**, **ataxie** et troubles oculomoteurs → **SVC** ; rechercher une cause **vasculaire** (infarctus/hémorragie du tronc) par **IRM**.",
+      "source": {
+        "page": 14
+      }
+    },
+    {
+      "id": "vest.cas.cas-sep",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Une femme de 28 ans présente un déséquilibre multidirectionnel avec un nystagmus torsional. Une sclérose en plaques est suspectée. Quelles propositions sont justes ?",
+      "options": [
+        "Le tableau est celui d'un syndrome vestibulaire central",
+        "La SEP peut léser les noyaux vestibulaires",
+        "Le nystagmus torsional oriente vers une forme centrale",
+        "Le déséquilibre multidirectionnel est typique d'une forme périphérique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Nystagmus **torsional** + déséquilibre **multidirectionnel** → **central** ; la **SEP** peut léser les **noyaux vestibulaires**.",
+      "source": {
+        "page": 14
+      }
+    }
+  ]
+}

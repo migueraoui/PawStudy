@@ -1,0 +1,1108 @@
+{
+  "schemaVersion": 1,
+  "id": "neuro.cutanee",
+  "title": "Cours 14 · Sémiologie cutanée",
+  "source": "Cours de sémiologie – Sémiologie cutanée",
+  "sections": [
+    {
+      "id": "anat",
+      "title": "Rappel anatomo-physiologique"
+    },
+    {
+      "id": "interro",
+      "title": "Interrogatoire"
+    },
+    {
+      "id": "examen",
+      "title": "Inspection et palpation"
+    },
+    {
+      "id": "teinte",
+      "title": "Modifications de la teinte"
+    },
+    {
+      "id": "primaires",
+      "title": "Lésions primaires"
+    },
+    {
+      "id": "secondaires",
+      "title": "Lésions secondaires"
+    },
+    {
+      "id": "eruptives",
+      "title": "Fièvres éruptives"
+    },
+    {
+      "id": "cas",
+      "title": "Cas cliniques"
+    }
+  ],
+  "cards": [
+    {
+      "id": "cut.anat.couches",
+      "type": "qcm",
+      "section": "anat",
+      "tags": [],
+      "question": "La peau est formée de trois couches. Lesquelles ?",
+      "options": ["Épiderme", "Derme", "Hypoderme", "Périoste", "Aponévrose"],
+      "answers": [0, 1, 2],
+      "explanation": "Trois couches : **épiderme**, **derme**, **hypoderme**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "cut.anat.epiderme",
+      "type": "qcm",
+      "section": "anat",
+      "tags": [],
+      "question": "Concernant l'épiderme et la mélanine :",
+      "options": [
+        "La couche cornée protège contre les agents extérieurs et les produits chimiques",
+        "La couche cornée protège contre les rayons ultra-violets",
+        "La mélanine protège contre la pénétration des rayons ultra-violets",
+        "L'épiderme est le réservoir de graisses et l'isolant thermique",
+        "L'épiderme contient les terminaisons nerveuses"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Épiderme** : couche cornée = protection (agents extérieurs, chimiques, **UV**) ; **mélanine** = protection anti-UV.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "cut.anat.derme",
+      "type": "qcm",
+      "section": "anat",
+      "tags": [],
+      "question": "Le derme :",
+      "options": [
+        "Protège contre les traumatismes",
+        "A une fonction neurologique car il contient les terminaisons nerveuses",
+        "Joue le rôle de réservoir d'eau et d'électrolytes",
+        "Est la couche la plus superficielle de la peau",
+        "Est le principal isolant thermique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Derme** : protection contre les **traumatismes**, **terminaisons nerveuses**, réservoir d'**H2O et d'électrolytes**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "cut.anat.hypoderme",
+      "type": "qcm",
+      "section": "anat",
+      "tags": [],
+      "question": "L'hypoderme :",
+      "options": [
+        "Est un réservoir de graisses",
+        "Joue le rôle d'isolant thermique",
+        "Contient la couche cornée",
+        "Est riche en mélanine"
+      ],
+      "answers": [0, 1],
+      "explanation": "**Hypoderme** : réservoir de **graisses**, **isolant thermique**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "cut.anat.couches-cloze",
+      "type": "cloze",
+      "section": "anat",
+      "tags": [],
+      "text": "L'{{c1::épiderme}} protège par sa couche cornée, le {{c2::derme}} contient les terminaisons nerveuses et l'{{c3::hypoderme}} est un isolant thermique.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "cut.anat.phaneres",
+      "type": "qcm",
+      "section": "anat",
+      "tags": [],
+      "question": "Les phanères :",
+      "options": [
+        "Sont des structures kératinocytaires",
+        "S'étendent de l'épiderme au derme",
+        "Comprennent les poils, les glandes sébacées et sudoripares",
+        "Leur sécrétion hydrolipidique protège la peau",
+        "Sont situées exclusivement dans l'hypoderme"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Phanères : structures **kératinocytaires** de l'épiderme au derme (**poils, glandes sébacées, sudoripares**) ; sécrétion **hydrolipidique** protectrice.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "cut.anat.coupe",
+      "type": "qcm",
+      "section": "anat",
+      "tags": [],
+      "question": "Sur une coupe de la peau, quelles structures sont représentées dans le derme ?",
+      "options": [
+        "Glande sébacée",
+        "Glande sudoripare exocrine",
+        "Muscle érecteur du poil",
+        "Capillaires et terminaisons nerveuses",
+        "Couche cornée"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Le derme contient **glandes sébacées et sudoripares**, **muscle érecteur du poil**, **capillaires**, **terminaisons nerveuses** ; la couche cornée appartient à l'épiderme.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "cut.interro.points",
+      "type": "qcm",
+      "section": "interro",
+      "tags": [],
+      "question": "L'interrogatoire d'un patient présentant des lésions cutanées précise :",
+      "options": [
+        "La date et le mode d'apparition des lésions",
+        "Les circonstances étiologiques",
+        "Les particularités évolutives",
+        "Les signes accompagnateurs",
+        "La vitropression des lésions"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Interrogatoire : **date et mode d'apparition**, **circonstances étiologiques**, **évolution**, **signes accompagnateurs**. La vitropression relève de l'examen physique.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "cut.interro.circonstances",
+      "type": "qcm",
+      "section": "interro",
+      "tags": [],
+      "question": "Circonstances étiologiques à rechercher :",
+      "options": [
+        "Notion de contage septique",
+        "Application ou ingestion médicamenteuse",
+        "Exposition à certains agents physiques",
+        "Taille et couleur des lésions"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Circonstances : **contage septique**, **médicament** (appliqué ou ingéré), **agents physiques**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "cut.interro.evolution",
+      "type": "qcm",
+      "section": "interro",
+      "tags": [],
+      "question": "Particularités évolutives à préciser :",
+      "options": [
+        "Évolution d'un seul tenant",
+        "Évolution par poussées",
+        "Groupement des lésions",
+        "Effacement à la vitropression"
+      ],
+      "answers": [0, 1],
+      "explanation": "Évolution **d'un seul tenant** ou **par poussées**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "cut.interro.douleur",
+      "type": "qcm",
+      "section": "interro",
+      "tags": [],
+      "question": "Douleur accompagnant les lésions cutanées :",
+      "options": [
+        "Localisée, à type de cuisson ou de brûlures",
+        "De type névralgique, comme au cours du zona",
+        "Elle est le signe de base de la classification dermatologique"
+      ],
+      "answers": [0, 1],
+      "explanation": "Douleur : **cuisson/brûlures** ou **névralgique** (**zona**). Le signe de base de la classification est le **prurit**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "cut.interro.prurit",
+      "type": "qcm",
+      "section": "interro",
+      "tags": [],
+      "question": "Le prurit :",
+      "options": [
+        "Est le signe de base de la classification dermatologique",
+        "Distingue les dermatoses prurigineuses et non prurigineuses",
+        "L'eczéma est une dermatose prurigineuse",
+        "Le psoriasis est classé comme dermatose non prurigineuse",
+        "Est une lésion secondaire"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Prurit** = signe de base de la classification : dermatoses **prurigineuses** (**eczéma**) / **non prurigineuses** (**psoriasis**).",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "cut.interro.prurit-cloze",
+      "type": "cloze",
+      "section": "interro",
+      "tags": [],
+      "text": "Le {{c1::prurit}} sépare les dermatoses prurigineuses (ex. {{c2::eczéma}}) des non prurigineuses (ex. {{c3::psoriasis}}).",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "cut.examen.inspection-regles",
+      "type": "qcm",
+      "section": "examen",
+      "tags": [],
+      "question": "L'inspection, temps essentiel de l'examen, obéit à quatre règles :",
+      "options": ["Totale", "Préparée", "Bien éclairée", "Minutieuse", "Rapide"],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Inspection **totale**, **préparée**, **bien éclairée**, **minutieuse**.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "cut.examen.inspection-detail",
+      "type": "qcm",
+      "section": "examen",
+      "tags": [],
+      "question": "Concernant les règles de l'inspection :",
+      "options": [
+        "Totale : malade dévêtu, examen de la peau, des ongles, des poils et des cheveux",
+        "Préparée : après nettoyage de la peau",
+        "Bien éclairée : lumière du jour et loupe",
+        "Elle peut se limiter à la zone dont se plaint le patient"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Totale** (peau, ongles, poils, cheveux), **préparée** (nettoyage), **éclairée** (**lumière du jour + loupe**).",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "cut.examen.minutieux",
+      "type": "qcm",
+      "section": "examen",
+      "tags": [],
+      "question": "Une inspection minutieuse doit préciser :",
+      "options": [
+        "La topographie et la dimension",
+        "La teinte et les contours",
+        "Les reliefs et le nombre",
+        "Le mode de groupement des lésions",
+        "L'adhérence aux plans profonds"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Minutieuse : **topographie, dimension, teinte, contours, reliefs, nombre, groupement**. L'adhérence relève de la palpation.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "cut.examen.inspection-cloze",
+      "type": "cloze",
+      "section": "examen",
+      "tags": [],
+      "text": "L'inspection doit être totale, préparée (après {{c1::nettoyage}} de la peau), bien éclairée ({{c2::lumière du jour}} et {{c3::loupe}}) et minutieuse.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "cut.examen.palpation-sans",
+      "type": "qcm",
+      "section": "examen",
+      "tags": [],
+      "question": "En l'absence de lésion apparente, la palpation précise :",
+      "options": [
+        "La souplesse et l'élasticité",
+        "La température",
+        "Le degré de sécheresse ou d'humidité",
+        "L'état du tissu sous-cutané (degré d'adiposité)",
+        "Le mode de groupement des lésions"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Sans lésion : **souplesse, élasticité, température, sécheresse/humidité**, **adiposité** sous-cutanée.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "cut.examen.palpation-technique",
+      "type": "qcm",
+      "section": "examen",
+      "tags": [],
+      "question": "Technique de palpation de la peau :",
+      "options": [
+        "La face dorsale de la main perçoit mieux les différences de température",
+        "La peau est prise entre le pouce et l'index pour apprécier son épaisseur et sa souplesse",
+        "La pulpe des doigts est la plus sensible à la température",
+        "L'épaisseur s'apprécie par vitropression"
+      ],
+      "answers": [0, 1],
+      "explanation": "**Dos de la main** → température ; **pouce-index** → épaisseur et souplesse.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "cut.examen.palpation-cloze",
+      "type": "cloze",
+      "section": "examen",
+      "tags": [],
+      "text": "La {{c1::face dorsale de la main}} apprécie la température ; le pli cutané entre {{c2::le pouce et l'index}} apprécie l'épaisseur et la souplesse.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "cut.examen.palpation-avec",
+      "type": "qcm",
+      "section": "examen",
+      "tags": [],
+      "question": "Devant des lésions cutanées apparentes, la palpation renseigne sur :",
+      "options": [
+        "La consistance et l'induration",
+        "La souplesse de la base d'implantation",
+        "L'adhérence aux plans profonds",
+        "La date d'apparition des lésions"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Lésion visible : **consistance**, **induration**, **base d'implantation**, **adhérence aux plans profonds**.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "cut.examen.vitropression",
+      "type": "qcm",
+      "section": "examen",
+      "tags": [],
+      "question": "La vitropression :",
+      "options": [
+        "Différencie lésions érythémateuses et lésions purpuriques",
+        "Une lésion érythémateuse s'efface à la vitropression",
+        "Une lésion purpurique ne s'efface pas à la vitropression",
+        "Une lésion purpurique s'efface à la vitropression",
+        "Elle met en évidence les squames"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Vitropression : **érythème s'efface**, **purpura ne s'efface pas**. Les squames se révèlent au **grattage**.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "cut.examen.vitro-cloze",
+      "type": "cloze",
+      "section": "examen",
+      "tags": [],
+      "text": "À la vitropression, l'érythème {{c1::s'efface}} alors que le purpura {{c2::ne s'efface pas}} ; le {{c3::grattage}} met en évidence les squames.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "cut.teinte.classif",
+      "type": "qcm",
+      "section": "teinte",
+      "tags": [],
+      "question": "Les différentes anomalies cutanées comprennent :",
+      "options": [
+        "Les modifications de la teinte des téguments sans lésions cutanées",
+        "Les lésions cutanées primaires et secondaires",
+        "Les éruptions accompagnant les maladies infectieuses (fièvres éruptives)",
+        "Les lésions secondaires précèdent toujours les lésions primaires"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Trois groupes : **teinte sans lésion**, **lésions (primaires/secondaires)**, **fièvres éruptives**.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "cut.teinte.paleur",
+      "type": "qcm",
+      "section": "teinte",
+      "tags": [],
+      "question": "La pâleur est due à :",
+      "options": [
+        "Une vasoconstriction des petits vaisseaux, au cours de la syncope",
+        "Une diminution du nombre de globules rouges (anémie)",
+        "Une augmentation de l'hémoglobine réduite",
+        "Une polyglobulie"
+      ],
+      "answers": [0, 1],
+      "explanation": "Pâleur : **vasoconstriction** (syncope) ou **anémie**.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "cut.teinte.erytheme-erythrose",
+      "type": "qcm",
+      "section": "teinte",
+      "tags": [],
+      "question": "Érythème et érythrose :",
+      "options": [
+        "L'érythème est une coloration rouge due à une vasodilatation des petits vaisseaux",
+        "L'érythrose est une coloration rouge due à un nombre élevé de globules rouges",
+        "L'érythrose s'observe dans la polyglobulie",
+        "L'érythème est dû à une polyglobulie"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Érythème** = **vasodilatation** ; **érythrose** = **polyglobulie**.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "cut.teinte.cyanose",
+      "type": "qcm",
+      "section": "teinte",
+      "tags": [],
+      "question": "La cyanose :",
+      "options": [
+        "Est une coloration bleutée des téguments et des muqueuses",
+        "Est due à une augmentation de l'hémoglobine réduite dans le sang capillaire",
+        "Est due à une accumulation de bilirubine",
+        "Est due à une vasodilatation des petits vaisseaux"
+      ],
+      "answers": [0, 1],
+      "explanation": "Cyanose : coloration **bleutée** (téguments + muqueuses) par excès d'**hémoglobine réduite** capillaire.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "cut.teinte.teinte-cloze",
+      "type": "cloze",
+      "section": "teinte",
+      "tags": [],
+      "text": "La pâleur traduit une vasoconstriction ou une {{c1::anémie}} ; l'érythrose une {{c2::polyglobulie}} ; la cyanose une augmentation de l'{{c3::hémoglobine réduite}}.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "cut.teinte.dyschromie",
+      "type": "qcm",
+      "section": "teinte",
+      "tags": [],
+      "question": "Les dyschromies :",
+      "options": [
+        "Se définissent par des variations de la richesse de la peau en mélanine",
+        "L'hyperchromie est un excès de mélanine",
+        "L'hypochromie est un défaut de mélanine",
+        "Sont dues à une accumulation de bilirubine"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Dyschromie = variation de la **mélanine** : **hyper**chromie (excès), **hypo**chromie (défaut), mixte.",
+      "source": {
+        "page": 12
+      }
+    },
+    {
+      "id": "cut.teinte.hyperchromies",
+      "type": "qcm",
+      "section": "teinte",
+      "tags": [],
+      "question": "Hyperchromies :",
+      "options": [
+        "Diffuse : mélanodermie",
+        "Localisée : chloasma (masque de grossesse)",
+        "Éphélides (taches de rousseur) : macules brunâtres",
+        "Nævus : taches pigmentaires le plus souvent congénitales",
+        "L'albinisme est une hyperchromie diffuse"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Hyperchromies : **mélanodermie** (diffuse), **chloasma** (localisée), **éphélides**, **nævus** (pigmentaires, pileux ou vasculaires).",
+      "source": {
+        "page": 12
+      }
+    },
+    {
+      "id": "cut.teinte.hypo-mixte",
+      "type": "qcm",
+      "section": "teinte",
+      "tags": [],
+      "question": "Hypochromies et dyschromies mixtes :",
+      "options": [
+        "La leucodermie est un défaut de mélanine",
+        "L'albinisme est une dépigmentation diffuse",
+        "Le vitiligo est une dyschromie mixte (leuco-mélanodermie)",
+        "Le vitiligo associe des taches hyperpigmentées voisines de zones hypopigmentées",
+        "Le chloasma est une hypochromie"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Hypochromie** = leucodermie (**albinisme**) ; **mixte** = leuco-mélanodermie (**vitiligo**).",
+      "source": {
+        "page": 12
+      }
+    },
+    {
+      "id": "cut.teinte.dyschromie-cloze",
+      "type": "cloze",
+      "section": "teinte",
+      "tags": [],
+      "text": "Le {{c1::chloasma}} (masque de grossesse) est une hyperchromie localisée, l'{{c2::albinisme}} une hypochromie diffuse et le {{c3::vitiligo}} une dyschromie mixte.",
+      "source": {
+        "page": 12
+      }
+    },
+    {
+      "id": "cut.teinte.colorations",
+      "type": "qcm",
+      "section": "teinte",
+      "tags": [],
+      "question": "Colorations anormales de la peau :",
+      "options": [
+        "Coloration jaune par accumulation de bilirubine : ictère",
+        "Coloration grisâtre par dépôt de sels de métaux",
+        "La coloration grisâtre suit l'ingestion prolongée de médicaments à base d'argent, d'or ou de bismuth",
+        "L'ictère est dû à un excès de mélanine"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Ictère** = **bilirubine** (jaune) ; teinte **grisâtre** = sels d'**argent, or, bismuth**.",
+      "source": {
+        "page": 12
+      }
+    },
+    {
+      "id": "cut.primaires.macule",
+      "type": "qcm",
+      "section": "primaires",
+      "tags": [],
+      "question": "La macule :",
+      "options": [
+        "Est une modification parcellaire de la teinte des téguments",
+        "Ne modifie ni l'épaisseur ni la consistance de la peau",
+        "Son diamètre est inférieur à 1 cm",
+        "Elle peut être érythémateuse, s'effaçant à la vitropression",
+        "Elle est palpable et en relief"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Macule : tache **sans relief ni modification de consistance**, **< 1 cm**, érythémateuse si elle **s'efface** à la vitropression.",
+      "source": {
+        "page": 13
+      }
+    },
+    {
+      "id": "cut.primaires.purpura",
+      "type": "qcm",
+      "section": "primaires",
+      "tags": [],
+      "question": "Le purpura :",
+      "options": [
+        "Correspond à une extravasation du sang hors des capillaires",
+        "Ne s'efface pas à la vitropression",
+        "Punctiforme ou lenticulaire : ce sont les pétéchies",
+        "En stries : ce sont les vibices",
+        "S'efface à la vitropression"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Purpura : **sang extravasé**, **ne s'efface pas** ; **pétéchies** (punctiformes/lenticulaires), **vibices** (stries).",
+      "source": {
+        "page": 13
+      }
+    },
+    {
+      "id": "cut.primaires.taches-autres",
+      "type": "qcm",
+      "section": "primaires",
+      "tags": [],
+      "question": "Selon le cours, parmi les taches :",
+      "options": [
+        "Les télangiectasies sont rouge sang comme les pétéchies",
+        "Les taches pigmentaires sont les taches de rousseur et les nævus plans",
+        "Les vibices sont des pétéchies punctiformes"
+      ],
+      "answers": [0, 1],
+      "explanation": "**Télangiectasies** : rouge sang ; taches **pigmentaires** : rousseur, **nævus plans** ; **vibices** = stries.",
+      "source": {
+        "page": 13
+      }
+    },
+    {
+      "id": "cut.primaires.purpura-cloze",
+      "type": "cloze",
+      "section": "primaires",
+      "tags": [],
+      "text": "Le purpura punctiforme ou lenticulaire correspond aux {{c1::pétéchies}}, le purpura en stries aux {{c2::vibices}}.",
+      "source": {
+        "page": 13
+      }
+    },
+    {
+      "id": "cut.primaires.papule",
+      "type": "qcm",
+      "section": "primaires",
+      "tags": [],
+      "question": "La papule :",
+      "options": [
+        "Est une élevure cutanée circonscrite de moins de 1 cm",
+        "Est solide",
+        "Est due à une infiltration superficielle",
+        "Guérit sans séquelles",
+        "Contient une sérosité"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Papule : élevure **solide < 1 cm**, infiltration **superficielle**, **sans séquelles**.",
+      "source": {
+        "page": 13
+      }
+    },
+    {
+      "id": "cut.primaires.liquides",
+      "type": "qcm",
+      "section": "primaires",
+      "tags": [],
+      "question": "Lésions à contenu liquide :",
+      "options": [
+        "Vésicule : élevure circonscrite < 1 cm contenant une sérosité",
+        "Bulle (phlyctène) : mêmes caractères que la vésicule, diamètre > 1 cm",
+        "Pustule : semblable à la vésicule, contenu purulent",
+        "La bulle mesure moins de 1 cm",
+        "La pustule contient une sérosité claire"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Vésicule** (sérosité, **< 1 cm**), **bulle/phlyctène** (**> 1 cm**), **pustule** (**pus**).",
+      "source": {
+        "page": 14
+      }
+    },
+    {
+      "id": "cut.primaires.vesicule-cloze",
+      "type": "cloze",
+      "section": "primaires",
+      "tags": [],
+      "text": "Une élevure à contenu séreux est une {{c1::vésicule}} si elle mesure moins de 1 cm et une {{c2::bulle}} (phlyctène) au-delà ; à contenu purulent, c'est une {{c3::pustule}}.",
+      "source": {
+        "page": 14
+      }
+    },
+    {
+      "id": "cut.primaires.nodule",
+      "type": "qcm",
+      "section": "primaires",
+      "tags": [],
+      "question": "Nodule et nouure :",
+      "options": [
+        "Le nodule est une masse solide siégeant au niveau de l'hypoderme",
+        "Le nodule est plus profond que la papule",
+        "Le nodule mesure moins de 1 cm",
+        "La nouure a les mêmes caractères mais mesure plus de 1 cm",
+        "Le nodule est une élevure liquidienne superficielle"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Nodule** : solide, **hypodermique**, **< 1 cm** ; **nouure** : idem **> 1 cm**.",
+      "source": {
+        "page": 14
+      }
+    },
+    {
+      "id": "cut.primaires.kyste-tumeur",
+      "type": "qcm",
+      "section": "primaires",
+      "tags": [],
+      "question": "Kyste et tumeur :",
+      "options": [
+        "Le kyste est une cavité remplie de liquide",
+        "Le kyste est situé dans le derme ou l'hypoderme",
+        "La tumeur est une néoformation cutanée bénigne ou maligne",
+        "Une tumeur cutanée est toujours maligne"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Kyste** : cavité liquidienne (derme/hypoderme) ; **tumeur** : néoformation **bénigne ou maligne**.",
+      "source": {
+        "page": 14
+      }
+    },
+    {
+      "id": "cut.primaires.taille-1cm",
+      "type": "qcm",
+      "section": "primaires",
+      "tags": [],
+      "question": "Quelles lésions élémentaires sont définies par un diamètre inférieur à 1 cm ?",
+      "options": ["Macule", "Papule", "Vésicule", "Nodule", "Bulle", "Nouure"],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**< 1 cm** : macule, papule, vésicule, nodule. **> 1 cm** : **bulle**, **nouure**.",
+      "source": {
+        "page": 13
+      }
+    },
+    {
+      "id": "cut.primaires.profondeur",
+      "type": "qcm",
+      "section": "primaires",
+      "tags": [],
+      "question": "Classer selon la profondeur :",
+      "options": [
+        "La papule correspond à une infiltration superficielle",
+        "Le nodule siège au niveau de l'hypoderme",
+        "Le kyste peut siéger dans le derme ou l'hypoderme",
+        "Le nodule est plus superficiel que la papule"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Papule **superficielle** ; nodule **hypodermique** ; kyste **dermique ou hypodermique**.",
+      "source": {
+        "page": 14
+      }
+    },
+    {
+      "id": "cut.secondaires.definition",
+      "type": "qcm",
+      "section": "secondaires",
+      "tags": [],
+      "question": "Les lésions secondaires :",
+      "options": [
+        "Sont consécutives aux lésions primaires",
+        "Comprennent squames, croûtes, fissures, érosions et ulcérations",
+        "Comprennent les vésicules et les pustules"
+      ],
+      "answers": [0, 1],
+      "explanation": "Lésions **secondaires** = consécutives aux primaires : **squames, croûtes, fissures, érosions, ulcérations**.",
+      "source": {
+        "page": 15
+      }
+    },
+    {
+      "id": "cut.secondaires.squames-croutes",
+      "type": "qcm",
+      "section": "secondaires",
+      "tags": [],
+      "question": "Squames, croûtes, fissures :",
+      "options": [
+        "Squames : lamelles épidermiques détachées de la couche cornée",
+        "Les squames sont caractéristiques du psoriasis",
+        "Croûtes : exsudats desséchés sur la peau",
+        "Fissures : fentes ou déchirures épidermiques",
+        "Les squames sont des exsudats desséchés"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Squames** (couche cornée, **psoriasis**), **croûtes** (exsudats desséchés), **fissures** (fentes).",
+      "source": {
+        "page": 15
+      }
+    },
+    {
+      "id": "cut.secondaires.erosion-ulceration",
+      "type": "qcm",
+      "section": "secondaires",
+      "tags": [],
+      "question": "Érosion et ulcération :",
+      "options": [
+        "L'érosion (exulcération) est une perte partielle de la couche superficielle (épiderme)",
+        "L'érosion guérit sans séquelles",
+        "L'ulcération guérit en laissant des séquelles indélébiles",
+        "L'ulcération guérit toujours sans cicatrice"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Érosion** : épiderme, **sans séquelles** ; **ulcération** : perte de l'épithélium/muqueuse, **séquelles indélébiles**.",
+      "source": {
+        "page": 15
+      }
+    },
+    {
+      "id": "cut.secondaires.erosion-cloze",
+      "type": "cloze",
+      "section": "secondaires",
+      "tags": [],
+      "text": "L'{{c1::érosion}} (exulcération) guérit sans séquelles, alors que l'{{c2::ulcération}} laisse des séquelles indélébiles.",
+      "source": {
+        "page": 15
+      }
+    },
+    {
+      "id": "cut.secondaires.squames-cloze",
+      "type": "cloze",
+      "section": "secondaires",
+      "tags": [],
+      "text": "Les {{c1::squames}}, lamelles détachées de la couche cornée, sont caractéristiques du {{c2::psoriasis}}.",
+      "source": {
+        "page": 15
+      }
+    },
+    {
+      "id": "cut.eruptives.exantheme",
+      "type": "qcm",
+      "section": "eruptives",
+      "tags": [],
+      "question": "Exanthème et énanthème :",
+      "options": [
+        "L'exanthème est une éruption cutanée",
+        "L'énanthème est une éruption des muqueuses",
+        "L'énanthème est une éruption cutanée"
+      ],
+      "answers": [0, 1],
+      "explanation": "**Ex**anthème = peau ; **én**anthème = muqueuses.",
+      "source": {
+        "page": 16
+      }
+    },
+    {
+      "id": "cut.eruptives.scarlatine",
+      "type": "qcm",
+      "section": "eruptives",
+      "tags": [],
+      "question": "La scarlatine :",
+      "options": [
+        "Éruption érythémateuse diffuse",
+        "Nappe rouge confluente sans intervalles de peau saine",
+        "Accompagnée d'une sensation de cuisson",
+        "Faite de taches rouges irrégulières non confluentes"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Scarlatine : nappe **rouge diffuse confluente**, **sans peau saine**, **cuisson**.",
+      "source": {
+        "page": 16
+      }
+    },
+    {
+      "id": "cut.eruptives.rougeole",
+      "type": "qcm",
+      "section": "eruptives",
+      "tags": [],
+      "question": "La rougeole :",
+      "options": [
+        "Éruption morbiliforme faite de macules",
+        "Taches rouges irrégulières non confluentes",
+        "Précédée d'un énanthème : les taches de Koplik",
+        "Nappe rouge confluente sans intervalles de peau saine"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Rougeole : **morbiliforme**, macules **non confluentes**, précédée du **Koplik**.",
+      "source": {
+        "page": 16
+      }
+    },
+    {
+      "id": "cut.eruptives.koplik",
+      "type": "qcm",
+      "section": "eruptives",
+      "tags": [],
+      "question": "Les taches de Koplik :",
+      "options": [
+        "Sont un énanthème",
+        "Sont des points blanchâtres sur la muqueuse jugale érythémateuse",
+        "Précèdent l'exanthème",
+        "Apparaissent après la fin de l'éruption cutanée"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Koplik** : énanthème, **points blanchâtres** sur muqueuse **jugale** rouge, **précède** l'exanthème (rougeole).",
+      "source": {
+        "page": 17
+      }
+    },
+    {
+      "id": "cut.eruptives.koplik-cloze",
+      "type": "cloze",
+      "section": "eruptives",
+      "tags": [],
+      "text": "Les taches de {{c1::Koplik}}, points blanchâtres de la muqueuse {{c2::jugale}}, précèdent l'exanthème.",
+      "source": {
+        "page": 17
+      }
+    },
+    {
+      "id": "cut.eruptives.autres",
+      "type": "qcm",
+      "section": "eruptives",
+      "tags": [],
+      "question": "Associer chaque fièvre éruptive à son éruption :",
+      "options": [
+        "Rubéole : éruption érythémateuse maculeuse",
+        "Varicelle : éruption vésiculeuse",
+        "Variole : éruption pustuleuse, maladie éradiquée",
+        "Varicelle : éruption pustuleuse",
+        "Scarlatine : éruption vésiculeuse"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Rubéole** maculeuse, **varicelle** vésiculeuse (le cours la décrit « localisée de topographie radiculaire »), **variole** pustuleuse (**éradiquée**).",
+      "source": {
+        "page": 17
+      }
+    },
+    {
+      "id": "cut.eruptives.eruption-cloze",
+      "type": "cloze",
+      "section": "eruptives",
+      "tags": [],
+      "text": "Éruption confluente sans intervalle de peau saine : {{c1::scarlatine}} ; éruption morbiliforme non confluente : {{c2::rougeole}} ; éruption pustuleuse éradiquée : {{c3::variole}}.",
+      "source": {
+        "page": 16
+      }
+    },
+    {
+      "id": "cut.cas.purpura",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Une patiente présente des taches rouges punctiformes des jambes. À la vitropression, elles persistent. Quelles propositions sont exactes ?",
+      "options": [
+        "Il s'agit de lésions purpuriques",
+        "Ce sont des pétéchies",
+        "Elles traduisent une extravasation du sang hors des capillaires",
+        "Il s'agit d'un érythème",
+        "Elles disparaîtraient au grattage en libérant des squames"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Ne s'efface pas à la vitropression = **purpura** ; punctiforme = **pétéchies**.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "cut.cas.psoriasis",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un patient présente des plaques bien limitées, peu prurigineuses ; le grattage détache des lamelles blanchâtres. Quelles propositions sont exactes ?",
+      "options": [
+        "Ces lamelles sont des squames",
+        "Les squames sont des lésions secondaires",
+        "Ce tableau évoque un psoriasis, classé parmi les dermatoses non prurigineuses",
+        "Il s'agit de croûtes",
+        "Il s'agit de lésions primaires"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Grattage → **squames** (lésion secondaire), caractéristiques du **psoriasis** (dermatose non prurigineuse).",
+      "source": {
+        "page": 15
+      }
+    },
+    {
+      "id": "cut.cas.rougeole",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un enfant fébrile présente des points blanchâtres sur la muqueuse jugale rouge, puis une éruption de macules rouges irrégulières non confluentes. Quelles propositions sont exactes ?",
+      "options": [
+        "Les points blanchâtres sont des taches de Koplik",
+        "Il s'agit d'un énanthème qui précède l'exanthème",
+        "L'éruption est morbiliforme : rougeole",
+        "Il s'agit d'une scarlatine",
+        "Il s'agit d'une variole"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Koplik** puis éruption **morbiliforme non confluente** = **rougeole**.",
+      "source": {
+        "page": 17
+      }
+    },
+    {
+      "id": "cut.cas.scarlatine",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un enfant fébrile présente une nappe rouge diffuse et confluente, sans intervalle de peau saine, avec une sensation de cuisson. Diagnostic évoqué :",
+      "options": ["Scarlatine", "Rougeole", "Rubéole", "Varicelle"],
+      "answers": [0],
+      "explanation": "Éruption **érythémateuse diffuse confluente sans peau saine** + **cuisson** = **scarlatine**.",
+      "source": {
+        "page": 16
+      }
+    },
+    {
+      "id": "cut.cas.bulle",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Après une brûlure, un patient présente une élevure de 3 cm remplie de liquide clair. Quelles propositions sont exactes ?",
+      "options": [
+        "C'est une bulle (phlyctène)",
+        "Elle a les mêmes caractères qu'une vésicule mais mesure plus de 1 cm",
+        "C'est une pustule",
+        "C'est une vésicule",
+        "C'est un nodule"
+      ],
+      "answers": [0, 1],
+      "explanation": "Contenu séreux **> 1 cm** = **bulle/phlyctène** ; < 1 cm = vésicule ; purulent = pustule.",
+      "source": {
+        "page": 14
+      }
+    },
+    {
+      "id": "cut.cas.teinte",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un patient polyglobulique a le visage rouge ; un autre, insuffisant respiratoire, a les lèvres et les ongles bleutés. Quelles propositions sont exactes ?",
+      "options": [
+        "Le premier présente une érythrose",
+        "Le second présente une cyanose",
+        "La cyanose est due à l'augmentation de l'hémoglobine réduite capillaire",
+        "Le premier présente un érythème par vasodilatation",
+        "Il s'agit de lésions cutanées primaires"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Polyglobulie → **érythrose** ; teinte bleutée → **cyanose** (hémoglobine réduite). Ce sont des **modifications de teinte sans lésion**.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "cut.cas.vitiligo",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Une jeune femme présente des plaques dépigmentées des mains et du visage, bordées de zones plus pigmentées. Quelles propositions sont exactes ?",
+      "options": [
+        "Il s'agit d'une dyschromie",
+        "C'est une dyschromie mixte (leuco-mélanodermie)",
+        "Ce tableau évoque un vitiligo",
+        "Il s'agit d'un albinisme",
+        "C'est un chloasma"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Taches **hypo** bordées d'**hyper**pigmentation = dyschromie **mixte** = **vitiligo**.",
+      "source": {
+        "page": 12
+      }
+    },
+    {
+      "id": "cut.cas.ictere",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un patient a la peau et les conjonctives jaunes. Quelle est l'origine de cette coloration ?",
+      "options": [
+        "Accumulation de bilirubine dans la peau (ictère)",
+        "Excès de mélanine",
+        "Dépôt de sels d'argent",
+        "Hémoglobine réduite"
+      ],
+      "answers": [0],
+      "explanation": "Coloration **jaune** = **bilirubine** = **ictère**.",
+      "source": {
+        "page": 12
+      }
+    },
+    {
+      "id": "cut.cas.zona",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Une patiente décrit une douleur à type de brûlure, névralgique, sur un trajet thoracique, précédant des vésicules. Quelles propositions sont exactes ?",
+      "options": [
+        "La douleur névralgique est typique du zona",
+        "La douleur est un signe accompagnateur à préciser à l'interrogatoire",
+        "Les vésicules sont des élevures < 1 cm contenant une sérosité",
+        "Les vésicules sont des lésions secondaires"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Douleur **névralgique** = **zona** ; vésicule = lésion **primaire** à contenu séreux < 1 cm.",
+      "source": {
+        "page": 4
+      }
+    }
+  ]
+}

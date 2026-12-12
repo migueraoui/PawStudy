@@ -1,0 +1,797 @@
+{
+  "schemaVersion": 1,
+  "id": "neuro.rachis",
+  "title": "Cours 12 · Sémiologie du rachis",
+  "source": "Cours de sémiologie – Sémiologie du rachis",
+  "sections": [
+    {
+      "id": "anat",
+      "title": "Rappels anatomiques"
+    },
+    {
+      "id": "interro",
+      "title": "Interrogatoire et douleur"
+    },
+    {
+      "id": "signes",
+      "title": "Signes rachidiens et radiculaires"
+    },
+    {
+      "id": "inspection",
+      "title": "Inspection et palpation"
+    },
+    {
+      "id": "lombaire",
+      "title": "Examen dynamique du rachis lombaire"
+    },
+    {
+      "id": "cervical",
+      "title": "Rachis cervical"
+    },
+    {
+      "id": "epaule",
+      "title": "Sémiologie de l'épaule"
+    },
+    {
+      "id": "cas",
+      "title": "Cas cliniques"
+    }
+  ],
+  "cards": [
+    {
+      "id": "rachis.anat.segments",
+      "type": "qcm",
+      "section": "anat",
+      "tags": [],
+      "question": "Le rachis comprend :",
+      "options": [
+        "Le rachis cervical : 7 vertèbres",
+        "Le rachis dorsal (thoracique) : 12 vertèbres",
+        "Le rachis lombaire : 5 vertèbres",
+        "Le sacrum, formé par la fusion des vertèbres sacrées",
+        "Le rachis lombaire : 7 vertèbres"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**7 cervicales**, **12 dorsales**, **5 lombaires**, puis le **sacrum** (vertèbres sacrées fusionnées).",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "rachis.anat.segments-cloze",
+      "type": "cloze",
+      "section": "anat",
+      "tags": [],
+      "text": "Le rachis compte {{c1::7}} vertèbres cervicales, {{c2::12}} vertèbres dorsales et {{c3::5}} vertèbres lombaires.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "rachis.anat.courbures",
+      "type": "qcm",
+      "section": "anat",
+      "tags": [],
+      "question": "Les trois courbures physiologiques du rachis sont :",
+      "options": [
+        "La lordose cervicale",
+        "La cyphose dorsale (thoracique)",
+        "La lordose lombaire",
+        "La cyphose lombaire"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Courbures : **lordose cervicale**, **cyphose dorsale**, **lordose lombaire**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "rachis.anat.anterieur",
+      "type": "qcm",
+      "section": "anat",
+      "tags": [],
+      "question": "Le système antérieur (colonne discosomatique) :",
+      "options": [
+        "Comprend les corps vertébraux et les disques intervertébraux",
+        "Le disque est un fibrocartilage non vascularisé",
+        "Le nucleus pulposus central, mou, absorbe les contraintes",
+        "Une saillie du disque correspond à une hernie discale",
+        "Le disque est richement vascularisé"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Colonne **discosomatique** : corps + **disques** (fibrocartilage **non vascularisé**, **nucleus pulposus** mou) ; saillie = **hernie discale**.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "rachis.anat.nucleus-cloze",
+      "type": "cloze",
+      "section": "anat",
+      "tags": [],
+      "text": "Au centre du disque intervertébral se trouve le {{c1::nucleus pulposus}}, entouré de l'{{c2::annulus fibrosus}}.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "rachis.anat.moyen",
+      "type": "qcm",
+      "section": "anat",
+      "tags": [],
+      "question": "La colonne moyenne (canal rachidien) :",
+      "options": [
+        "Contient la moelle épinière jusqu'en L1-L2",
+        "En dessous de L1-L2, elle contient la queue de cheval",
+        "Les racines sortent par les trous de conjugaison",
+        "La moelle descend jusqu'au sacrum"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Moelle jusqu'en **L1-L2**, puis **queue de cheval** ; racines par les **trous de conjugaison**.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "rachis.anat.l1l2-cloze",
+      "type": "cloze",
+      "section": "anat",
+      "tags": [],
+      "text": "La moelle épinière se termine en {{c1::L1-L2}} ; en dessous on trouve la {{c2::queue de cheval}}.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "rachis.anat.posterieur",
+      "type": "qcm",
+      "section": "anat",
+      "tags": [],
+      "question": "La colonne postérieure (arcs postérieurs) comprend :",
+      "options": [
+        "Les lames et les pédicules",
+        "Les apophyses transverses sur les côtés",
+        "L'apophyse épineuse en arrière",
+        "Les articulaires postérieures",
+        "Les disques intervertébraux"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Arc postérieur : **lames**, **pédicules**, **transverses**, **épineuse**, **articulaires postérieures** ; ligament **jaune** (stabilité).",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "rachis.anat.ligaments",
+      "type": "qcm",
+      "section": "anat",
+      "tags": [],
+      "question": "Ligaments du rachis :",
+      "options": [
+        "Les ligaments vertébraux antérieurs et postérieurs sont richement innervés",
+        "Le ligament jaune est un gros ligament qui maintient la stabilité du rachis",
+        "Il existe des ligaments intertransversaires et interépineux",
+        "Les ligaments vertébraux ne sont pas innervés"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Ligaments **richement innervés** ; **ligament jaune** = stabilité ; intertransversaires, interépineux.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "rachis.interro.elements",
+      "type": "qcm",
+      "section": "interro",
+      "tags": [],
+      "question": "L'interrogatoire d'une pathologie rachidienne précise :",
+      "options": [
+        "Les antécédents et le mode de vie",
+        "L'activité professionnelle (maladies professionnelles fréquentes)",
+        "Les signes généraux : fièvre, asthénie, amaigrissement, anorexie",
+        "Les traitements prescrits"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Interrogatoire : **antécédents**, **profession**, **signes généraux** (fièvre, AEG), caractères de la douleur, **traitements**.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "rachis.interro.douleur-caract",
+      "type": "qcm",
+      "section": "interro",
+      "tags": [],
+      "question": "Caractères de la douleur rachidienne à préciser :",
+      "options": [
+        "Le mode de début : progressif ou brutal",
+        "Le siège et les irradiations (douleurs radiculaires)",
+        "L'intensité sur l'EVA",
+        "L'horaire, qui oppose douleurs mécaniques et inflammatoires",
+        "Le rythme : permanente ou par poussées"
+      ],
+      "answers": [0, 1, 2, 3, 4],
+      "explanation": "**Début**, **siège/irradiations**, **intensité (EVA)**, **circonstances**, **horaire** (mécanique vs inflammatoire), **rythme**.",
+      "source": {
+        "page": 12
+      }
+    },
+    {
+      "id": "rachis.interro.mecanique",
+      "type": "qcm",
+      "section": "interro",
+      "tags": [],
+      "question": "Douleur rachidienne mécanique :",
+      "options": [
+        "Maximale en fin de journée",
+        "Totalement calmée par le repos",
+        "Le sujet ne souffre pas la nuit",
+        "Peut apparaître le matin et reste sourde dans la journée",
+        "Réveille le patient en deuxième moitié de nuit"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Mécanique : **fin de journée**, **calmée par le repos**, **pas de douleur nocturne**.",
+      "source": {
+        "page": 15
+      }
+    },
+    {
+      "id": "rachis.interro.inflammatoire",
+      "type": "qcm",
+      "section": "interro",
+      "tags": [],
+      "question": "Douleur rachidienne inflammatoire :",
+      "options": [
+        "Le patient souffre la nuit, surtout en deuxième moitié",
+        "La douleur persiste le matin au réveil",
+        "Raideur matinale",
+        "Non calmée par le repos et ne disparaît pas totalement dans la journée",
+        "Totalement calmée par le repos"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Inflammatoire : **nocturne (2e moitié)**, **persiste au réveil**, **raideur matinale**, **non calmée par le repos**.",
+      "source": {
+        "page": 16
+      }
+    },
+    {
+      "id": "rachis.interro.inflam-cloze",
+      "type": "cloze",
+      "section": "interro",
+      "tags": [],
+      "text": "La douleur rachidienne {{c1::inflammatoire}} réveille le patient en deuxième moitié de nuit et s'accompagne d'une raideur matinale ; la douleur {{c2::mécanique}} est maximale en fin de journée.",
+      "source": {
+        "page": 16
+      }
+    },
+    {
+      "id": "rachis.interro.examen",
+      "type": "qcm",
+      "section": "interro",
+      "tags": [],
+      "question": "L'examen clinique ostéo-articulaire doit être :",
+      "options": [
+        "Méthodique : marche, squelette axial, articulations périphériques",
+        "Comparatif avec l'articulation symétrique",
+        "Réalisé en plusieurs temps : inspection, palpation, mobilité",
+        "Toujours terminé par un examen somatique complet"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Examen **méthodique**, **comparatif**, en temps successifs (**inspection, palpation, mobilité**), terminé par un **examen somatique complet**.",
+      "source": {
+        "page": 17
+      }
+    },
+    {
+      "id": "rachis.signes.rachidiens",
+      "type": "qcm",
+      "section": "signes",
+      "tags": [],
+      "question": "Les signes rachidiens amenant à consulter :",
+      "options": [
+        "Douleurs lombaires, cervicales ou dorsales",
+        "Raideur segmentaire ou globale",
+        "Déformation : scoliose, cyphose",
+        "Hypoesthésie en gants et chaussettes"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Signes rachidiens : **douleur**, **raideur**, **déformation** (scoliose, cyphose).",
+      "source": {
+        "page": 18
+      }
+    },
+    {
+      "id": "rachis.signes.radiculaires",
+      "type": "qcm",
+      "section": "signes",
+      "tags": [],
+      "question": "Le syndrome radiculaire :",
+      "options": [
+        "Traduit la souffrance d'une racine nerveuse",
+        "Douleur de type névralgique",
+        "Troubles de la sensibilité et troubles moteurs",
+        "Topographie systématisée",
+        "Topographie diffuse non systématisée"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Radiculaire : **névralgie**, troubles **sensitifs et moteurs**, topographie **systématisée** (dermatome).",
+      "source": {
+        "page": 19
+      }
+    },
+    {
+      "id": "rachis.signes.etages",
+      "type": "qcm",
+      "section": "signes",
+      "tags": [],
+      "question": "Selon l'étage vertébral, le syndrome radiculaire peut être :",
+      "options": [
+        "Une névralgie cervico-brachiale",
+        "Une névralgie intercostale",
+        "Une cruralgie",
+        "Une sciatalgie"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**NCB** (cervical), **intercostale** (dorsal), **cruralgie** et **sciatalgie** (lombaire).",
+      "source": {
+        "page": 19
+      }
+    },
+    {
+      "id": "rachis.signes.algies-cloze",
+      "type": "cloze",
+      "section": "signes",
+      "tags": [],
+      "text": "Selon l'étage concerné, on parle de {{c1::cervicalgies}}, {{c2::dorsalgies}} ou {{c3::lombalgies}}.",
+      "source": {
+        "page": 30
+      }
+    },
+    {
+      "id": "rachis.inspection.frontal",
+      "type": "qcm",
+      "section": "inspection",
+      "tags": [],
+      "question": "Inspection du rachis dans le plan frontal :",
+      "options": [
+        "On vérifie l'alignement des épineuses",
+        "On recherche une attitude antalgique (patient penché d'un côté)",
+        "On recherche une contracture",
+        "On évalue surtout la lordose et la cyphose"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Plan **frontal** : alignement des **épineuses**, **attitude antalgique**, **contracture**. Les courbures se voient dans le plan **sagittal**.",
+      "source": {
+        "page": 19
+      }
+    },
+    {
+      "id": "rachis.inspection.sagittal",
+      "type": "qcm",
+      "section": "inspection",
+      "tags": [],
+      "question": "Inspection dans le plan sagittal :",
+      "options": [
+        "On observe les courbures (lordose et cyphose)",
+        "On recherche une accentuation : hypercyphose ou hyperlordose",
+        "On recherche une absence de courbure (dos plat)",
+        "On recherche une inversion des courbures"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Plan **sagittal** : courbures **accentuées** (hypercyphose, hyperlordose), **absentes** (dos plat) ou **inversées**.",
+      "source": {
+        "page": 22
+      }
+    },
+    {
+      "id": "rachis.inspection.reperes",
+      "type": "qcm",
+      "section": "inspection",
+      "tags": [],
+      "question": "Repères vertébraux de surface :",
+      "options": [
+        "D4 : omoplate",
+        "D7 : mamelon",
+        "D10 : ombilic",
+        "L4-L5 : crêtes iliaques",
+        "D10 : crêtes iliaques"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Repères : **D4** omoplate, **D7** mamelon, **D10** ombilic, **L4-L5** crêtes iliaques.",
+      "source": {
+        "page": 21
+      }
+    },
+    {
+      "id": "rachis.inspection.reperes-cloze",
+      "type": "cloze",
+      "section": "inspection",
+      "tags": [],
+      "text": "Le repère de {{c1::D10}} est l'ombilic et celui de {{c2::L4-L5}} la ligne des crêtes iliaques.",
+      "source": {
+        "page": 21
+      }
+    },
+    {
+      "id": "rachis.inspection.bassin-epaules",
+      "type": "qcm",
+      "section": "inspection",
+      "tags": [],
+      "question": "Équilibre du bassin et des épaules :",
+      "options": [
+        "Le bassin est équilibré si la ligne des épines iliaques antéro-supérieures est horizontale",
+        "Le sillon interfessier est vertical et les plis fessiers au même niveau",
+        "Un sujet scoliotique peut avoir des épaules déséquilibrées avec un axe occipito-fessier latéralisé",
+        "Certaines scolioses combinées à deux courbures inverses peuvent être bien équilibrées",
+        "Toute scoliose donne obligatoirement des épaules déséquilibrées"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Bassin : épines iliaques **horizontales**, sillon interfessier **vertical** ; scoliose : épaules déséquilibrées, mais une scoliose **combinée** peut être **équilibrée**.",
+      "source": {
+        "page": 25
+      }
+    },
+    {
+      "id": "rachis.inspection.palpation",
+      "type": "qcm",
+      "section": "inspection",
+      "tags": [],
+      "question": "Palpation et percussion du rachis :",
+      "options": [
+        "La percussion se fait à l'aide d'un marteau à réflexes",
+        "On palpe les épineuses et les masses paravertébrales de façon symétrique et comparative",
+        "On recherche une contracture, des saillies et des points douloureux",
+        "On recherche un signe de la sonnette"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Palpation/percussion (**marteau**) : épineuses, **masses paravertébrales** (contracture), saillies, points douloureux, **signe de la sonnette**.",
+      "source": {
+        "page": 27
+      }
+    },
+    {
+      "id": "rachis.lombaire.schober",
+      "type": "qcm",
+      "section": "lombaire",
+      "tags": [],
+      "question": "Indice de Schöber :",
+      "options": [
+        "Il évalue la raideur du rachis lombaire",
+        "On mesure la distance de l'épineuse de L1 au sillon interfessier debout, puis en antéflexion maximale jambes tendues",
+        "En fin de flexion, les traits sont d'autant plus écartés que le rachis est souple",
+        "Un écartement de 14 à 15 cm (indice à 5 cm) est normal",
+        "Un indice élevé traduit une raideur"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Schöber** : mesure debout puis en **antéflexion maximale**, jambes tendues ; normal **14–15 cm** (indice **5 cm**) ; un indice **faible** = **raideur**.",
+      "source": {
+        "page": 29
+      }
+    },
+    {
+      "id": "rachis.lombaire.schober-cloze",
+      "type": "cloze",
+      "section": "lombaire",
+      "tags": [],
+      "text": "Un écartement physiologique de 14 à 15 cm au test de Schöber correspond à un indice de Schöber à {{c1::5 cm}}.",
+      "source": {
+        "page": 30
+      }
+    },
+    {
+      "id": "rachis.lombaire.lasegue",
+      "type": "qcm",
+      "section": "lombaire",
+      "tags": [],
+      "question": "Signe de Lasègue :",
+      "options": [
+        "Patient en décubitus dorsal, genou en extension",
+        "L'examinateur élève le membre inférieur en s'opposant à la flexion du genou",
+        "Il est positif s'il reproduit la sciatalgie L5 ou S1",
+        "Patient en décubitus ventral, genou fléchi à 90°"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Lasègue** : décubitus **dorsal**, genou **tendu**, élévation du membre → reproduit la **sciatalgie L5 ou S1**.",
+      "source": {
+        "page": 31
+      }
+    },
+    {
+      "id": "rachis.lombaire.leri",
+      "type": "qcm",
+      "section": "lombaire",
+      "tags": [],
+      "question": "Signe de Léri :",
+      "options": [
+        "Patient en décubitus ventral, genou fléchi à 90°",
+        "L'examinateur élève le membre inférieur en maintenant la hanche contre la table",
+        "Patient en décubitus dorsal, genou tendu",
+        "Il explore la rotation cervicale"
+      ],
+      "answers": [0, 1],
+      "explanation": "**Léri** : décubitus **ventral**, genou **fléchi à 90°**, hanche maintenue sur la table.",
+      "source": {
+        "page": 33
+      }
+    },
+    {
+      "id": "rachis.lombaire.sciatique-l5",
+      "type": "qcm",
+      "section": "lombaire",
+      "tags": [],
+      "question": "Topographie de la sciatique L5 :",
+      "options": [
+        "Fesse et face postéro-externe de la cuisse",
+        "Face externe du genou et externe ou antéro-externe de la jambe",
+        "Malléole externe ou gouttière prémalléolaire",
+        "Dos du pied et gros orteil",
+        "Plante du pied et 5e orteil"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**L5** : fesse, **postéro-externe** cuisse, **externe** genou et jambe, **dos du pied**, **gros orteil**.",
+      "source": {
+        "page": 32
+      }
+    },
+    {
+      "id": "rachis.lombaire.sciatique-s1",
+      "type": "qcm",
+      "section": "lombaire",
+      "tags": [],
+      "question": "Topographie de la sciatique S1 :",
+      "options": [
+        "Fesse et face postérieure de la cuisse",
+        "Creux poplité et face postérieure de la jambe",
+        "Tendon d'Achille ou rétro-malléolaire externe, talon",
+        "Plante ou bord externe du pied jusqu'au 5e orteil",
+        "Dos du pied et gros orteil"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**S1** : fesse, **postérieure** cuisse et jambe, **Achille**, talon, **plante/bord externe** jusqu'au **5e orteil**.",
+      "source": {
+        "page": 32
+      }
+    },
+    {
+      "id": "rachis.lombaire.l5s1-cloze",
+      "type": "cloze",
+      "section": "lombaire",
+      "tags": [],
+      "text": "La sciatique {{c1::L5}} descend jusqu'au gros orteil ; la sciatique {{c2::S1}} gagne la plante et le bord externe du pied jusqu'au 5e orteil. La cruralgie (L3 ou L4) concerne le nerf {{c3::crural}}.",
+      "source": {
+        "page": 32
+      }
+    },
+    {
+      "id": "rachis.lombaire.autres",
+      "type": "qcm",
+      "section": "lombaire",
+      "tags": [],
+      "question": "Autres éléments de l'examen de la mobilité lombaire :",
+      "options": [
+        "La distance doigt-sol",
+        "L'inclinaison latérale : caractère symétrique et harmonieux de la courbure",
+        "La recherche d'un signe de cassure et de raideurs segmentaires",
+        "La distance menton-sternum"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Lombaire : **Schöber**, **doigt-sol**, **inclinaison latérale** (symétrie, cassure, raideurs segmentaires). Menton-sternum = **cervical**.",
+      "source": {
+        "page": 34
+      }
+    },
+    {
+      "id": "rachis.cervical.distances",
+      "type": "qcm",
+      "section": "cervical",
+      "tags": [],
+      "question": "Mobilité du rachis cervical — associations justes :",
+      "options": [
+        "Distance menton-sternum : flexion",
+        "Distance occiput-plan vertical : extension",
+        "Distance oreille-épaule : inclinaison latérale",
+        "Distance menton-acromion : rotation",
+        "Distance oreille-épaule : rotation"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Menton-sternum** = flexion ; **occiput-mur** = extension ; **oreille-épaule** = inclinaison ; **menton-acromion** = rotation.",
+      "source": {
+        "page": 37
+      }
+    },
+    {
+      "id": "rachis.cervical.amplitudes",
+      "type": "qcm",
+      "section": "cervical",
+      "tags": [],
+      "question": "Amplitudes normales du rachis cervical :",
+      "options": [
+        "Rotation entre C1 et C2 : environ 85°",
+        "Flexion-extension entre C3 et C7 : environ 70°",
+        "Latéroflexion : environ 45° de chaque côté",
+        "Rotation entre C3 et C7 : 20°"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Rotation** (C1-C2) **85°**, **flexion-extension** (C3-C7) **70°**, **latéroflexion 45°** de chaque côté.",
+      "source": {
+        "page": 41
+      }
+    },
+    {
+      "id": "rachis.cervical.rotation-cloze",
+      "type": "cloze",
+      "section": "cervical",
+      "tags": [],
+      "text": "La rotation du rachis cervical se fait entre C1 et C2 et atteint {{c1::85}}° ; la latéroflexion est d'environ {{c2::45}}° de chaque côté.",
+      "source": {
+        "page": 41
+      }
+    },
+    {
+      "id": "rachis.epaule.inspection",
+      "type": "qcm",
+      "section": "epaule",
+      "tags": [],
+      "question": "Inspection de l'épaule :",
+      "options": [
+        "Il faut regarder le malade se déshabiller",
+        "Rechercher une asymétrie des deux moignons",
+        "Rechercher une attitude antalgique",
+        "Rechercher une amyotrophie des muscles de la coiffe"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Épaule : regarder **se déshabiller**, **asymétrie des moignons**, **attitude antalgique**, **amyotrophie de la coiffe**.",
+      "source": {
+        "page": 44
+      }
+    },
+    {
+      "id": "rachis.epaule.palpation",
+      "type": "qcm",
+      "section": "epaule",
+      "tags": [],
+      "question": "Palpation de l'épaule :",
+      "options": [
+        "Recherche de points douloureux",
+        "Recherche d'une chaleur locale",
+        "Recherche d'un épanchement articulaire",
+        "Recherche d'un signe de Lasègue"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Palpation : **points douloureux**, **chaleur locale**, **épanchement**.",
+      "source": {
+        "page": 46
+      }
+    },
+    {
+      "id": "rachis.epaule.amplitudes",
+      "type": "qcm",
+      "section": "epaule",
+      "tags": [],
+      "question": "Amplitudes normales de l'épaule :",
+      "options": [
+        "Antépulsion (élévation antérieure) : 160-180°",
+        "Abduction (élévation latérale) : 180°",
+        "Rotation externe : 80°",
+        "Rotation interne : 90°",
+        "Abduction : 45°"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Épaule : **antépulsion 160–180°**, **abduction 180°**, **RE 80°**, **RI 90°**.",
+      "source": {
+        "page": 47
+      }
+    },
+    {
+      "id": "rachis.epaule.contrariee",
+      "type": "qcm",
+      "section": "epaule",
+      "tags": [],
+      "question": "La mobilité contrariée de l'épaule :",
+      "options": [
+        "Permet une analyse fine des lésions tendineuses",
+        "Une douleur provoquée oriente vers une tendinite",
+        "L'absence de résistance oriente vers une rupture du tendon",
+        "Si aucune douleur n'est provoquée, le tendon est intact",
+        "L'absence de résistance oriente vers une tendinite simple"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Contrariée : **douleur** → **tendinite** ; **absence de résistance** → **rupture** ; aucune douleur → tendon **intact**.",
+      "source": {
+        "page": 51
+      }
+    },
+    {
+      "id": "rachis.epaule.pathologies",
+      "type": "qcm",
+      "section": "epaule",
+      "tags": [],
+      "question": "Pathologies de l'épaule citées :",
+      "options": [
+        "Conflit sous-acromial",
+        "Rupture de la coiffe des rotateurs",
+        "Omarthrose et ostéonécrose",
+        "Capsulite rétractile"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Épaule : **conflit sous-acromial**, **rupture de coiffe**, **omarthrose**, **ostéonécrose**, **capsulite rétractile**.",
+      "source": {
+        "page": 52
+      }
+    },
+    {
+      "id": "rachis.cas.cas-s1",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un homme de 40 ans a une douleur lombaire irradiant à la fesse, à la face postérieure de la cuisse et de la jambe, jusqu'au talon et au bord externe du pied. Le Lasègue est positif. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une sciatalgie S1",
+        "Le Lasègue se fait en décubitus dorsal, genou en extension",
+        "La douleur est de type radiculaire, de topographie systématisée",
+        "Une hernie discale est une cause possible",
+        "Il s'agit d'une sciatalgie L5"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Trajet **postérieur** jusqu'au **talon/bord externe** du pied → **S1** ; Lasègue positif ; hernie discale possible.",
+      "source": {
+        "page": 32
+      }
+    },
+    {
+      "id": "rachis.cas.cas-l5",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Une femme de 45 ans décrit une douleur de la fesse, de la face externe de la cuisse et de la jambe, passant devant la malléole externe vers le dos du pied et le gros orteil. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une sciatalgie L5",
+        "Le signe de Lasègue peut reproduire cette douleur",
+        "Il s'agit d'une cruralgie",
+        "La topographie est celle de S1"
+      ],
+      "answers": [0, 1],
+      "explanation": "**Dos du pied** et **gros orteil** → **L5** ; Lasègue reproduit la sciatalgie L5 ou S1.",
+      "source": {
+        "page": 32
+      }
+    },
+    {
+      "id": "rachis.cas.cas-inflam",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un homme de 25 ans se plaint de lombalgies qui le réveillent en fin de nuit, avec une raideur matinale prolongée, non calmées par le repos. L'indice de Schöber est à 2 cm. Quelles propositions sont justes ?",
+      "options": [
+        "La douleur est de type inflammatoire",
+        "L'indice de Schöber est diminué",
+        "Il existe une raideur du rachis lombaire",
+        "La douleur est mécanique",
+        "Un indice à 2 cm est normal"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Douleur **nocturne**, **raideur matinale**, non calmée par le repos = **inflammatoire** ; Schöber **2 cm < 5 cm** = **raideur**.",
+      "source": {
+        "page": 16
+      }
+    },
+    {
+      "id": "rachis.cas.cas-epaule",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un homme de 60 ans ne peut plus lever le bras après un effort. À la mobilité contrariée, il n'oppose aucune résistance au mouvement testé. Quelles propositions sont justes ?",
+      "options": [
+        "L'absence de résistance oriente vers une rupture tendineuse",
+        "Une rupture de la coiffe des rotateurs est évoquée",
+        "On recherche aussi une amyotrophie des muscles de la coiffe à l'inspection",
+        "L'absence de résistance oriente vers une simple tendinite"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Absence de résistance** à la mobilité contrariée → **rupture** de la **coiffe des rotateurs**.",
+      "source": {
+        "page": 51
+      }
+    }
+  ]
+}

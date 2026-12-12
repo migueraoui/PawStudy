@@ -1,0 +1,1149 @@
+{
+  "schemaVersion": 1,
+  "id": "neuro.sensibilite",
+  "title": "Cours 7 · Troubles de la sensibilité",
+  "source": "Cours de sémiologie neurologique – Troubles de la sensibilité",
+  "sections": [
+    {
+      "id": "gen",
+      "title": "Généralités"
+    },
+    {
+      "id": "voies",
+      "title": "Rappel anatomo-fonctionnel"
+    },
+    {
+      "id": "subj",
+      "title": "Signes subjectifs"
+    },
+    {
+      "id": "obj",
+      "title": "Signes objectifs"
+    },
+    {
+      "id": "discrim",
+      "title": "Discrimination et sensibilité élaborée"
+    },
+    {
+      "id": "snp",
+      "title": "Atteintes du système nerveux périphérique"
+    },
+    {
+      "id": "snc",
+      "title": "Atteintes du système nerveux central"
+    },
+    {
+      "id": "cas",
+      "title": "Cas cliniques"
+    }
+  ],
+  "cards": [
+    {
+      "id": "sens.gen.consciente",
+      "type": "qcm",
+      "section": "gen",
+      "tags": [],
+      "question": "La sensibilité consciente :",
+      "options": [
+        "Apprécie la qualité de la stimulation",
+        "Apprécie l'intensité de la stimulation",
+        "Apprécie la localisation de la stimulation",
+        "Englobe la sensibilité extéroceptive et la proprioceptive consciente",
+        "Renseigne uniquement sur les sensations viscérales"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Sensibilité **consciente** : **qualité, intensité, localisation** de la stimulation ; elle englobe l'**extéroceptive** et la **proprioceptive consciente**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "sens.gen.inconsciente",
+      "type": "qcm",
+      "section": "gen",
+      "tags": [],
+      "question": "La sensibilité inconsciente renseigne sur :",
+      "options": [
+        "Les sensations posturales pour la coordination motrice",
+        "Le tonus et les réflexes",
+        "Les sensations viscérales",
+        "La localisation précise d'une piqûre"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Sensibilité **inconsciente** : sensations **posturales** (coordination motrice : **tonus et réflexes**) et sensations **viscérales**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "sens.gen.exteroceptive",
+      "type": "qcm",
+      "section": "gen",
+      "tags": [],
+      "question": "La sensibilité extéroceptive (superficielle) recueille les sensations cutanées provoquées par :",
+      "options": ["Le tact", "La douleur", "Le chaud", "Le froid", "La vibration osseuse"],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Superficielle (extéroceptive) : **tact, douleur, chaud, froid**. La vibration osseuse relève de la sensibilité **profonde**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "sens.gen.proprioceptive",
+      "type": "qcm",
+      "section": "gen",
+      "tags": [],
+      "question": "La sensibilité proprioceptive (profonde) consciente renseigne sur :",
+      "options": [
+        "Les attitudes segmentaires",
+        "Les déplacements segmentaires",
+        "La sensibilité vibratoire osseuse",
+        "La sensibilité thermique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Profonde consciente : **attitudes** et **déplacements segmentaires**, sensibilité **vibratoire osseuse**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "sens.gen.def-cloze",
+      "type": "cloze",
+      "section": "gen",
+      "tags": [],
+      "text": "La sensibilité est la capacité du système nerveux à {{c1::percevoir}} des stimulis internes ou externes et de les {{c2::analyser}} afin de réagir.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "sens.voies.lemn-recepteurs",
+      "type": "qcm",
+      "section": "voies",
+      "tags": [],
+      "question": "Les récepteurs de la voie lemniscale sont situés dans :",
+      "options": [
+        "Le derme et l'hypoderme",
+        "Les muscles et les tendons",
+        "Les capsules et ligaments articulaires",
+        "La rétine"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Récepteurs lemniscaux : **derme, hypoderme, muscles, tendons, capsules et ligaments articulaires**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "sens.voies.lemn-trajet",
+      "type": "qcm",
+      "section": "voies",
+      "tags": [],
+      "question": "Voie lemniscale :",
+      "options": [
+        "Le 1er neurone monte dans le cordon postérieur homolatéral",
+        "Le cordon postérieur comprend les faisceaux de Goll et Burdach",
+        "Le 2e neurone croise la ligne médiane au niveau du bulbe",
+        "Le 3e neurone se termine dans le cortex pariétal",
+        "Le 1er neurone croise la ligne médiane dès son entrée dans la moelle"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Lemniscale : protoneurone dans le **cordon postérieur homolatéral** (Goll et Burdach) → relais **bulbaire**, le deutoneurone **croise** et forme le **lemniscus médian** → **thalamus** → cortex **pariétal**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "sens.voies.lemn-cloze",
+      "type": "cloze",
+      "section": "voies",
+      "tags": [],
+      "text": "Au niveau du {{c1::bulbe}}, le 1er neurone lemniscal s'articule avec le 2e neurone qui croise la ligne médiane et forme le {{c2::ruban de Reil}} (lemniscus médian), qui se termine dans le {{c3::thalamus}}.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "sens.voies.st-recepteurs",
+      "type": "qcm",
+      "section": "voies",
+      "tags": [],
+      "question": "Les récepteurs de la voie spino-thalamique :",
+      "options": [
+        "Sont répartis dans l'ensemble des téguments",
+        "Sont des nocicepteurs",
+        "Sont des thermorécepteurs",
+        "Sont situés dans les capsules articulaires"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Voie spino-thalamique : récepteurs dans **tous les téguments** (**nocicepteurs** et **thermorécepteurs**).",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "sens.voies.st-trajet",
+      "type": "qcm",
+      "section": "voies",
+      "tags": [],
+      "question": "Voie spino-thalamique :",
+      "options": [
+        "Le 1er neurone s'articule dans la corne postérieure du même côté",
+        "Le 2e neurone croise la ligne médiane",
+        "Le 2e neurone monte dans le cordon latéral opposé",
+        "Le croisement se fait au niveau du bulbe",
+        "Elle monte dans le cordon postérieur homolatéral"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Spino-thalamique : relais dans la **corne postérieure homolatérale**, le 2e neurone **croise** (niveau médullaire) et monte dans le **cordon latéral opposé** jusqu'au **thalamus**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "sens.voies.st-projections",
+      "type": "qcm",
+      "section": "voies",
+      "tags": [],
+      "question": "Projections du 3e neurone spino-thalamique :",
+      "options": ["Substance réticulée", "Cortex cingulaire", "Cortex pariétal", "Cervelet"],
+      "answers": [0, 1, 2],
+      "explanation": "Le 3e neurone se projette vers la **substance réticulée** et le **cortex cingulaire** (aspects **émotionnels et neurovégétatifs** de la douleur) et le **cortex pariétal** (**localisation** de la douleur).",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "sens.voies.st-cloze",
+      "type": "cloze",
+      "section": "voies",
+      "tags": [],
+      "text": "Les projections spino-thalamiques vers la substance réticulée et le cortex {{c1::cingulaire}} expliquent les aspects émotionnels et neurovégétatifs de la douleur ; le cortex {{c2::pariétal}} intervient dans sa localisation.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "sens.subj.examen-conditions",
+      "type": "qcm",
+      "section": "subj",
+      "tags": [],
+      "question": "L'examen de la sensibilité nécessite :",
+      "options": [
+        "La coopération du patient",
+        "Une exploration méthodique et comparative",
+        "Les yeux fermés",
+        "Les yeux ouverts pour guider le patient"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Examen difficile : **coopération** du patient, exploration **méthodique et comparative**, **yeux fermés**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "sens.subj.douleur-def",
+      "type": "qcm",
+      "section": "subj",
+      "tags": [],
+      "question": "La douleur :",
+      "options": [
+        "Est une sensation pénible et désagréable",
+        "Est en rapport avec un dommage tissulaire présent ou potentiel",
+        "Doit être précisée par son type, son siège, ses circonstances et son évolution",
+        "Est une sensation anormale non douloureuse"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Douleur : sensation **pénible et désagréable** liée à un **dommage tissulaire présent ou potentiel** ; préciser **type, siège, circonstances, évolution**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "sens.subj.douleur-types",
+      "type": "qcm",
+      "section": "subj",
+      "tags": [],
+      "question": "Associez le type de douleur à sa description. Propositions justes :",
+      "options": [
+        "Lancinante : pulsatile, à type de battement",
+        "Térébrante : pénétrante, traversant les tissus",
+        "Fulgurante : en éclair",
+        "Causalgie : à type de cuisson ou brûlure",
+        "Constrictive : en éclair"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Lancinante** = pulsatile ; **térébrante** = pénétrante ; **fulgurante** = en éclair ; **causalgie** = cuisson/brûlure.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "sens.subj.causalgie-cloze",
+      "type": "cloze",
+      "section": "subj",
+      "tags": [],
+      "text": "La {{c1::causalgie}} est une douleur à type de cuisson ou brûlure ; la douleur {{c2::térébrante}} est pénétrante, traversant les tissus.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "sens.subj.douleur-aggrav",
+      "type": "qcm",
+      "section": "subj",
+      "tags": [],
+      "question": "Une douleur radiculaire peut être aggravée par :",
+      "options": [
+        "La toux",
+        "La défécation",
+        "L'effort",
+        "La manœuvre de Lasègue",
+        "Le repos strict allongé"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Aggravation par l'**augmentation de pression du LCR** (toux, défécation, effort) et par la **manœuvre de Lasègue**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "sens.subj.lasegue",
+      "type": "qcm",
+      "section": "subj",
+      "tags": [],
+      "question": "Manœuvre de Lasègue :",
+      "options": [
+        "Elle étire la racine par la flexion forcée de la hanche",
+        "Elle entraîne une radiculalgie",
+        "Elle entraîne une limitation de cette flexion",
+        "Elle consiste en une flexion de la nuque"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Lasègue : **étirement de la racine** par **flexion forcée de la hanche** → **radiculalgie** et **limitation** de la flexion.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "sens.subj.trijumeau",
+      "type": "qcm",
+      "section": "subj",
+      "tags": [],
+      "question": "La névralgie du trijumeau est un exemple de douleur :",
+      "options": ["Brève, en éclair", "Se répétant par accès", "Permanente", "Constrictive"],
+      "answers": [0, 1],
+      "explanation": "Évolution : douleur **brève en éclair se répétant par accès** — exemple : **névralgie du trijumeau**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "sens.subj.paresthesies",
+      "type": "qcm",
+      "section": "subj",
+      "tags": [],
+      "question": "Les paresthésies :",
+      "options": [
+        "Sont des sensations anormales spontanées non douloureuses",
+        "Peuvent être à type de fourmillements ou picotements",
+        "Peuvent être à type d'engourdissement",
+        "Peuvent être une sensation de courant d'eau chaude ou froide",
+        "Sont provoquées par une stimulation douloureuse"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Paresthésies : sensations anormales **spontanées non douloureuses** (fourmillements, picotements, engourdissement, eau chaude/froide).",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "sens.subj.lhermitte",
+      "type": "qcm",
+      "section": "subj",
+      "tags": [],
+      "question": "Le signe de Lhermitte :",
+      "options": [
+        "Est une sensation de décharge électrique",
+        "Parcourt de haut en bas le rachis et les membres",
+        "Survient lors de la flexion de la nuque",
+        "Survient lors de la flexion forcée de la hanche"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Lhermitte** : décharge électrique parcourant le **rachis et les membres** lors de la **flexion de la nuque**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "sens.subj.lhermitte-cloze",
+      "type": "cloze",
+      "section": "subj",
+      "tags": [],
+      "text": "La sensation de décharge électrique parcourant le rachis et les membres lors de la flexion de la nuque est le signe de {{c1::Lhermitte}}.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "sens.obj.superficielle-tech",
+      "type": "qcm",
+      "section": "obj",
+      "tags": [],
+      "question": "Exploration de la sensibilité superficielle :",
+      "options": [
+        "Tactile : attouchement par la pulpe du doigt ou une tige de coton",
+        "Douleur : épingle, de façon alternée avec le tact",
+        "Température : tubes chaud (40°) et froid (25°) alternés",
+        "Vibration : diapason"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Superficielle : **tact** (pulpe/coton), **douleur** (épingle alternée avec le tact), **thermique** (tubes **40°/25°**). Le diapason explore la pallesthésie (profonde).",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "sens.obj.temperature-cloze",
+      "type": "cloze",
+      "section": "obj",
+      "tags": [],
+      "text": "La sensibilité thermique est testée par des tubes en verre chaud ({{c1::40°}}) et froid ({{c2::25°}}) posés de façon alternée.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "sens.obj.troubles-superf",
+      "type": "qcm",
+      "section": "obj",
+      "tags": [],
+      "question": "Troubles de la sensibilité superficielle — propositions justes :",
+      "options": [
+        "L'anesthésie est l'abolition d'un ou plusieurs types de sensibilité",
+        "L'hypoesthésie est une diminution de la sensibilité",
+        "L'anesthésie peut être totale ou dissociée",
+        "L'hyperpathie est une simple diminution de la sensibilité"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Anesthésie** = abolition (totale ou **dissociée**) ; **hypoesthésie** = diminution.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "sens.obj.allodynie",
+      "type": "qcm",
+      "section": "obj",
+      "tags": [],
+      "question": "L'allodynie :",
+      "options": [
+        "Est une dysesthésie",
+        "Est une sensation douloureuse après une stimulation non douloureuse",
+        "Exemple : un frottement ressenti comme une douleur",
+        "Est une abolition de la sensibilité douloureuse"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Allodynie : **dysesthésie** où une stimulation **non douloureuse** provoque une **douleur** (vibration ressentie comme brûlure, frottement comme douleur).",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "sens.obj.hyperpathie",
+      "type": "qcm",
+      "section": "obj",
+      "tags": [],
+      "question": "L'hyperpathie :",
+      "options": [
+        "Toute stimulation est ressentie de façon pénible et désagréable",
+        "La douleur est d'emblée à son maximum",
+        "La douleur est mal localisée",
+        "La douleur tend à diffuser et à persister après la stimulation",
+        "La douleur est parfaitement localisée et brève"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Hyperpathie : stimulation ressentie comme **pénible**, douleur **d'emblée maximale**, **mal localisée**, qui **diffuse** et **persiste** après la stimulation.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "sens.obj.dysesthesie-cloze",
+      "type": "cloze",
+      "section": "obj",
+      "tags": [],
+      "text": "La {{c1::dysesthésie}} est une modification des sensibilités autre que l'hypo- et l'hyperesthésie.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "sens.obj.profonde-consciente",
+      "type": "qcm",
+      "section": "obj",
+      "tags": [],
+      "question": "Sensibilité profonde consciente — associez :",
+      "options": [
+        "Kinesthésie : sens de position des segments par mobilisation passive",
+        "Pallesthésie : sensibilité vibratoire osseuse au diapason",
+        "Baresthésie : sensibilité aux différences de poids",
+        "Pallesthésie : sensibilité aux différences de poids"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Kinesthésie** (position, pouce/gros orteil), **pallesthésie** (diapason), **baresthésie** (poids).",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "sens.obj.profonde-inconsciente",
+      "type": "qcm",
+      "section": "obj",
+      "tags": [],
+      "question": "L'étude de la sensibilité profonde inconsciente comprend :",
+      "options": [
+        "L'étude du tonus",
+        "L'étude des réflexes ostéo-tendineux",
+        "Les épreuves doigt-nez et talon-genou",
+        "L'étude de la station debout et de la marche yeux fermés",
+        "La graphesthésie"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Profonde inconsciente : **tonus**, **ROT**, **coordination** (doigt-nez, talon-genou), **station debout et marche yeux fermés**.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "sens.obj.troubles-profonde",
+      "type": "qcm",
+      "section": "obj",
+      "tags": [],
+      "question": "Troubles observés lors d'une atteinte de la sensibilité profonde :",
+      "options": [
+        "Akinesthésie",
+        "Hypo- ou apallesthésie",
+        "Abaresthésie",
+        "Hypotonie de passivité et d'extensibilité",
+        "Hyperréflexie ostéo-tendineuse"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Troubles : **akinesthésie**, **hypo/apallesthésie**, **abaresthésie**, **hypotonie**, **abolition ou diminution des ROT**, **ataxie proprioceptive**.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "sens.obj.ataxie-proprio",
+      "type": "qcm",
+      "section": "obj",
+      "tags": [],
+      "question": "L'ataxie proprioceptive se manifeste par :",
+      "options": [
+        "Une dysmétrie doigt-nez",
+        "Une marche talonnante",
+        "Un signe de Romberg proprioceptif",
+        "Une marche en fauchant"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Ataxie proprioceptive : **dysmétrie doigt-nez**, marche **talonnante**, **Romberg proprioceptif**.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "sens.obj.pallesthesie-cloze",
+      "type": "cloze",
+      "section": "obj",
+      "tags": [],
+      "text": "La {{c1::pallesthésie}} est la sensibilité osseuse vibratoire, recherchée à l'aide d'un {{c2::diapason}}.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "sens.discrim.discrimination",
+      "type": "qcm",
+      "section": "discrim",
+      "tags": [],
+      "question": "Capacités de discrimination sensitive :",
+      "options": [
+        "La discrimination spatiale s'explore par le compas de Weber",
+        "La discrimination spatiale est la capacité à distinguer deux stimulus simultanés très proches",
+        "La topoesthésie est la capacité à localiser avec précision un stimulus",
+        "L'adaptation sensitive apprécie la durée entre stimulation et sensation",
+        "La topoesthésie est la reconnaissance des objets par la palpation"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Compas de Weber** (discrimination de 2 points), **topoesthésie** (localisation), **adaptation sensitive** (persistance anormale ou disparition prématurée).",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "sens.discrim.weber-cloze",
+      "type": "cloze",
+      "section": "discrim",
+      "tags": [],
+      "text": "La discrimination spatiale s'explore par le compas de {{c1::Weber}} : capacité à distinguer deux stimulus simultanés et très proches.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "sens.discrim.stereo-grapho",
+      "type": "qcm",
+      "section": "discrim",
+      "tags": [],
+      "question": "Aspects élaborés de la sensibilité :",
+      "options": [
+        "La stéréognosie est la reconnaissance des objets par la palpation",
+        "La graphesthésie est l'identification de chiffres ou lettres tracés sur la peau",
+        "La somatognosie correspond à la notion de schéma corporel",
+        "La graphesthésie est la reconnaissance des objets par la palpation"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Stéréognosie** (objets : taille, forme, consistance), **graphesthésie** (chiffres/lettres sur la peau), **somatognosie** (schéma corporel).",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "sens.discrim.somatognosie",
+      "type": "qcm",
+      "section": "discrim",
+      "tags": [],
+      "question": "Troubles de la somatognosie — associations justes :",
+      "options": [
+        "Hémiasomatognosie : méconnaissance d'un hémicorps",
+        "Anosognosie : méconnaissance du trouble présent",
+        "Autotopoagnosie : impossibilité de désigner les parties du corps",
+        "Illusion d'un membre fantôme ou supplémentaire",
+        "Anosognosie : impossibilité de désigner les doigts"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Somatognosie : **hémiasomatognosie**, **anosognosie**, **autotopoagnosie**, membre fantôme, **agnosie digitale**, indistinction droite-gauche, asymbolie à la douleur.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "sens.discrim.anosognosie-cloze",
+      "type": "cloze",
+      "section": "discrim",
+      "tags": [],
+      "text": "L'{{c1::anosognosie}} est la méconnaissance du trouble présent ; l'{{c2::hémiasomatognosie}} est la méconnaissance d'un hémicorps.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "sens.snp.ganglion",
+      "type": "qcm",
+      "section": "snp",
+      "tags": [],
+      "question": "L'atteinte du ganglion sensitif :",
+      "options": [
+        "Atteint tous les types de sensibilité",
+        "A une topographie radiculaire",
+        "Se voit dans le zona",
+        "Se voit dans le tabès et la maladie de Thévenard",
+        "Respecte la sensibilité profonde"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Ganglion sensitif : **tous les types** de sensibilité, topographie **radiculaire** (zona, tabès, maladie de Thévenard).",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "sens.snp.racines",
+      "type": "qcm",
+      "section": "snp",
+      "tags": [],
+      "question": "L'atteinte d'une racine se manifeste par :",
+      "options": [
+        "Une radiculalgie",
+        "Une hypo- ou anesthésie strictement radiculaire (dermatome)",
+        "Une abolition des ROT dans le territoire de la racine",
+        "Une anesthésie en gants et en chaussettes"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Atteinte radiculaire : **radiculalgie**, hypo/anesthésie dans le **dermatome**, **abolition des ROT** du territoire.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "sens.snp.radiculalgie",
+      "type": "qcm",
+      "section": "snp",
+      "tags": [],
+      "question": "La radiculalgie :",
+      "options": [
+        "Est une douleur spontanée violente à point de départ rachidien",
+        "Suit le trajet de la racine",
+        "Est exacerbée par la mobilisation du rachis, l'éternuement, la toux ou la défécation",
+        "Est une douleur diffuse à tout un hémicorps"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Radiculalgie : douleur **violente à départ rachidien**, sur le **trajet radiculaire**, exacerbée par mobilisation, éternuement, toux, défécation.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "sens.snp.pluriradic",
+      "type": "qcm",
+      "section": "snp",
+      "tags": [],
+      "question": "Atteintes pluriradiculaires :",
+      "options": [
+        "Polyradiculoneuropathie",
+        "Syndrome de la queue de cheval",
+        "Atteinte plexique",
+        "Mononeuropathie"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Pluriradiculaire : **polyradiculoneuropathie** (atteinte diffuse symétrique des racines et nerfs), **queue de cheval**, **atteinte plexique**.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "sens.snp.mononeuropathie",
+      "type": "qcm",
+      "section": "snp",
+      "tags": [],
+      "question": "La mononeuropathie :",
+      "options": [
+        "Est l'atteinte d'un seul tronc nerveux, y compris un nerf crânien",
+        "Peut donner une atteinte sensitive dissociée",
+        "Donne des troubles dans le territoire d'innervation du tronc",
+        "Peut être d'origine traumatique, compressive ou obstétricale",
+        "Est une atteinte bilatérale et symétrique"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Mononeuropathie : **un seul tronc** (y compris crânien), troubles dans son **territoire**, parfois **dissociée** ; causes : traumatisme, compression, élongation, infection, post-op, obstétricale.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "sens.snp.mononeuro-multiple",
+      "type": "qcm",
+      "section": "snp",
+      "tags": [],
+      "question": "La mononeuropathie multiple :",
+      "options": [
+        "Est une atteinte successive de plusieurs troncs",
+        "Est asymétrique",
+        "Est généralement asynchrone",
+        "Peut être due au diabète, à une vascularite ou à la lèpre",
+        "Est bilatérale, symétrique et distale"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Mononeuropathie multiple : atteinte **successive, asymétrique, asynchrone** ; étiologies : **vascularite, diabète, lèpre**.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "sens.snp.polyneuropathie",
+      "type": "qcm",
+      "section": "snp",
+      "tags": [],
+      "question": "La polyneuropathie :",
+      "options": [
+        "Est une atteinte diffuse, bilatérale et symétrique",
+        "Prédomine en distalité",
+        "Donne une hypo- ou anesthésie en gants et en chaussettes",
+        "Se manifeste par des douleurs profondes et des paresthésies",
+        "Est asymétrique et asynchrone"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Polyneuropathie : **diffuse, bilatérale, symétrique, distale** ; douleurs profondes, paresthésies, anesthésie en **gants et chaussettes**.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "sens.snp.polyneuro-etio",
+      "type": "qcm",
+      "section": "snp",
+      "tags": [],
+      "question": "Étiologies des polyneuropathies citées dans le cours :",
+      "options": [
+        "Carentielle (B1, B6)",
+        "Toxique (plomb, arsenic)",
+        "Métabolique (diabète, insuffisance rénale chronique)",
+        "Infectieuse et néoplasique",
+        "Lèpre, typiquement sous forme symétrique distale"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Polyneuropathies : **carentielle** (B1, B6), **toxique** (Pb, arsenic), **métabolique** (diabète, IRC), **infectieuse**, **néoplasique**. La lèpre est citée pour la mononeuropathie multiple.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "sens.snp.gants-cloze",
+      "type": "cloze",
+      "section": "snp",
+      "tags": [],
+      "text": "La polyneuropathie donne une hypo- ou anesthésie particulière en {{c1::gants}} et en {{c2::chaussettes}}.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "sens.snc.section-complete",
+      "type": "qcm",
+      "section": "snc",
+      "tags": [],
+      "question": "Section médullaire complète :",
+      "options": [
+        "Abolition de la sensibilité à tous les modes",
+        "Il faut préciser la limite supérieure (niveau lésionnel)",
+        "Étiologies : traumatisme, compression, infarctus spinal, myélite",
+        "La sensibilité profonde est conservée"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Section complète : **abolition à tous les modes**, la **limite supérieure** est capitale (niveau de la lésion).",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "sens.snc.cordonnal-post",
+      "type": "qcm",
+      "section": "snc",
+      "tags": [],
+      "question": "Syndrome cordonnal postérieur :",
+      "options": [
+        "Dissociation de type tabétique",
+        "Douleurs fulgurantes",
+        "Paresthésies avec signe de Lhermitte",
+        "Atteinte de la sensibilité profonde et tactile fine",
+        "Anesthésie thermo-algique isolée"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Cordonnal postérieur : dissociation **tabétique**, douleurs **fulgurantes**, **Lhermitte**, atteinte **profonde et tactile fine**.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "sens.snc.cordonnal-etio",
+      "type": "qcm",
+      "section": "snc",
+      "tags": [],
+      "question": "Étiologies du syndrome cordonnal postérieur :",
+      "options": [
+        "Tabès",
+        "Sclérose en plaques",
+        "Carence en vitamine B12",
+        "Infarctus spinal et compression postérieure",
+        "Névralgie du trijumeau"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Étiologies : **tabès**, infarctus spinal, compression postérieure, **SEP**, **carence en B12**.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "sens.snc.radiculo-cordonnal",
+      "type": "qcm",
+      "section": "snc",
+      "tags": [],
+      "question": "Le syndrome radiculo-cordonnal postérieur :",
+      "options": [
+        "Associe un syndrome cordonnal postérieur et une aréflexie",
+        "Comporte des crises viscérales et des troubles trophiques",
+        "Est pathognomonique du tabès (syphilis tertiaire)",
+        "Est pathognomonique de la syringomyélie"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Radiculo-cordonnal postérieur : cordonnal post. + **aréflexie** + **crises viscérales** + **troubles trophiques** → **pathognomonique du tabès**.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "sens.snc.syringomyelie",
+      "type": "qcm",
+      "section": "snc",
+      "tags": [],
+      "question": "Syndrome syringomyélique :",
+      "options": [
+        "Anesthésie en bande ou suspendue",
+        "Anesthésie thermo-algésique",
+        "Conservation de la sensibilité profonde et tactile",
+        "Atteinte centro-médullaire de quelques segments",
+        "Atteinte de la sensibilité profonde avec conservation thermo-algique"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Syringomyélie : anesthésie **suspendue** (en bande), **dissociée** : **thermo-algique abolie**, **profonde et tactile conservées** ; atteinte **centro-médullaire**.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "sens.snc.syringo-cloze",
+      "type": "cloze",
+      "section": "snc",
+      "tags": [],
+      "text": "Le syndrome syringomyélique réalise une anesthésie {{c1::suspendue}} dissociée : anesthésie {{c2::thermo-algésique}} avec conservation de la sensibilité {{c3::profonde et tactile}}.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "sens.snc.spinothalamique",
+      "type": "qcm",
+      "section": "snc",
+      "tags": [],
+      "question": "Syndrome spino-thalamique (médullaire) :",
+      "options": [
+        "Douleurs à type de brûlure, déchirure, broiement",
+        "Parfois une hyperpathie",
+        "Anesthésie thermo-algésique controlatérale à la lésion",
+        "Anesthésie thermo-algésique homolatérale à la lésion"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Spino-thalamique : douleurs (brûlure, déchirure, broiement), parfois **hyperpathie**, anesthésie **thermo-algique controlatérale** (la voie a croisé dans la moelle).",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "sens.snc.brown-sequard",
+      "type": "qcm",
+      "section": "snc",
+      "tags": [],
+      "question": "Syndrome de Brown-Séquard (hémisection de la moelle) :",
+      "options": [
+        "Syndrome spino-thalamique controlatéral",
+        "Syndrome pyramidal homolatéral",
+        "Syndrome cordonnal postérieur homolatéral",
+        "Syndrome cordonnal postérieur controlatéral",
+        "Syndrome pyramidal controlatéral"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Brown-Séquard : **spino-thalamique controlatéral** + **pyramidal et cordonnal postérieur homolatéraux** ; préciser la limite supérieure.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "sens.snc.brown-cloze",
+      "type": "cloze",
+      "section": "snc",
+      "tags": [],
+      "text": "Le syndrome de Brown-Séquard associe un syndrome spino-thalamique {{c1::controlatéral}} et un syndrome pyramidal et cordonnal postérieur {{c2::homolatéral}}.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "sens.snc.wallenberg",
+      "type": "qcm",
+      "section": "snc",
+      "tags": [],
+      "question": "Syndrome de Wallenberg :",
+      "options": [
+        "C'est un syndrome alterne sensitif",
+        "Il est secondaire à un infarctus du bulbe rachidien",
+        "Il donne, du côté opposé à la lésion, une hémianesthésie thermo-algique sans participation de la face",
+        "Il donne, du côté de la lésion, une anesthésie thermo-algique de la face",
+        "Il est secondaire à une lésion thalamique"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Wallenberg (infarctus **bulbaire**) : **controlatéral** = hémianesthésie thermo-algique **sans la face** ; **homolatéral** = anesthésie de la **face**, paralysie pharynx/larynx, syndrome vestibulaire, **Claude Bernard-Horner**, hémisyndrome **cérébelleux**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "sens.snc.wallenberg-homo",
+      "type": "qcm",
+      "section": "snc",
+      "tags": [],
+      "question": "Dans le syndrome de Wallenberg, du côté de la lésion on trouve :",
+      "options": [
+        "Une paralysie du pharynx et du larynx",
+        "Un syndrome vestibulaire",
+        "Un syndrome de Claude Bernard-Horner",
+        "Un hémisyndrome cérébelleux",
+        "Une hémianesthésie thermo-algique du corps"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Côté de la lésion : anesthésie faciale, **pharynx/larynx**, **vestibulaire**, **Claude Bernard-Horner**, **cérébelleux**. L'hémianesthésie du corps est **controlatérale**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "sens.snc.thalamus",
+      "type": "qcm",
+      "section": "snc",
+      "tags": [],
+      "question": "Lésion du thalamus (syndrome thalamique) :",
+      "options": [
+        "Douleur et hyperpathie très caractéristiques",
+        "Intéressent tout un hémicorps",
+        "Une localisation chéiro-orale est très fréquente",
+        "Les troubles prédominent toujours à la face et aux extrémités distales par somatotopie"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Thalamus (forme pure de **Roussy**) : **douleur et hyperpathie** d'un **hémicorps**, rarement paresthésies/anesthésie ; localisation **chéiro-orale** fréquente.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "sens.snc.parietal",
+      "type": "qcm",
+      "section": "snc",
+      "tags": [],
+      "question": "Lésion pariétale :",
+      "options": [
+        "Troubles sensitifs croisés",
+        "Troubles non proportionnels (somatotopie), prédominant à la face et aux extrémités",
+        "Crises d'épilepsie sensitives fréquentes",
+        "Atteinte surtout de la sensibilité profonde",
+        "Atteinte surtout de la sensibilité thermo-algique"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Pariétal : troubles **croisés**, **non proportionnels**, prédominant **face et extrémités distales**, **crises sensitives**, atteinte surtout **profonde**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "sens.snc.cheiro-orale-cloze",
+      "type": "cloze",
+      "section": "snc",
+      "tags": [],
+      "text": "Dans la lésion du thalamus, une localisation {{c1::chéiro-orale}} est très fréquente.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "sens.cas.cas-polyneuro",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un diabétique de 60 ans se plaint de fourmillements et de douleurs des deux pieds. L'examen trouve une hypoesthésie symétrique des deux pieds et des deux mains, à prédominance distale. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une polyneuropathie",
+        "La topographie est dite en gants et en chaussettes",
+        "Le diabète est une étiologie métabolique",
+        "Il s'agit d'une mononeuropathie multiple",
+        "L'atteinte est radiculaire"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Atteinte **bilatérale, symétrique, distale** (gants/chaussettes) → **polyneuropathie** ; diabète = cause **métabolique**.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "sens.cas.cas-radic",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un homme de 45 ans présente une douleur violente partant du rachis lombaire et descendant le long de la jambe, aggravée par la toux. La manœuvre de Lasègue est positive. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une radiculalgie",
+        "La toux aggrave la douleur en augmentant la pression du LCR",
+        "On peut trouver une hypoesthésie dans le dermatome correspondant",
+        "On peut trouver une abolition du ROT du territoire de la racine",
+        "La douleur suit le trajet d'un tronc nerveux unique distal"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Douleur à départ **rachidien** sur un **trajet radiculaire**, aggravée par la toux, **Lasègue positif** → **radiculalgie** ; chercher hypoesthésie du **dermatome** et abolition du **ROT**.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "sens.cas.cas-syringo",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Une femme de 30 ans s'est brûlée aux deux mains sans le sentir. L'examen trouve une anesthésie thermo-algique en bande sur les membres supérieurs et le haut du thorax, avec un tact et une sensibilité profonde normaux. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'un syndrome syringomyélique",
+        "L'anesthésie est dite suspendue et dissociée",
+        "L'atteinte est centro-médullaire",
+        "Il s'agit d'un syndrome cordonnal postérieur"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Anesthésie **thermo-algique suspendue** avec **tact et profonde conservés** → **syringomyélie** (atteinte **centro-médullaire**).",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "sens.cas.cas-brown",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Après un coup de couteau dans le dos, un patient présente un déficit moteur avec signe de Babinski et une perte de la sensibilité profonde du membre inférieur droit, et une perte de la sensibilité thermo-algique du membre inférieur gauche. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'un syndrome de Brown-Séquard",
+        "La lésion médullaire est à droite",
+        "Le syndrome spino-thalamique est controlatéral à la lésion",
+        "Il faut préciser la limite supérieure des troubles",
+        "La lésion médullaire est à gauche"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Pyramidal + cordonnal postérieur **droits** (homolatéraux) et spino-thalamique **gauche** (controlatéral) → **hémisection droite** de la moelle (Brown-Séquard).",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "sens.cas.cas-b12",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Une patiente de 55 ans présente une marche talonnante, un signe de Romberg et une apallesthésie des membres inférieurs ; elle décrit une décharge électrique dans le dos à la flexion de la nuque. Une carence vitaminique est suspectée. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'un syndrome cordonnal postérieur",
+        "La décharge à la flexion de la nuque est le signe de Lhermitte",
+        "Une carence en vitamine B12 est une étiologie possible",
+        "Il s'agit d'une ataxie proprioceptive",
+        "La sensibilité thermo-algique est électivement atteinte"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Ataxie proprioceptive (marche talonnante, Romberg), **apallesthésie**, **Lhermitte** → **cordonnal postérieur** ; la **carence en B12** est une cause classique.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "sens.cas.cas-wallenberg",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un homme de 70 ans présente brutalement des troubles de la déglutition, une anesthésie thermo-algique de l'hémiface gauche, un ptosis avec myosis gauche, une ataxie de l'hémicorps gauche et une anesthésie thermo-algique de l'hémicorps droit. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'un syndrome de Wallenberg",
+        "La lésion est bulbaire gauche",
+        "Le ptosis avec myosis évoque un syndrome de Claude Bernard-Horner",
+        "Il s'agit d'un syndrome alterne sensitif",
+        "La lésion est thalamique droite"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Signes faciaux, Horner, cérébelleux **gauches** + hémianesthésie thermo-algique du corps **droite** → **Wallenberg** par infarctus **bulbaire gauche**.",
+      "source": {
+        "page": 9
+      }
+    }
+  ]
+}

@@ -30,6 +30,51 @@
           "id": "neuro.parkinson",
           "title": "Cours 5 · Syndrome parkinsonien",
           "file": "neurologique/syndrome-parkinsonien.json"
+        },
+        {
+          "id": "neuro.vestibulaire",
+          "title": "Cours 6 · Syndrome vestibulaire",
+          "file": "neurologique/syndrome-vestibulaire.json"
+        },
+        {
+          "id": "neuro.sensibilite",
+          "title": "Cours 7 · Troubles de la sensibilité",
+          "file": "neurologique/troubles-sensibilite.json"
+        },
+        {
+          "id": "neuro.cephalee",
+          "title": "Cours 8 · Céphalées et migraines",
+          "file": "neurologique/cephalees-migraines.json"
+        },
+        {
+          "id": "neuro.locomoteur",
+          "title": "Cours 9 · Sémiologie de l'appareil locomoteur",
+          "file": "neurologique/appareil-locomoteur.json"
+        },
+        {
+          "id": "neuro.cerebelleux",
+          "title": "Cours 10 · Syndrome cérébelleux",
+          "file": "neurologique/syndrome-cerebelleux.json"
+        },
+        {
+          "id": "neuro.examens-comp",
+          "title": "Cours 11 · Examens complémentaires en neurologie",
+          "file": "neurologique/examens-complementaires.json"
+        },
+        {
+          "id": "neuro.rachis",
+          "title": "Cours 12 · Sémiologie du rachis",
+          "file": "neurologique/semiologie-rachis.json"
+        },
+        {
+          "id": "neuro.conscience",
+          "title": "Cours 13 · Troubles de la conscience",
+          "file": "neurologique/troubles-conscience.json"
+        },
+        {
+          "id": "neuro.cutanee",
+          "title": "Cours 14 · Sémiologie cutanée",
+          "file": "neurologique/semiologie-cutanee.json"
         }
       ]
     },

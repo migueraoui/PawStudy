@@ -1,0 +1,809 @@
+{
+  "schemaVersion": 1,
+  "id": "neuro.examens-comp",
+  "title": "Cours 11 · Examens complémentaires en neurologie",
+  "source": "Cours de sémiologie neurologique – Examens complémentaires de la neurologie",
+  "sections": [
+    {
+      "id": "demarche",
+      "title": "Démarche diagnostique"
+    },
+    {
+      "id": "bio",
+      "title": "Examens biologiques et biopsies"
+    },
+    {
+      "id": "pl",
+      "title": "Ponction lombaire"
+    },
+    {
+      "id": "lcs",
+      "title": "Analyse du LCS"
+    },
+    {
+      "id": "ephys",
+      "title": "Examens électrophysiologiques"
+    },
+    {
+      "id": "imagerie",
+      "title": "Neuro-imagerie"
+    },
+    {
+      "id": "autres",
+      "title": "Doppler, échographie, scintigraphie, génétique"
+    },
+    {
+      "id": "cas",
+      "title": "Cas cliniques"
+    }
+  ],
+  "cards": [
+    {
+      "id": "excomp.demarche.regle",
+      "type": "qcm",
+      "section": "demarche",
+      "tags": [],
+      "question": "Règle primordiale des examens complémentaires en neurologie :",
+      "options": [
+        "Ils doivent être guidés par la clinique",
+        "Ils doivent être interprétés selon les données cliniques spécifiques du patient",
+        "Ils remplacent l'examen neurologique",
+        "Ils doivent être demandés de façon systématique et exhaustive"
+      ],
+      "answers": [0, 1],
+      "explanation": "Les examens complémentaires sont **guidés par la clinique** et **interprétés selon le contexte** du patient.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "excomp.demarche.etapes",
+      "type": "qcm",
+      "section": "demarche",
+      "tags": [],
+      "question": "La démarche diagnostique en neurologie comporte :",
+      "options": [
+        "Reconnaître les signes et symptômes (interrogatoire, examen neurologique et somatique)",
+        "Faire un regroupement syndromique",
+        "Asseoir un diagnostic topographique",
+        "Demander une IRM avant tout interrogatoire"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "1) **Signes** (interrogatoire, examen) → 2) **regroupement syndromique** → 3) **diagnostic topographique**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "excomp.demarche.syndromes",
+      "type": "qcm",
+      "section": "demarche",
+      "tags": [],
+      "question": "Exemples de regroupements syndromiques cités :",
+      "options": [
+        "Syndrome pyramidal",
+        "Syndrome extrapyramidal",
+        "Syndrome cérébelleux",
+        "Syndromes neurogène et myogène"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Syndromes : **pyramidal**, **extrapyramidal**, **cérébelleux**, **neurogène**, **myogène**…",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "excomp.demarche.topo",
+      "type": "qcm",
+      "section": "demarche",
+      "tags": [],
+      "question": "Le diagnostic topographique distingue une atteinte :",
+      "options": [
+        "D'un lobe cérébral",
+        "Diffuse, focale ou multifocale",
+        "Multisystématisée ou multisystémique",
+        "Uniquement psychiatrique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Topographie : **lobe**, **diffuse**, **focale**, **multifocale**, **multisystématisée**, **multisystémique**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "excomp.demarche.hierarchie",
+      "type": "qcm",
+      "section": "demarche",
+      "tags": [],
+      "question": "Hiérarchie de la demande des examens complémentaires :",
+      "options": [
+        "L'examen neurologique est le point de départ",
+        "Le diagnostic positif est orienté par la topographie de la lésion",
+        "Le diagnostic étiologique est guidé par le contexte clinique",
+        "Les examens morphologiques comprennent Rx, TDM, IRM, artériographie",
+        "EEG, ENMG et PE sont des examens morphologiques"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Examen neuro → **diagnostic positif** (topographie : **morphologiques** Rx/TDM/IRM/artério et **fonctionnels** EEG/ENMG/PE) → **diagnostic étiologique** (contexte : biologie, anapath, électrophysiologie, imagerie, génétique).",
+      "source": {
+        "page": 35
+      }
+    },
+    {
+      "id": "excomp.demarche.hierarchie-cloze",
+      "type": "cloze",
+      "section": "demarche",
+      "tags": [],
+      "text": "EEG, ENMG et potentiels évoqués sont des examens {{c1::fonctionnels}} ; Rx, TDM, IRM et artériographie sont des examens {{c2::morphologiques}}.",
+      "source": {
+        "page": 35
+      }
+    },
+    {
+      "id": "excomp.bio.lcs-analyse",
+      "type": "qcm",
+      "section": "bio",
+      "tags": [],
+      "question": "L'étude du liquide cérébrospinal par ponction lombaire comprend :",
+      "options": [
+        "Le dosage des protéines (protéinorachie)",
+        "La glycorachie et le chlore",
+        "La recherche d'une sécrétion intrathécale d'immunoglobulines",
+        "L'étude bactériologique"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "LCS : **protéinorachie**, **glycorachie**, **chlore**, **sécrétion intrathécale d'Ig**, **bactériologie**, sérologies — objectif : rechercher une **inflammation ou une infection**.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "excomp.bio.biopsies",
+      "type": "qcm",
+      "section": "bio",
+      "tags": [],
+      "question": "Biopsies en neurologie :",
+      "options": [
+        "Biopsie méningée ou cérébrale : en cas de processus tumoral",
+        "Biopsie des nerfs périphériques : à visée étiologique",
+        "Biopsie musculaire : l'étude anatomopathologique précise la nature de la lésion",
+        "La biopsie cérébrale est l'examen de première intention de toute céphalée"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Biopsie **méningée/cérébrale** (tumeur), **nerveuse** (étiologie), **musculaire** (nature de la lésion en anapath).",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "excomp.pl.ci-relatives",
+      "type": "qcm",
+      "section": "pl",
+      "tags": [],
+      "question": "Contre-indications relatives de la ponction lombaire :",
+      "options": [
+        "Infection au niveau du site de ponction",
+        "Diathèse hémorragique",
+        "HTIC due à une lésion expansive intracrânienne",
+        "Blocage de l'écoulement du LCS (sténose de l'aqueduc, Chiari I, compression médullaire tumorale)",
+        "Fièvre isolée avec raideur de nuque"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "CI : **infection locale**, **troubles de l'hémostase**, **HTIC par masse**, **blocage du LCS** (aqueduc, Chiari I, compression médullaire).",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "excomp.pl.imagerie-avant",
+      "type": "qcm",
+      "section": "pl",
+      "tags": [],
+      "question": "Avant toute ponction lombaire, une TDM ou une IRM est nécessaire en cas :",
+      "options": [
+        "D'œdème papillaire",
+        "De signes de localisation neurologiques",
+        "Pour éliminer un processus expansif risquant un engagement",
+        "De simple céphalée sans aucun signe de localisation ni œdème papillaire"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Œdème papillaire ou **signes de localisation** → **imagerie avant PL** (risque d'**engagement** transtentoriel ou cérébelleux).",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "excomp.pl.engagement-cloze",
+      "type": "cloze",
+      "section": "pl",
+      "tags": [],
+      "text": "En cas d'œdème papillaire, une PL sans imagerie préalable expose à un {{c1::engagement}} transtentoriel ou cérébelleux.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "excomp.pl.position",
+      "type": "qcm",
+      "section": "pl",
+      "tags": [],
+      "question": "Position du patient pour la ponction lombaire :",
+      "options": [
+        "Habituellement en décubitus latéral gauche",
+        "S'il est coopérant, il serre ses genoux et se recroqueville au maximum",
+        "Ou assis au bord du lit, en particulier s'il est obèse, appuyé sur une table",
+        "En décubitus ventral, jambes tendues"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Décubitus latéral gauche** recroquevillé, ou **assis** au bord du lit (surtout si **obèse**).",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "excomp.pl.niveau",
+      "type": "qcm",
+      "section": "pl",
+      "tags": [],
+      "question": "Technique de la ponction lombaire :",
+      "options": [
+        "Aiguille munie d'un mandrin",
+        "Espace interépineux L3-L4 ou L4-L5",
+        "L'épineuse de L4 est sur la ligne reliant les crêtes iliaques",
+        "On retire le mandrin après l'entrée dans l'espace sous-arachnoïdien pour laisser s'écouler le LCS",
+        "Ponction au niveau T12-L1"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Aiguille **à mandrin**, **L3-L4 ou L4-L5** (L4 = ligne des **crêtes iliaques**), retrait du mandrin dans l'espace **sous-arachnoïdien**.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "excomp.pl.cretes-cloze",
+      "type": "cloze",
+      "section": "pl",
+      "tags": [],
+      "text": "L'épineuse de {{c1::L4}} est située sur la ligne reliant les {{c2::crêtes iliaques}}.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "excomp.pl.mesures",
+      "type": "qcm",
+      "section": "pl",
+      "tags": [],
+      "question": "Au cours et après la ponction lombaire :",
+      "options": [
+        "La pression d'ouverture est mesurée avec un manomètre",
+        "Quatre tubes sont remplis de 2 à 10 mL de LCS chacun",
+        "Le point de ponction est recouvert d'un pansement adhésif stérile",
+        "Des céphalées post-PL surviennent chez environ 10 % des patients",
+        "Un seul tube de 50 mL est prélevé"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Manomètre** (pression d'ouverture), **4 tubes de 2–10 mL**, pansement stérile ; **céphalées post-PL ≈ 10 %**.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "excomp.pl.post-pl-cloze",
+      "type": "cloze",
+      "section": "pl",
+      "tags": [],
+      "text": "Des céphalées post-ponction lombaire peuvent survenir chez environ {{c1::10}} % des patients.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "excomp.lcs.aspect",
+      "type": "qcm",
+      "section": "lcs",
+      "tags": [],
+      "question": "Aspect du liquide céphalorachidien :",
+      "options": [
+        "Le LCS normal est clair et incolore (eau de roche)",
+        "Plus de 300 cellules/µL rendent le liquide trouble voire opalescent",
+        "La présence de sang peut résulter d'une ponction traumatique",
+        "La présence de sang peut traduire une hémorragie sous-arachnoïdienne",
+        "Le LCS normal est jaune citrin"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "LCS normal **eau de roche** ; **≥ 300 cellules/µL** → **trouble** ; sang : **ponction traumatique** ou **hémorragie sous-arachnoïdienne**.",
+      "source": {
+        "page": 12
+      }
+    },
+    {
+      "id": "excomp.lcs.eau-roche-cloze",
+      "type": "cloze",
+      "section": "lcs",
+      "tags": [],
+      "text": "Le LCS normal est clair et incolore, dit « {{c1::eau de roche}} » ; au-delà de {{c2::300}} cellules/µL, il devient trouble.",
+      "source": {
+        "page": 12
+      }
+    },
+    {
+      "id": "excomp.lcs.traumatique",
+      "type": "qcm",
+      "section": "lcs",
+      "tags": [],
+      "question": "Signes en faveur d'une ponction traumatique (et non d'une hémorragie sous-arachnoïdienne) :",
+      "options": [
+        "Éclaircissement graduel du LCS entre le 1er et le 4e tube",
+        "Diminution du nombre de globules rouges d'un tube à l'autre",
+        "Absence de xanthochromie dans l'échantillon centrifugé",
+        "Hématies fraîches, non crénelées",
+        "Xanthochromie du surnageant"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Ponction traumatique : **éclaircissement 1er → 4e tube**, **pas de xanthochromie**, hématies **fraîches non crénelées**. La xanthochromie (hématies lysées) oriente vers l'**hémorragie méningée**.",
+      "source": {
+        "page": 13
+      }
+    },
+    {
+      "id": "excomp.lcs.xantho-cloze",
+      "type": "cloze",
+      "section": "lcs",
+      "tags": [],
+      "text": "La {{c1::xanthochromie}} est la coloration jaunâtre du LCS due aux hématies lysées.",
+      "source": {
+        "page": 13
+      }
+    },
+    {
+      "id": "excomp.lcs.glycorachie",
+      "type": "qcm",
+      "section": "lcs",
+      "tags": [],
+      "question": "Glycorachie et protéinorachie :",
+      "options": [
+        "Le rapport glycorachie/glycémie est normalement d'environ 0,6",
+        "La glycorachie est habituellement > 50 mg/dL (> 2,78 mmol/L), sauf hypoglycémie sévère",
+        "L'hyperprotéinorachie (> 50 mg/dL) est un marqueur sensible mais peu spécifique",
+        "Des protéines > 500 mg/dL s'observent notamment dans la méningite purulente",
+        "L'hyperprotéinorachie est très spécifique d'une étiologie"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Glycorachie/glycémie **≈ 0,6**, glycorachie **> 0,5 g/L** ; protéinorachie **> 0,5 g/L** = sensible mais **peu spécifique** ; **> 5 g/L** dans la **méningite purulente**.",
+      "source": {
+        "page": 14
+      }
+    },
+    {
+      "id": "excomp.lcs.rapport-cloze",
+      "type": "cloze",
+      "section": "lcs",
+      "tags": [],
+      "text": "Normalement, le rapport glycorachie/glycémie est de l'ordre de {{c1::0,6}}.",
+      "source": {
+        "page": 14
+      }
+    },
+    {
+      "id": "excomp.lcs.colorations",
+      "type": "qcm",
+      "section": "lcs",
+      "tags": [],
+      "question": "Colorations du sédiment de LCS en cas de suspicion d'infection :",
+      "options": [
+        "Bactéries : coloration de Gram",
+        "Tuberculose : coloration acido-résistante ou immunofluorescence",
+        "Cryptocoque : encre de Chine",
+        "Cryptocoque : coloration de Gram"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Gram** (bactéries), **acido-résistante/IF** (BK), **encre de Chine** (cryptocoque).",
+      "source": {
+        "page": 15
+      }
+    },
+    {
+      "id": "excomp.lcs.encre-cloze",
+      "type": "cloze",
+      "section": "lcs",
+      "tags": [],
+      "text": "Le cryptocoque est mis en évidence dans le LCS par l'{{c1::encre de Chine}}.",
+      "source": {
+        "page": 15
+      }
+    },
+    {
+      "id": "excomp.ephys.eeg",
+      "type": "qcm",
+      "section": "ephys",
+      "tags": [],
+      "question": "L'électroencéphalographie (EEG) :",
+      "options": [
+        "Explore l'activité électrique du cerveau, souvent à travers le scalp, par des électrodes",
+        "Est indiquée dans les épilepsies",
+        "Est indiquée dans les encéphalopathies",
+        "Est indiquée dans le coma et la mort encéphalique",
+        "Explore les nerfs périphériques"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**EEG** (et EEG-vidéo) : activité électrique cérébrale ; indications : **épilepsies**, **encéphalopathies**, **coma et mort encéphalique**.",
+      "source": {
+        "page": 16
+      }
+    },
+    {
+      "id": "excomp.ephys.pe",
+      "type": "qcm",
+      "section": "ephys",
+      "tags": [],
+      "question": "Les potentiels évoqués :",
+      "options": [
+        "Explorent les centres corticaux visuels, sensitifs et moteurs et leurs voies",
+        "Comprennent les PEV (visuels)",
+        "Comprennent les PES (somesthésiques) et les PEM (moteurs)",
+        "Comprennent les potentiels évoqués auditifs",
+        "Mesurent la vitesse de conduction des nerfs périphériques"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "PE : **visuels**, **somesthésiques**, **moteurs**, **auditifs** — exploration des **voies centrales**.",
+      "source": {
+        "page": 18
+      }
+    },
+    {
+      "id": "excomp.ephys.psg",
+      "type": "qcm",
+      "section": "ephys",
+      "tags": [],
+      "question": "La polysomnographie :",
+      "options": [
+        "Associe un EEG à une exploration respiratoire, cardiaque et un EMG",
+        "Est indiquée dans les pathologies du sommeil",
+        "Est indiquée notamment dans le syndrome d'apnée-hypopnée obstructive du sommeil",
+        "Est indiquée dans le diagnostic de l'hydrocéphalie chronique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Polysomnographie** : EEG + respiration + cœur + EMG → **pathologie du sommeil** (SAHOS).",
+      "source": {
+        "page": 19
+      }
+    },
+    {
+      "id": "excomp.ephys.enmg",
+      "type": "qcm",
+      "section": "ephys",
+      "tags": [],
+      "question": "L'électroneuromyographie (ENMG) :",
+      "options": [
+        "Explore les nerfs périphériques, les muscles et le système nerveux autonome",
+        "Est indiquée dans les lésions post-traumatiques et les mono- et polyneuropathies",
+        "Est indiquée dans les atteintes du motoneurone",
+        "Est indiquée dans les pathologies de la jonction neuromusculaire et les atteintes musculaires",
+        "Est l'examen de référence de l'épilepsie"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**ENMG** : nerfs, muscles, SNA ; indications : **traumatismes**, **neuropathies**, **motoneurone**, **jonction neuromusculaire**, **myopathies**.",
+      "source": {
+        "page": 20
+      }
+    },
+    {
+      "id": "excomp.imagerie.rx",
+      "type": "qcm",
+      "section": "imagerie",
+      "tags": [],
+      "question": "Radiographie du crâne et du rachis :",
+      "options": [
+        "Moins utilisée en pratique, sauf en traumatologie",
+        "Ne donne que des informations indirectes sur le parenchyme cérébral ou la moelle",
+        "Est l'examen de référence de l'AVC",
+        "Visualise directement la moelle"
+      ],
+      "answers": [0, 1],
+      "explanation": "Radiographies : surtout **traumatologie**, informations **indirectes** seulement.",
+      "source": {
+        "page": 21
+      }
+    },
+    {
+      "id": "excomp.imagerie.myelo",
+      "type": "qcm",
+      "section": "imagerie",
+      "tags": [],
+      "question": "Myélographie et saccoradiculographie :",
+      "options": [
+        "Sont des examens invasifs",
+        "Sont presque abandonnés depuis le myéloscanner et surtout l'IRM",
+        "Étaient indiqués dans les compressions médullaires lentes et radiculaires",
+        "Sont les examens de première intention actuels"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Myélographie/saccoradiculographie : **invasives**, quasi **abandonnées** (myéloscanner, **IRM**) ; compressions médullaires lentes et radiculaires.",
+      "source": {
+        "page": 22
+      }
+    },
+    {
+      "id": "excomp.imagerie.tdm",
+      "type": "qcm",
+      "section": "imagerie",
+      "tags": [],
+      "question": "Indications de la tomodensitométrie (scanner) cérébrale :",
+      "options": [
+        "Neurotraumatologie",
+        "Pathologie cérébrovasculaire (AVC)",
+        "Pathologie tumorale et infectieuse encéphalique",
+        "Maladie de Fahr (calcification des noyaux gris centraux)",
+        "Exploration de la jonction neuromusculaire"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "TDM : **trauma**, **AVC**, **tumeurs**, **infections**, **maladie de Fahr** (calcifications des noyaux gris). Le **myéloscanner** explore la moelle.",
+      "source": {
+        "page": 23
+      }
+    },
+    {
+      "id": "excomp.imagerie.fahr-cloze",
+      "type": "cloze",
+      "section": "imagerie",
+      "tags": [],
+      "text": "La maladie de {{c1::Fahr}} correspond à une calcification des noyaux gris centraux, visible au scanner.",
+      "source": {
+        "page": 23
+      }
+    },
+    {
+      "id": "excomp.imagerie.irm",
+      "type": "qcm",
+      "section": "imagerie",
+      "tags": [],
+      "question": "L'IRM :",
+      "options": [
+        "N'expose pas à une irradiation",
+        "Est plus fiable pour les petites lésions",
+        "Détecte l'ischémie cérébrale en phase aiguë (séquences diffusion, perfusion, angio-RM)",
+        "Utilise habituellement des appareils de 1,5 et 3 tesla",
+        "Expose à une irradiation importante"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "IRM : **pas d'irradiation**, **petites lésions**, **ischémie aiguë** (diffusion, perfusion, angio-RM) ; **1,5 et 3 T** (recherche ≥ 7 T).",
+      "source": {
+        "page": 24
+      }
+    },
+    {
+      "id": "excomp.imagerie.irm-indic",
+      "type": "qcm",
+      "section": "imagerie",
+      "tags": [],
+      "question": "Indications de l'IRM citées dans le cours :",
+      "options": [
+        "Infarctus cérébral à sa phase aiguë",
+        "Sclérose en plaques et autres maladies inflammatoires du SNC",
+        "Tumeurs cérébrales et démences",
+        "Maladies à prion (Creutzfeldt-Jakob) et leucodystrophies"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "IRM : **infarctus aigu**, **SEP**/inflammatoires, **tumeurs**, HIC, **démences**, **prions**, **leucodystrophies**, plexus, muscles.",
+      "source": {
+        "page": 25
+      }
+    },
+    {
+      "id": "excomp.imagerie.irm-plexus-muscle",
+      "type": "qcm",
+      "section": "imagerie",
+      "tags": [],
+      "question": "L'IRM est aussi utilisée :",
+      "options": [
+        "Dans les lésions traumatiques et tumorales des plexus",
+        "Dans les pathologies héréditaires et inflammatoires des plexus",
+        "Dans les dystrophinopathies et autres myopathies héréditaires",
+        "Dans les myopathies inflammatoires"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "IRM des **plexus** (trauma, tumeur, héréditaire, inflammatoire) et des **muscles** (dystrophinopathies, myopathies héréditaires et inflammatoires).",
+      "source": {
+        "page": 27
+      }
+    },
+    {
+      "id": "excomp.imagerie.spectro",
+      "type": "qcm",
+      "section": "imagerie",
+      "tags": [],
+      "question": "La spectroscopie par IRM :",
+      "options": [
+        "Analyse la composition chimique du tissu cérébral",
+        "Peut être proposée dans le cadre d'une IRM standard",
+        "Différencie le tissu cérébral normal du tissu non nerveux",
+        "Aide à préciser si une lésion est une tumeur, une inflammation ou autre",
+        "Localise la lésion mieux que l'IRM standard"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "L'**IRM localise** la lésion ; la **spectroscopie** analyse sa **composition chimique** (tumeur ? inflammation ?).",
+      "source": {
+        "page": 29
+      }
+    },
+    {
+      "id": "excomp.imagerie.arterio",
+      "type": "qcm",
+      "section": "imagerie",
+      "tags": [],
+      "question": "L'artériographie cérébrale :",
+      "options": [
+        "Est un examen invasif, moins utilisé",
+        "Diagnostique les malformations vasculaires : anévrismes, MAV, fistules",
+        "Est indiquée dans les artérites",
+        "Permet des gestes thérapeutiques : embolisation, thrombectomie de l'infarctus aigu",
+        "Est un examen non invasif de dépistage"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Artériographie : **invasive** ; **anévrismes, MAV, fistules**, **artérites** ; **radiologie interventionnelle** (embolisation, **thrombectomie**).",
+      "source": {
+        "page": 30
+      }
+    },
+    {
+      "id": "excomp.autres.doppler",
+      "type": "qcm",
+      "section": "autres",
+      "tags": [],
+      "question": "Doppler des vaisseaux du cou et doppler transcrânien (DTC) :",
+      "options": [
+        "Explorent par ultrasons les carotides et les artères intracrâniennes",
+        "Sont indiqués dans le bilan étiologique d'un AVC ischémique",
+        "Le DTC permet le diagnostic d'un vasospasme",
+        "Utilisent des rayons X"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Doppler : **ultrasons** ; **bilan d'AVC ischémique** ; **DTC** → **vasospasme**.",
+      "source": {
+        "page": 31
+      }
+    },
+    {
+      "id": "excomp.autres.echo",
+      "type": "qcm",
+      "section": "autres",
+      "tags": [],
+      "question": "L'échographie en neurologie :",
+      "options": [
+        "Explore la morphologie des muscles et des nerfs périphériques",
+        "Est indiquée dans les traumatismes des nerfs et des muscles",
+        "Est indiquée dans les pathologies tumorales des nerfs",
+        "Explore le parenchyme cérébral de l'adulte"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Échographie : **muscles et nerfs périphériques** (traumatismes, tumeurs nerveuses).",
+      "source": {
+        "page": 32
+      }
+    },
+    {
+      "id": "excomp.autres.scinti",
+      "type": "qcm",
+      "section": "autres",
+      "tags": [],
+      "question": "Scintigraphie (transit isotopique du LCS) :",
+      "options": [
+        "PL avec soustraction de LCS puis injection intrathécale d'un produit radioactif",
+        "Utilise le pentétate (DTPA) marqué à l'indium 111",
+        "Images à 30 min, 2 h, 4 h et 24 h",
+        "Indications : recherche de brèche méningée (souvent post-traumatique) et hydrocéphalie chronique de l'adulte",
+        "Indication principale : épilepsie"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Transit isotopique : **DTPA-indium 111** intrathécal ; **brèche méningée**, **hydrocéphalie chronique de l'adulte**.",
+      "source": {
+        "page": 33
+      }
+    },
+    {
+      "id": "excomp.autres.indium-cloze",
+      "type": "cloze",
+      "section": "autres",
+      "tags": [],
+      "text": "La scintigraphie du transit du LCS utilise le pentétate (DTPA) marqué à l'{{c1::indium 111}}.",
+      "source": {
+        "page": 33
+      }
+    },
+    {
+      "id": "excomp.autres.genetique",
+      "type": "qcm",
+      "section": "autres",
+      "tags": [],
+      "question": "L'étude génétique comprend :",
+      "options": [
+        "L'établissement d'arbres généalogiques",
+        "Un prélèvement sanguin avec extraction de l'ADN",
+        "La recherche de l'anomalie génétique",
+        "Une biopsie cérébrale systématique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Génétique : **arbre généalogique**, **ADN** sanguin, **anomalie génétique**.",
+      "source": {
+        "page": 34
+      }
+    },
+    {
+      "id": "excomp.cas.cas-meningite",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un jeune homme fébrile présente une raideur de nuque, sans œdème papillaire ni signe de localisation. Une PL ramène un liquide trouble. Quelles propositions sont justes ?",
+      "options": [
+        "Un liquide trouble correspond à plus de 300 cellules/µL environ",
+        "La coloration de Gram recherche des bactéries",
+        "Une protéinorachie très élevée est compatible avec une méningite purulente",
+        "Une imagerie avant la PL n'était pas obligatoire en l'absence d'œdème papillaire et de signe de localisation",
+        "Une glycorachie normale est attendue avec un rapport à 0,1"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Liquide **trouble** (≥ 300 éléments), **Gram**, protéines très élevées (**méningite purulente**) ; imagerie préalable si œdème papillaire ou signe focal.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "excomp.cas.cas-hsa",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Chez une patiente à céphalée brutale, la PL ramène un LCS rosé ; les 4 tubes restent uniformément rosés et le surnageant centrifugé est jaunâtre. Quelles propositions sont justes ?",
+      "options": [
+        "L'absence d'éclaircissement d'un tube à l'autre est contre une ponction traumatique",
+        "Le surnageant jaunâtre correspond à une xanthochromie",
+        "Le tableau évoque une hémorragie sous-arachnoïdienne",
+        "Une artériographie peut rechercher un anévrisme",
+        "Il s'agit typiquement d'une ponction traumatique"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Sang **uniforme** dans les 4 tubes + **xanthochromie** → **hémorragie sous-arachnoïdienne** (pas une PL traumatique) ; recherche d'**anévrisme**.",
+      "source": {
+        "page": 13
+      }
+    },
+    {
+      "id": "excomp.cas.cas-oedeme",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un patient présente des céphalées progressives et un œdème papillaire bilatéral au fond d'œil. Un interne propose une PL immédiate. Quelles propositions sont justes ?",
+      "options": [
+        "Il faut d'abord réaliser une TDM ou une IRM",
+        "Le but est d'éliminer un processus expansif",
+        "Une PL en présence d'une masse expose à un engagement",
+        "L'HTIC due à une lésion expansive est une contre-indication à la PL",
+        "La PL est sans risque, l'œdème papillaire n'a pas d'importance"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Œdème papillaire** → **imagerie avant PL** (risque d'**engagement**).",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "excomp.cas.cas-choix",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Associez la situation clinique à l'examen le plus adapté. Propositions justes :",
+      "options": [
+        "Crises convulsives récidivantes : EEG",
+        "Polyneuropathie distale : ENMG",
+        "Infarctus cérébral à la phase aiguë : IRM avec séquence de diffusion",
+        "Ronflements et apnées nocturnes : polysomnographie",
+        "Suspicion de vasospasme : polysomnographie"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**EEG** (épilepsie), **ENMG** (neuropathie), **IRM diffusion** (ischémie aiguë), **polysomnographie** (SAHOS), **DTC** (vasospasme).",
+      "source": {
+        "page": 16
+      }
+    }
+  ]
+}
