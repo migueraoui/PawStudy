@@ -6,7 +6,7 @@ export const fr = {
   app: {
     name: 'PawStudy',
     credits: 'Made by Dr. Ilhem & Dev. Ilyes',
-    version: 'Version {version}',
+    version: 'Version {version} ({build})',
   },
   splash: {
     loading: 'Chargement de PawStudy',
@@ -348,6 +348,10 @@ export const fr = {
     androidApp: 'Application Android',
     androidAppHint: 'Installe PawStudy sur ton téléphone pour recevoir les rappels.',
     androidAppDownload: 'Télécharger l’application',
+    samsungDark:
+      'Samsung Internet assombrit les couleurs quand le téléphone est en mode sombre. Pour garder ton thème, installe la dernière application Android (elle s’ouvre avec Chrome) ou ouvre PawStudy dans Chrome.',
+    inAndroidApp: 'Application Android',
+    inBrowser: 'Ouvert dans {browser}',
   },
   account: {
     heading: 'Compte',

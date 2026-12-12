@@ -66,9 +66,30 @@ test('the phone switching light/dark never changes the chosen theme', async ({ p
   // she switches herself in Réglages: that, and only that, changes it
   await page.goto('./#/settings');
   await expect(page.getByRole('switch', { name: 'Suivre le système' })).toHaveCount(0);
+  await expect(page.getByText(/^Ouvert dans Chrome \d+$/)).toBeVisible();
+  await expect(page.getByText(/Samsung Internet assombrit/)).toHaveCount(0);
   await page.getByText('Douceur Pastel', { exact: true }).click();
   await expect(html).toHaveAttribute('data-theme', 'douceur-pastel');
   await page.emulateMedia({ colorScheme: 'dark' });
   await page.reload();
   await expect(html).toHaveAttribute('data-theme', 'douceur-pastel');
+});
+
+test.describe('opened in Samsung Internet', () => {
+  test.use({
+    userAgent:
+      'Mozilla/5.0 (Linux; Android 14; SM-S911B) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/28.0 Chrome/130.0.0.0 Mobile Safari/537.36',
+  });
+
+  test('Réglages says how to keep the theme in dark mode', async ({ page }) => {
+    await onboard(page);
+    await page.goto('./#/settings');
+    await expect(page.getByText('Ouvert dans Samsung Internet 28')).toBeVisible();
+    const note = page.getByText(/Samsung Internet assombrit/);
+    await expect(note).toBeVisible();
+    await expect(note.getByRole('link', { name: 'Télécharger l’application' })).toHaveAttribute(
+      'href',
+      /PawStudy\.apk$/,
+    );
+  });
 });

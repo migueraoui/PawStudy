@@ -3,7 +3,8 @@
   PawStudy for Android: a Trusted Web Activity. The app opens the PawStudy site
   (Firebase Hosting) full screen in the phone's Chrome, so Google sign-in, the
   saved progress and Web Push reminders all work as on the site; Chrome hands
-  the site's notifications to this app (DelegationService).
+  the site's notifications to this app (DelegationService). PawLauncherActivity
+  picks Chrome even when another browser is the default (see that class).
 -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
@@ -42,7 +43,7 @@
         </activity>
 
         <activity
-            android:name="com.google.androidbrowserhelper.trusted.LauncherActivity"
+            android:name=".PawLauncherActivity"
             android:alwaysRetainTaskState="true"
             android:exported="true"
             android:label="@string/appName">
