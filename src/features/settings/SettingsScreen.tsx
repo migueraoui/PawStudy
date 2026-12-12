@@ -7,7 +7,7 @@ import { AccountCard } from '../account/AccountCard';
 import type { ThemeId, TransitionsLevel } from '../../db/types';
 import { fmt, t } from '../../i18n';
 import { prefersReducedMotion } from '../../lib/motionPrefs';
-import { THEMES } from '../../theme/resolveTheme';
+import { THEMES } from '../../theme/themeMeta';
 import { Button } from '../../ui/Button';
 import { Page } from '../../ui/Page';
 import { NumberRow, StepsRow, SwitchRow } from './fields';
@@ -26,7 +26,7 @@ export default function SettingsScreen() {
   const retentionId = useId();
   const systemReduced = prefersReducedMotion();
 
-  const chooseTheme = (theme: ThemeId) => void update({ theme, followSystem: false });
+  const chooseTheme = (theme: ThemeId) => void update({ theme });
 
   return (
     <Page title={t.settings.title}>
@@ -50,7 +50,7 @@ export default function SettingsScreen() {
                 name="theme"
                 value={id}
                 className="visually-hidden"
-                checked={!settings.followSystem && settings.theme === id}
+                checked={settings.theme === id}
                 onChange={() => chooseTheme(id)}
               />
               <span className={styles.preview} aria-hidden>
@@ -64,12 +64,6 @@ export default function SettingsScreen() {
             </label>
           ))}
         </fieldset>
-        <SwitchRow
-          label={t.settings.followSystem}
-          hint={t.settings.followSystemHint}
-          checked={settings.followSystem}
-          onChange={(v) => void update({ followSystem: v })}
-        />
       </section>
 
       <section className={styles.section} aria-labelledby="study">

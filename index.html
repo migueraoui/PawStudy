@@ -9,24 +9,24 @@
       content="PawStudy : flashcards de médecine avec répétition espacée (FSRS) et Dr. Paw, le chat docteur."
     />
     <meta name="theme-color" content="#0f0b0c" />
+    <!-- « only »: the phone's dark mode must never recolour the chosen theme -->
+    <meta name="color-scheme" content="only dark" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
     <script>
-      // Apply the saved theme before first paint (mirror of the Dexie setting) to avoid a flash.
+      // Apply the chosen theme before first paint (mirror of the Dexie setting) to avoid a
+      // flash. Never the phone's light/dark mode: the app keeps the theme she picked.
       (function () {
         try {
-          var saved = localStorage.getItem('ps.theme');
-          var follow = localStorage.getItem('ps.followSystem') === '1';
-          var theme = saved === 'douceur-pastel' || saved === 'nuit-rubis' ? saved : null;
-          if (follow || !theme) {
-            theme = matchMedia('(prefers-color-scheme: light)').matches
-              ? 'douceur-pastel'
-              : 'nuit-rubis';
-          }
-          document.documentElement.dataset.theme = theme;
-          document.querySelector('meta[name="theme-color"]').content =
-            theme === 'douceur-pastel' ? '#FFF5EE' : '#0f0b0c';
+          var pastel = localStorage.getItem('ps.theme') === 'douceur-pastel';
+          document.documentElement.dataset.theme = pastel ? 'douceur-pastel' : 'nuit-rubis';
+          document.querySelector('meta[name="theme-color"]').content = pastel
+            ? '#FFF5EE'
+            : '#0f0b0c';
+          document.querySelector('meta[name="color-scheme"]').content = pastel
+            ? 'only light'
+            : 'only dark';
         } catch (e) {}
       })();
     </script>

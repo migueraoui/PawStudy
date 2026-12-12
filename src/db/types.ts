@@ -5,6 +5,7 @@ export type TransitionsLevel = 'full' | 'short' | 'off';
 
 export interface Settings {
   theme: ThemeId;
+  /** @deprecated no longer read: the app always keeps the chosen theme. Kept for old saves. */
   followSystem: boolean;
   newPerDay: number;
   maxReviewsPerDay: number;

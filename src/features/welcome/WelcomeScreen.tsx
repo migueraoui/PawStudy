@@ -7,7 +7,7 @@ import { DrPaw } from '../../mascot/DrPaw';
 import { Kitten } from '../../mascot/Kitten';
 import type { ThemeId } from '../../db/types';
 import { t } from '../../i18n';
-import { THEMES } from '../../theme/resolveTheme';
+import { THEMES } from '../../theme/themeMeta';
 import { Button } from '../../ui/Button';
 import styles from './WelcomeScreen.module.css';
 
@@ -25,12 +25,11 @@ export default function WelcomeScreen({
   needName: boolean;
   needIntro: boolean;
 }) {
-  const { settings, update, activeTheme } = useSettings();
+  const { settings, update } = useSettings();
   const cloud = useCloud();
   const [step, setStep] = useState<Step>(needName ? 'name' : 'theme');
   const [dir, setDir] = useState(1);
   const [name, setName] = useState(() => firstName(cloud.user?.name));
-  const followId = useId();
   const nameId = useId();
 
   // The app shell shows the app as soon as the name is set and the intro seen.
@@ -41,7 +40,7 @@ export default function WelcomeScreen({
     setDir(d);
     setStep(next);
   };
-  const choose = (theme: ThemeId) => void update({ theme, followSystem: false });
+  const choose = (theme: ThemeId) => void update({ theme });
 
   const saveName = async (e: FormEvent) => {
     e.preventDefault();
@@ -95,7 +94,7 @@ export default function WelcomeScreen({
                 type="radio"
                 name="welcome-theme"
                 className="visually-hidden"
-                checked={settings.followSystem ? activeTheme === id : settings.theme === id}
+                checked={settings.theme === id}
                 onChange={() => choose(id)}
               />
               <span className={styles.preview} aria-hidden>
@@ -109,15 +108,6 @@ export default function WelcomeScreen({
             </label>
           ))}
         </fieldset>
-        <label htmlFor={followId} className={styles.follow}>
-          <input
-            id={followId}
-            type="checkbox"
-            checked={settings.followSystem}
-            onChange={(e) => void update({ followSystem: e.currentTarget.checked })}
-          />
-          {t.settings.followSystem}
-        </label>
         <Button block className={styles.start} onClick={() => go(0)}>
           {t.welcome.start}{' '}
           <span className={styles.pawPress} aria-hidden>

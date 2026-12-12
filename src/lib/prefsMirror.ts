@@ -6,7 +6,6 @@ import type { Settings, ThemeId } from '../db/types';
  */
 const KEYS = {
   theme: 'ps.theme',
-  followSystem: 'ps.followSystem',
   reduceMotion: 'ps.reduceMotion',
   hasSeenWelcome: 'ps.hasSeenWelcome',
 } as const;
@@ -14,7 +13,6 @@ const KEYS = {
 export function mirrorToLocalStorage(s: Settings): void {
   try {
     localStorage.setItem(KEYS.theme, s.theme);
-    localStorage.setItem(KEYS.followSystem, s.followSystem ? '1' : '0');
     localStorage.setItem(KEYS.reduceMotion, s.reduceMotion ? '1' : '0');
     localStorage.setItem(KEYS.hasSeenWelcome, s.hasSeenWelcome ? '1' : '0');
   } catch {
@@ -22,12 +20,11 @@ export function mirrorToLocalStorage(s: Settings): void {
   }
 }
 
-export function readMirroredTheme(): { theme: ThemeId | null; followSystem: boolean } {
+export function readMirroredTheme(): ThemeId | null {
   try {
     const raw = localStorage.getItem(KEYS.theme);
-    const theme = raw === 'nuit-rubis' || raw === 'douceur-pastel' ? raw : null;
-    return { theme, followSystem: localStorage.getItem(KEYS.followSystem) === '1' };
+    return raw === 'nuit-rubis' || raw === 'douceur-pastel' ? raw : null;
   } catch {
-    return { theme: null, followSystem: false };
+    return null;
   }
 }

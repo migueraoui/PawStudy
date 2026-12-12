@@ -5,49 +5,27 @@ import { DEFAULT_SETTINGS } from '../db/defaults';
 import { getSettings, updateSettings } from '../db/settings';
 import type { Settings } from '../db/types';
 import { readMirroredTheme } from '../lib/prefsMirror';
-import { THEME_COLOR, resolveTheme } from '../theme/resolveTheme';
+import { applyTheme } from '../theme/themeMeta';
 import { SettingsContext } from './settingsContext';
 
 /** Initial values from the localStorage mirror so the first render already matches index.html. */
 function initialSettings(): Settings {
-  const mirrored = readMirroredTheme();
-  return {
-    ...DEFAULT_SETTINGS,
-    theme: mirrored.theme ?? DEFAULT_SETTINGS.theme,
-    followSystem: mirrored.theme ? mirrored.followSystem : true,
-  };
-}
-
-function useSystemPrefersLight(): boolean {
-  const query = '(prefers-color-scheme: light)';
-  const [light, setLight] = useState(() =>
-    typeof matchMedia === 'function' ? matchMedia(query).matches : false,
-  );
-  useEffect(() => {
-    if (typeof matchMedia !== 'function') return;
-    const mql = matchMedia(query);
-    const onChange = (e: MediaQueryListEvent) => setLight(e.matches);
-    mql.addEventListener('change', onChange);
-    return () => mql.removeEventListener('change', onChange);
-  }, []);
-  return light;
+  return { ...DEFAULT_SETTINGS, theme: readMirroredTheme() ?? DEFAULT_SETTINGS.theme };
 }
 
 export function SettingsProvider({ children }: { children: ReactNode }) {
   const [fallback] = useState(initialSettings);
   const stored = useLiveQuery(() => getSettings(db), []);
   const settings = stored ?? fallback;
-  const systemLight = useSystemPrefersLight();
-  const activeTheme = resolveTheme(settings.theme, settings.followSystem, systemLight);
+  // Always the theme she chose: the phone's light/dark mode plays no part.
+  const activeTheme = settings.theme;
 
   // Apply theme + motion preference to <html>, with a short colour cross-fade on change.
   useEffect(() => {
     const root = document.documentElement;
     if (root.dataset.theme !== activeTheme) {
       root.classList.add('theme-transition');
-      root.dataset.theme = activeTheme;
-      const meta = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
-      if (meta) meta.content = THEME_COLOR[activeTheme];
+      applyTheme(activeTheme, root);
       const timer = window.setTimeout(() => root.classList.remove('theme-transition'), 450);
       return () => window.clearTimeout(timer);
     }

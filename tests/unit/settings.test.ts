@@ -37,8 +37,7 @@ describe('settings repository', () => {
   });
 
   it('mirrors first-paint preferences to localStorage', async () => {
-    await updateSettings({ theme: 'douceur-pastel', followSystem: true }, db);
+    await updateSettings({ theme: 'douceur-pastel' }, db);
     expect(localStorage.getItem('ps.theme')).toBe('douceur-pastel');
-    expect(localStorage.getItem('ps.followSystem')).toBe('1');
   });
 });
