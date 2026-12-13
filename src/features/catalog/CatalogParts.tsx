@@ -4,6 +4,7 @@ import { splitCourseTitle } from '../../content/courseTitle';
 import type { DeckEntry, ModuleEntry } from '../../content/types';
 import { fmt, plural, t } from '../../i18n';
 import { BrainIcon, HeartIcon, LungsIcon } from '../../ui/icons';
+import { BOSS_MIN_QCM, bossStars, bossUnlocked } from '../boss/bossRules';
 import { ProgressRing } from '../../ui/ProgressRing';
 import type { DeckCounts } from '../home/useDueCounts';
 import { Highlight } from './Highlight';
@@ -112,10 +113,13 @@ export function CourseRow({
   tokens = NO_TOKENS,
   caption,
   section,
+  achievements,
 }: {
   kind: Kind;
   deck: DeckEntry;
   counts: DeckCounts | undefined;
+  /** the profile's achievements, for the course's boss chip (Decks tab) */
+  achievements?: Record<string, string>;
   cram?: boolean;
   tokens?: readonly string[];
   /** module name, shown in search results */
@@ -176,6 +180,9 @@ export function CourseRow({
           </span>
         )}
         <span className={styles.meta}>{meta}</span>
+        {kind === 'decks' && counts && achievements && (
+          <BossChip deckId={deck.id} counts={counts} achievements={achievements} />
+        )}
       </span>
       {kind === 'decks' && counts && (
         <ProgressRing
@@ -195,6 +202,36 @@ export function CourseRow({
         ›
       </span>
     </Link>
+  );
+}
+
+/** « ⚔️ Boss prêt » once the whole course is discovered, then « 🏆 ★★☆ » once beaten. */
+function BossChip({
+  deckId,
+  counts,
+  achievements,
+}: {
+  deckId: string;
+  counts: DeckCounts;
+  achievements: Record<string, string>;
+}) {
+  if (counts.qcm < BOSS_MIN_QCM) return null;
+  const stars = bossStars(achievements, deckId);
+  if (stars > 0)
+    return (
+      <span className={styles.bossChip} data-boss="beaten">
+        🏆 {t.boss.chipBeaten}{' '}
+        <span role="img" aria-label={plural(stars, t.boss.stars)}>
+          {'★'.repeat(stars)}
+          <span className={styles.starOff}>{'★'.repeat(3 - stars)}</span>
+        </span>
+      </span>
+    );
+  if (!bossUnlocked(counts)) return null;
+  return (
+    <span className={styles.bossChip} data-boss="ready">
+      ⚔️ {t.boss.chipReady}
+    </span>
   );
 }
 

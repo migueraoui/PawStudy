@@ -9,6 +9,7 @@ import { db } from '../../db/db';
 import { t } from '../../i18n';
 import { Page } from '../../ui/Page';
 import { ProgressRing } from '../../ui/ProgressRing';
+import { BossCard } from '../boss/BossCard';
 import { isMastered } from '../gamification/engine';
 import { useDueCounts } from '../home/useDueCounts';
 import styles from './DeckScreen.module.css';
@@ -58,6 +59,7 @@ export default function DeckScreen() {
           {t.decks.browse}
         </Link>
       </div>
+      <BossCard deckId={deckId} counts={counts} />
       <ul className={styles.sections}>
         {deck?.sections.map((s) => {
           const p = perSection?.[s.id];

@@ -432,3 +432,31 @@ a.moduleCard:focus-visible {
     transition: none;
   }
 }
+
+/* the course's boss, in the Decks tab */
+.bossChip {
+  align-self: flex-start;
+  margin-block-start: 3px;
+  padding: 1px 8px;
+  border-radius: var(--radius-pill);
+  font-size: var(--fs-xs);
+  font-weight: 800;
+  white-space: nowrap;
+}
+.bossChip[data-boss='ready'] {
+  background: rgb(229 72 77 / 0.14);
+  color: var(--again);
+  border: 1px solid rgb(229 72 77 / 0.4);
+}
+.bossChip[data-boss='beaten'] {
+  background: rgb(255 200 61 / 0.16);
+  color: var(--text);
+  border: 1px solid rgb(201 149 28 / 0.4);
+}
+.bossChip[data-boss='beaten'] > span {
+  color: #e0a915;
+  letter-spacing: 1px;
+}
+.starOff {
+  color: var(--border-strong);
+}

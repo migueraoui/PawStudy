@@ -33,6 +33,7 @@ const RestoringScreen = lazy(() =>
 );
 const loadReview = () => import('../features/review/ReviewScreen');
 const ReviewScreen = lazy(loadReview);
+const BossScreen = lazy(() => import('../features/boss/BossScreen'));
 // The review screen is the next thing most people open: fetch it once the app is idle.
 if (typeof window !== 'undefined') {
   const prefetch = () => void loadReview();
@@ -48,6 +49,14 @@ export function AppRoutes() {
         element={
           <Suspense fallback={<div className="screen-fallback" aria-busy="true" />}>
             <ReviewScreen />
+          </Suspense>
+        }
+      />
+      <Route
+        path="boss/:deckId"
+        element={
+          <Suspense fallback={<div className="screen-fallback" aria-busy="true" />}>
+            <BossScreen />
           </Suspense>
         }
       />

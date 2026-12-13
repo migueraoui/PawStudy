@@ -5,6 +5,7 @@ import { queryTokens } from '../../lib/search';
 import { ProgressRing } from '../../ui/ProgressRing';
 import { SearchField } from '../../ui/SearchField';
 import type { DeckCounts } from '../home/useDueCounts';
+import { useAchievements } from '../boss/useBossIdentity';
 import { CourseRow, type Kind } from './CatalogParts';
 import { buildIndex, searchCatalog, type CourseHit } from './catalogSearch';
 import { useRememberedState } from './rememberedState';
@@ -35,6 +36,7 @@ export function ModuleCourses({
 }) {
   const mods = useMemo(() => [mod], [mod]);
   const { decks, counts } = useCatalogData(mods);
+  const achievements = useAchievements();
   const [query, setQuery] = useRememberedState(`${kind}:${mod.id}:q`, '');
   const [filter, setFilter] = useRememberedState<Filter>(`${kind}:${mod.id}:f`, 'all');
   const deferred = useDeferredValue(query);
@@ -108,6 +110,7 @@ export function ModuleCourses({
                 cram={cram}
                 tokens={tokens}
                 section={hit.section}
+                achievements={achievements}
               />
             </li>
           ))}

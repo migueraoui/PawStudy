@@ -1,17 +1,21 @@
+import { useMemo } from 'react';
 import { Link } from 'react-router';
 import { useProfileName } from '../account/useProfileName';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useSettings } from '../../app/settingsContext';
 import { DEFAULT_DECK_ID } from '../../content/loader';
+import { useCatalog } from '../../content/useContent';
 import { db } from '../../db/db';
 import { fmt, plural, t } from '../../i18n';
 import { addDaysKey, studyDayKey, studyDayStart } from '../../lib/date';
 import { prefersReducedMotion } from '../../lib/motionPrefs';
-import { DrPaw } from '../../mascot/DrPaw';
 import { Page } from '../../ui/Page';
 import card from '../../ui/Card.module.css';
+import { BossTeaser } from '../boss/BossCard';
+import { isOpen, sortModules, useCatalogData } from '../catalog/useCatalogData';
 import { displayedStreak, levelProgress, streakLost } from '../gamification/engine';
 import { useProfile } from '../gamification/useProfile';
+import { MoodPaw } from '../mood/MoodPaw';
 import styles from './HomeScreen.module.css';
 import { useDueCounts } from './useDueCounts';
 
@@ -32,6 +36,13 @@ export default function HomeScreen() {
   const lost = streakLost(profile, todayKey);
   const lp = levelProgress(profile.xp);
   const animated = settings.mascotAnimated && !settings.reduceMotion && !prefersReducedMotion();
+
+  // every course: Dr. Paw's mood (cards left today) and the bosses waiting to be fought
+  const catalog = useCatalog();
+  const modules = useMemo(() => sortModules(catalog.modules).filter(isOpen), [catalog]);
+  const courses = useMemo(() => modules.flatMap((m) => m.decks), [modules]);
+  const { counts: all } = useCatalogData(modules);
+  const dueSeen = all ? [...all.values()].reduce((n, c) => n + c.learning + c.review, 0) : null;
 
   // Paw calendar: did the user study on each of the last 7 days?
   const week = useLiveQuery(async () => {
@@ -77,12 +88,7 @@ export default function HomeScreen() {
             {(name[0] ?? '?').toUpperCase()}
           </Link>
         </div>
-        <DrPaw
-          state={nothingDue ? 'sleep' : 'idle'}
-          level={profile.level}
-          size={104}
-          animated={animated}
-        />
+        <MoodPaw dueSeen={dueSeen} name={name} level={profile.level} animated={animated} />
         <div className={styles.level}>
           <div className={styles.levelRow}>
             <span className={styles.levelName}>{t.levels[lp.level - 1]}</span>
@@ -158,6 +164,8 @@ export default function HomeScreen() {
           {t.home.reviewNow}
         </Link>
       )}
+
+      <BossTeaser decks={courses} counts={all} />
     </Page>
   );
 }

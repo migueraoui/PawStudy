@@ -42,6 +42,8 @@ const ICONS: Record<(typeof ACHIEVEMENTS)[number], string> = {
   'early-bird': '🌅',
   'deck-seen': '👀',
   'section-mastered': '🎓',
+  'boss-first': '⚔️',
+  'boss-perfect': '👑',
 };
 const dateFmt = new Intl.DateTimeFormat('fr-FR', {
   day: 'numeric',
