@@ -8,6 +8,7 @@ const SCREENS = [
   '#/decks/m/neuro',
   '#/decks/neuro.examen',
   '#/decks/neuro.examen/browse',
+  '#/boss/neuro.examen',
   '#/stats',
   '#/settings',
   '#/lab',

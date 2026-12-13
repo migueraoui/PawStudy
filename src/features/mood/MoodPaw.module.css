@@ -1,0 +1,149 @@
+/* Home: Dr. Paw (tap to pet) with what he says and his mood in hearts. */
+.mood {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  inline-size: 100%;
+}
+.paw {
+  position: relative;
+  flex: none;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+.paw:active {
+  transform: scale(0.96);
+}
+.paw:focus-visible {
+  border-radius: 50%;
+}
+
+/* hearts (or sparkles when tickled) rising from his head */
+.floats {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.floats span {
+  position: absolute;
+  inset-block-start: 22%;
+  inset-inline-start: calc(30% + var(--i) * 14%);
+  font-size: 1.2rem;
+  opacity: 0;
+  animation: float-up 1.3s ease-out calc(var(--i) * 0.12s) both;
+}
+@keyframes float-up {
+  0% {
+    transform: translateY(0) scale(0.4);
+    opacity: 0;
+  }
+  20% {
+    transform: translateY(-10px) scale(1.15);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(calc((var(--i) - 1) * 10px), -64px) scale(0.9);
+    opacity: 0;
+  }
+}
+
+.side {
+  flex: 1;
+  min-inline-size: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+/* speech bubble, its tail pointing at Dr. Paw */
+.bubble {
+  position: relative;
+  min-block-size: 2.9em;
+  display: flex;
+  align-items: center;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-m);
+  background: var(--surface-solid);
+  border: 1px solid var(--glass-edge);
+  box-shadow: var(--glass-shadow);
+  font-weight: 700;
+  font-size: var(--fs-sm);
+  line-height: 1.35;
+}
+.bubble::before {
+  content: '';
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-start: -7px;
+  inline-size: 12px;
+  block-size: 12px;
+  background: inherit;
+  border-inline-start: 1px solid var(--glass-edge);
+  border-block-end: 1px solid var(--glass-edge);
+  transform: translateY(-50%) rotate(45deg);
+}
+.bubble[data-empty] {
+  visibility: hidden;
+}
+.mood[data-animated] .bubble {
+  animation: bubble-in 0.35s cubic-bezier(0.2, 1.4, 0.4, 1);
+  transform-origin: left center;
+}
+@keyframes bubble-in {
+  from {
+    transform: scale(0.85);
+    opacity: 0;
+  }
+}
+
+.line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding-inline: var(--space-1);
+}
+.name {
+  font-size: var(--fs-xs);
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.hearts {
+  display: inline-flex;
+  gap: 2px;
+  font-size: 1.15rem;
+  line-height: 1;
+}
+.hearts span {
+  color: var(--surface-2);
+  -webkit-text-stroke: 1px var(--border-strong);
+}
+.hearts span[data-on] {
+  color: #ff5d8f;
+  -webkit-text-stroke-color: #d63a6c;
+}
+.mood[data-animated] .hearts span[data-gain] {
+  animation: heart-gain 0.6s cubic-bezier(0.2, 1.8, 0.4, 1) calc(0.7s + var(--k) * 0.32s) both;
+}
+@keyframes heart-gain {
+  0% {
+    color: var(--surface-2);
+    transform: scale(0.3);
+  }
+  60% {
+    color: #ff5d8f;
+    transform: scale(1.7);
+  }
+  100% {
+    color: #ff5d8f;
+    transform: scale(1);
+  }
+}

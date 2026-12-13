@@ -57,6 +57,9 @@ export const ACHIEVEMENTS = [
   'early-bird',
   'deck-seen',
   'section-mastered',
+  // won in a « Boss de fin de cours » (src/features/boss)
+  'boss-first',
+  'boss-perfect',
 ] as const;
 export type AchievementId = (typeof ACHIEVEMENTS)[number];
 

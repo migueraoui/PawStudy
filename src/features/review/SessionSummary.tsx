@@ -4,7 +4,10 @@ import { fmt, plural, t } from '../../i18n';
 import { prefersReducedMotion } from '../../lib/motionPrefs';
 import { DrPaw } from '../../mascot/DrPaw';
 import { Button } from '../../ui/Button';
+import { BOSS_MIN_QCM, bossStars, bossUnlocked } from '../boss/bossRules';
+import { useAchievements } from '../boss/useBossIdentity';
 import { levelProgress } from '../gamification/engine';
+import { useDueCounts } from '../home/useDueCounts';
 import { useProfile } from '../gamification/useProfile';
 import { useProfileName } from '../account/useProfileName';
 import type { SessionStats } from './useReviewSession';
@@ -29,6 +32,15 @@ export function SessionSummary({ stats, mode, deckId, section }: Props) {
   const lp = levelProgress(profile.xp);
   const animated = settings.mascotAnimated && !settings.reduceMotion && !prefersReducedMotion();
   const total = stats.xp + stats.bonusXp;
+  const counts = useDueCounts(deckId);
+  const achievements = useAchievements();
+  // the whole course is discovered and its boss not beaten yet: invite to the fight
+  const bossReady =
+    !!counts &&
+    !!achievements &&
+    counts.qcm >= BOSS_MIN_QCM &&
+    bossUnlocked(counts) &&
+    bossStars(achievements, deckId) === 0;
 
   return (
     <main className={styles.summary}>
@@ -64,6 +76,14 @@ export function SessionSummary({ stats, mode, deckId, section }: Props) {
           <span style={{ transform: `scaleX(${lp.ratio})` }} />
         </span>
       </div>
+      {bossReady && (
+        <div className={styles.summaryBoss}>
+          <p>{t.summary.bossReady}</p>
+          <Button block onClick={() => navigate(`/boss/${deckId}`)}>
+            ⚔️ {t.summary.bossFight}
+          </Button>
+        </div>
+      )}
       <div className={styles.summaryActions}>
         <Button block onClick={() => navigate('/')}>
           {t.summary.home}

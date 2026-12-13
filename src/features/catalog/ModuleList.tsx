@@ -3,6 +3,7 @@ import { useCatalog } from '../../content/useContent';
 import { fmt, plural, t } from '../../i18n';
 import { queryTokens } from '../../lib/search';
 import { SearchField } from '../../ui/SearchField';
+import { useAchievements } from '../boss/useBossIdentity';
 import { CourseRow, ModuleCard, type Kind } from './CatalogParts';
 import { buildIndex, searchCatalog } from './catalogSearch';
 import { useRememberedState } from './rememberedState';
@@ -19,6 +20,7 @@ export function ModuleList({ kind, cram = false }: { kind: Kind; cram?: boolean 
   const catalog = useCatalog();
   const modules = useMemo(() => sortModules(catalog.modules), [catalog]);
   const { decks, counts } = useCatalogData(modules);
+  const achievements = useAchievements();
   const [query, setQuery] = useRememberedState(`${kind}:q`, '');
   // typing stays instant; the list catches up in a lower-priority render
   const deferred = useDeferredValue(query);
@@ -97,6 +99,7 @@ export function ModuleList({ kind, cram = false }: { kind: Kind; cram?: boolean 
                   tokens={tokens}
                   caption={hit.mod.title}
                   section={hit.section}
+                  achievements={achievements}
                 />
               </li>
             ))}

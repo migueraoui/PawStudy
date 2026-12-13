@@ -182,11 +182,19 @@ function ReviewSession() {
       haptic('levelUp');
       sounds.chime();
     }
+    // a trophy or a streak milestone rings just after the rating's own sound
+    const sparkle =
+      !e.levelUp && (e.unlocked.length > 0 || e.milestone)
+        ? window.setTimeout(sounds.achievement, 250)
+        : undefined;
     const timer = window.setTimeout(
       () => setExpired(e.seq),
       e.milestone || e.levelUp ? BIG_REACTION_MS : REACTION_MS,
     );
-    return () => window.clearTimeout(timer);
+    return () => {
+      window.clearTimeout(timer);
+      window.clearTimeout(sparkle);
+    };
   }, [e]);
 
   const finishTransition = useCallback(() => {
@@ -233,7 +241,9 @@ function ReviewSession() {
     if (isQcm) {
       if (selected.length === 0) return;
       setQcm({ seq: s.seq, selected, validated: true });
-    }
+      if (qcmCorrect(item, selected)) sounds.correct();
+      else sounds.wrong();
+    } else sounds.flip();
     haptic('tap');
     s.reveal();
   }, [isQcm, item, s, selected]);
@@ -450,15 +460,16 @@ function ReviewSession() {
                     item={item}
                     selected={selected}
                     validated={validated}
-                    onToggle={(i) =>
+                    onToggle={(i) => {
+                      sounds.select();
                       setQcm({
                         seq: s.seq,
                         validated: false,
                         selected: selected.includes(i)
                           ? selected.filter((x) => x !== i)
                           : [...selected, i],
-                      })
-                    }
+                      });
+                    }}
                   />
                 ) : undefined
               }

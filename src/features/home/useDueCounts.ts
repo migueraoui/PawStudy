@@ -16,6 +16,10 @@ export interface DeckCounts {
   review: number;
   total: number;
   seen: number;
+  /** items of the deck studied at least once (the boss appears when it reaches total) */
+  discovered: number;
+  /** QCM items: the boss fight's questions */
+  qcm: number;
   mature: number;
   doneToday: number;
   deck: DeckFile;
@@ -37,9 +41,10 @@ export function computeDeckCounts(
   const newDone = today.filter((r) => r.state === State.New).length;
   const revDone = today.filter((r) => r.state === State.Review).length;
   const items = deckItems(deck);
+  const progress = new Map(rows.map((r) => [r.itemId, r]));
   const q = buildQueues({
     items,
-    progress: new Map(rows.map((r) => [r.itemId, r])),
+    progress,
     now,
     dayEnd: studyDayEnd(now),
     newLeft: Math.max(0, limits.newPerDay - newDone),
@@ -49,6 +54,9 @@ export function computeDeckCounts(
     ...queueCounts(q),
     total: items.length,
     seen: rows.filter((r) => r.state !== State.New).length,
+    discovered: items.filter((i) => (progress.get(i.itemId)?.state ?? State.New) !== State.New)
+      .length,
+    qcm: items.filter((i) => i.card.type === 'qcm').length,
     mature: rows.filter(isMastered).length,
     doneToday: today.length,
     deck,

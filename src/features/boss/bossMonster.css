@@ -1,0 +1,307 @@
+/* The boss (BossMonster.tsx). Only transform/opacity animate. */
+.boss {
+  overflow: visible;
+  display: block;
+}
+.boss .bm-body {
+  fill: var(--bm-body);
+}
+.boss .bm-dark {
+  fill: var(--bm-dark);
+}
+.boss .bm-knob {
+  fill: var(--bm-body);
+  stroke: var(--bm-dark);
+  stroke-width: 4;
+}
+.boss .bm-shine {
+  fill: #fff;
+  opacity: 0.32;
+}
+.boss .bm-spot {
+  opacity: 0.55;
+}
+.boss .bm-shadow {
+  fill: #000;
+  opacity: 0.18;
+}
+.boss .bm-ink {
+  fill: #2a1a1f;
+}
+.boss .bm-eye-white {
+  fill: #fff;
+}
+.boss .bm-line {
+  fill: none;
+  stroke: #2a1a1f;
+  stroke-width: 6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.boss .bm-brows {
+  stroke-width: 7;
+}
+.boss .bm-tongue {
+  fill: #ff7a93;
+}
+.boss .bm-cheek {
+  fill: #ff6b8a;
+  opacity: 0.35;
+}
+.boss .bm-crown path,
+.boss .bm-crown rect {
+  fill: #f5c542;
+  stroke: #c9951c;
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+}
+.boss .bm-gem {
+  fill: #e5484d;
+}
+.boss .bm-gem-b {
+  fill: #4fa8d8;
+}
+.boss .bm-vein path {
+  fill: none;
+  stroke: #e5484d;
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+.boss .bm-flash {
+  fill: #fff;
+  opacity: 0;
+  pointer-events: none;
+}
+.boss .bm-dizzy {
+  fill: #f5c542;
+  opacity: 0;
+  transform-box: view-box;
+  transform-origin: 100px 40px;
+}
+
+.boss .bm-root {
+  transform-box: view-box;
+  transform-origin: 100px 190px;
+}
+.boss .bm-spikes {
+  transform-box: view-box;
+  transform-origin: 100px 108px;
+}
+.boss .bm-shadow {
+  transform-box: view-box;
+  transform-origin: 100px 190px;
+}
+
+/* ── idle: breathing bounce, spikes wiggle ── */
+.boss[data-state='idle'] .bm-root {
+  animation: bm-bob 2.2s ease-in-out infinite;
+}
+.boss[data-state='idle'] .bm-spikes,
+.boss[data-state='enter'] .bm-spikes {
+  animation: bm-wiggle 3s ease-in-out infinite;
+}
+@keyframes bm-bob {
+  0%,
+  100% {
+    transform: translateY(0) scale(1, 1);
+  }
+  50% {
+    transform: translateY(-6px) scale(0.97, 1.04);
+  }
+}
+@keyframes bm-wiggle {
+  0%,
+  100% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(4deg);
+  }
+}
+
+/* angry when low on health: redder, faster */
+.boss[data-rage] .bm-body {
+  fill: color-mix(in srgb, var(--bm-body) 55%, #e5484d);
+}
+.boss[data-rage][data-state='idle'] .bm-root {
+  animation-duration: 0.9s;
+}
+
+/* ── enter: drops from the sky and lands with a squash ── */
+.boss[data-state='enter'] .bm-root {
+  animation: bm-drop 1s cubic-bezier(0.3, 0, 0.3, 1) both;
+}
+.boss[data-state='enter'] .bm-shadow {
+  animation: bm-shadow-in 1s ease-out both;
+}
+@keyframes bm-drop {
+  0% {
+    transform: translateY(-140%) scale(0.7);
+    opacity: 0;
+  }
+  45% {
+    transform: translateY(0) scale(1.18, 0.78);
+    opacity: 1;
+  }
+  62% {
+    transform: translateY(-14%) scale(0.92, 1.08);
+  }
+  80% {
+    transform: translateY(0) scale(1.06, 0.94);
+  }
+  100% {
+    transform: translateY(0) scale(1);
+  }
+}
+@keyframes bm-shadow-in {
+  0% {
+    transform: scale(0.2);
+    opacity: 0;
+  }
+  45% {
+    transform: scale(1.2);
+  }
+}
+
+/* ── hit: flash white, squash and shake ── */
+.boss[data-state='hit'] .bm-root {
+  animation: bm-hit 0.45s ease-out;
+}
+.boss[data-state='hit'] .bm-flash {
+  animation: bm-flash 0.45s ease-out;
+}
+@keyframes bm-hit {
+  0% {
+    transform: translateX(0) scale(1);
+  }
+  15% {
+    transform: translateX(14px) rotate(8deg) scale(1.12, 0.86);
+  }
+  35% {
+    transform: translateX(-10px) rotate(-6deg) scale(0.94, 1.06);
+  }
+  55% {
+    transform: translateX(7px) rotate(3deg);
+  }
+  75% {
+    transform: translateX(-4px) rotate(-2deg);
+  }
+  100% {
+    transform: translateX(0) rotate(0);
+  }
+}
+@keyframes bm-flash {
+  0%,
+  30% {
+    opacity: 0.85;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+/* ── attack: lunges at Dr. Paw (on the left) ── */
+.boss[data-state='attack'] .bm-root {
+  animation: bm-lunge 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+@keyframes bm-lunge {
+  0% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(12%) scale(0.92, 1.08);
+  }
+  50% {
+    transform: translateX(-85%) scale(1.15);
+  }
+  100% {
+    transform: translateX(0) scale(1);
+  }
+}
+
+/* ── laugh: bounces with joy ── */
+.boss[data-state='laugh'] .bm-root {
+  animation: bm-laugh 0.32s ease-in-out 4;
+}
+@keyframes bm-laugh {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0);
+  }
+  50% {
+    transform: translateY(-9%) rotate(-4deg) scale(1.04, 0.97);
+  }
+}
+
+/* ── KO: spins, shrinks, gone in a puff; stars turn round ── */
+.boss[data-state='ko'] .bm-root {
+  animation: bm-ko 1.3s cubic-bezier(0.5, 0, 0.6, 1) both;
+}
+.boss[data-state='ko'] .bm-dizzy {
+  animation: bm-dizzy 1.3s linear both;
+}
+.boss[data-state='ko'] .bm-shadow {
+  animation: bm-shadow-out 1.3s ease-in both;
+}
+@keyframes bm-ko {
+  0% {
+    transform: rotate(0) scale(1);
+  }
+  30% {
+    transform: rotate(-20deg) scale(1.05);
+  }
+  60% {
+    transform: rotate(200deg) scale(0.8);
+    opacity: 1;
+  }
+  100% {
+    transform: rotate(540deg) scale(0.55) translateY(20%);
+    opacity: 0.55;
+  }
+}
+@keyframes bm-dizzy {
+  0% {
+    opacity: 0;
+    transform: rotate(0);
+  }
+  20%,
+  80% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    transform: rotate(360deg);
+  }
+}
+@keyframes bm-shadow-out {
+  to {
+    transform: scale(0.5);
+    opacity: 0.08;
+  }
+}
+
+/* locked: just a dark shape */
+.boss[data-silhouette] .bm-root {
+  filter: brightness(0);
+  opacity: 0.35;
+}
+.boss[data-silhouette] .bm-root,
+.boss[data-silhouette] .bm-spikes {
+  animation: none;
+}
+
+/* static poses (reduced motion / « mascotte animée » off) */
+.boss[data-animated='false'] *,
+.boss[data-animated='false'] {
+  animation: none !important;
+}
+.boss[data-animated='false'][data-state='ko'] .bm-root {
+  opacity: 0.55;
+  transform: rotate(-12deg) scale(0.85);
+}
+.boss[data-animated='false'][data-state='ko'] .bm-dizzy {
+  opacity: 1;
+}
+html[data-hidden='true'] .boss * {
+  animation-play-state: paused !important;
+}
