@@ -56,6 +56,14 @@ export interface DeckEntry {
   hash?: string;
   /** number of cards (Firestore catalog only) */
   cards?: number;
+  /** id of the module part the course belongs to (see ModuleEntry.parts) */
+  part?: string;
+}
+
+/** A group of courses inside a module (« Sémiologie », « Radiologie »…). */
+export interface ModulePart {
+  id: string;
+  title: string;
 }
 
 export interface ModuleEntry {
@@ -64,6 +72,8 @@ export interface ModuleEntry {
   icon: 'brain' | 'heart' | 'lungs';
   order: number;
   comingSoon?: boolean;
+  /** optional: the module's parts, in display order; each deck names its part */
+  parts?: ModulePart[];
   decks: DeckEntry[];
 }
 

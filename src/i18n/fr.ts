@@ -341,6 +341,7 @@ export const fr = {
     filterLabel: 'Filtrer les cours',
     filters: { all: 'Tous', due: 'À revoir', started: 'En cours', fresh: 'Nouveaux' },
     emptyFilter: 'Aucun cours dans ce filtre pour le moment.',
+    partsNav: 'Aller à une partie du module',
     moduleNotFound: 'Module introuvable.',
     allModules: 'Tous les modules',
   },

@@ -23,6 +23,7 @@ interface IndexDeck {
   id: string;
   title: string;
   file?: string;
+  part?: string;
 }
 interface IndexModule {
   id: string;
@@ -53,7 +54,14 @@ const modules = index.modules.map((m) => ({
       throw new Error(`${d.id} is ${bytes} bytes: split it into smaller decks (max ${MAX_BYTES})`);
     const hash = createHash('sha256').update(json).digest('hex');
     decks.set(d.id, { hash, json, cards: parsed.cards.length });
-    return { id: d.id, title: d.title, hash, cards: parsed.cards.length };
+    // Firestore refuses undefined fields: only courses of a module split into parts carry one
+    return {
+      id: d.id,
+      title: d.title,
+      hash,
+      cards: parsed.cards.length,
+      ...(d.part ? { part: d.part } : {}),
+    };
   }),
 }));
 const catalog = { schemaVersion: 1 as const, modules };

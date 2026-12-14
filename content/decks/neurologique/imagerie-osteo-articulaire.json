@@ -1,0 +1,1663 @@
+{
+  "schemaVersion": 1,
+  "id": "neuro.imagerie-osteo",
+  "title": "Cours 1 · Imagerie ostéo-articulaire",
+  "source": "Cours de radiologie – Imagerie ostéo-articulaire (Dr Zenasni, CHU Sidi Bel Abbès)",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction et rappels"
+    },
+    {
+      "id": "radio",
+      "title": "Radiographie standard et arthrographie"
+    },
+    {
+      "id": "tdm",
+      "title": "Tomodensitométrie (TDM)"
+    },
+    {
+      "id": "irm",
+      "title": "IRM"
+    },
+    {
+      "id": "echo",
+      "title": "Échographie et radiologie interventionnelle"
+    },
+    {
+      "id": "normal",
+      "title": "Aspect radiologique normal"
+    },
+    {
+      "id": "osseuses",
+      "title": "Anomalies de position et de forme"
+    },
+    {
+      "id": "densite",
+      "title": "Anomalies de densité"
+    },
+    {
+      "id": "structure",
+      "title": "Lacunes, Lodwick et réaction périostée"
+    },
+    {
+      "id": "articulaire",
+      "title": "Sémiologie articulaire"
+    },
+    {
+      "id": "cas",
+      "title": "Cas cliniques"
+    }
+  ],
+  "cards": [
+    {
+      "id": "imagerie.intro.techniques",
+      "type": "qcm",
+      "section": "intro",
+      "tags": [],
+      "question": "Le diagnostic des pathologies de l'appareil locomoteur fait appel à :",
+      "options": [
+        "Les radiographies standards",
+        "La TDM",
+        "L'IRM",
+        "L'échographie",
+        "L'électroencéphalogramme"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Quatre techniques : **radiographies standards** (1re intention), **TDM**, **IRM**, **échographie**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "imagerie.intro.premiere-intention-cloze",
+      "type": "cloze",
+      "section": "intro",
+      "tags": [],
+      "text": "Les {{c1::radiographies standards}} sont l'examen de première intention en imagerie ostéo-articulaire.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "imagerie.intro.confrontation",
+      "type": "qcm",
+      "section": "intro",
+      "tags": [],
+      "question": "Pour décider de la meilleure stratégie diagnostique et thérapeutique, on confronte les données radiologiques aux données :",
+      "options": [
+        "Épidémiologiques",
+        "Cliniques",
+        "Biologiques",
+        "Aucune : l'image suffit toujours"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Confrontation radio + données **épidémiologiques, cliniques et biologiques**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "imagerie.intro.ossification",
+      "type": "qcm",
+      "section": "intro",
+      "tags": [],
+      "question": "L'ossification de l'os :",
+      "options": [
+        "Est la formation de tissu osseux",
+        "Se fait par transformation d'un tissu fibreux ou cartilagineux en substance osseuse",
+        "Son degré varie selon l'âge de la personne",
+        "Est identique à tout âge"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Transformation d'un tissu **fibreux ou cartilagineux** en os ; son degré **varie avec l'âge**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "imagerie.intro.remodelage",
+      "type": "qcm",
+      "section": "intro",
+      "tags": [],
+      "question": "À l'état normal :",
+      "options": [
+        "Les ostéoblastes assurent l'ostéoformation",
+        "Les ostéoclastes assurent la résorption osseuse",
+        "Ostéoformation et résorption s'équilibrent",
+        "Les ostéoblastes assurent la résorption osseuse"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Ostéoblastes** = formation ; **ostéoclastes** = résorption ; les deux **s'équilibrent**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "imagerie.intro.remodelage-cloze",
+      "type": "cloze",
+      "section": "intro",
+      "tags": [],
+      "text": "À l'état normal, l'ostéoformation (effet des {{c1::ostéoblastes}}) et la résorption osseuse (effet des {{c2::ostéoclastes}}) s'équilibrent.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "imagerie.intro.os-long-ado",
+      "type": "qcm",
+      "section": "intro",
+      "tags": [],
+      "question": "Sur le schéma de l'os long chez l'adolescent, on identifie :",
+      "options": [
+        "L'épiphyse et la métaphyse",
+        "La diaphyse et le canal médullaire",
+        "Le cartilage de conjugaison",
+        "L'os compact et le périoste",
+        "Le ménisque"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Os long de l'adolescent : cartilage articulaire, **épiphyse**, **métaphyse**, canal médullaire, os compact, périoste, **cartilage de conjugaison**, **diaphyse**.",
+      "source": {
+        "page": 5,
+        "figure": "Os long chez un adolescent"
+      }
+    },
+    {
+      "id": "imagerie.intro.index",
+      "type": "qcm",
+      "section": "intro",
+      "tags": [],
+      "question": "L'index cortico-médullaire d'un os long adulte :",
+      "options": [
+        "Se calcule (D − M) / D",
+        "D est le diamètre de la diaphyse",
+        "M est le diamètre du canal médullaire",
+        "Se calcule M / D"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Index cortico-médullaire = **(D − M) / D** ; D = diamètre de la **diaphyse**, M = diamètre du **canal médullaire**.",
+      "source": {
+        "page": 5,
+        "figure": "Schéma radiologique os long adulte"
+      }
+    },
+    {
+      "id": "imagerie.intro.index-cloze",
+      "type": "cloze",
+      "section": "intro",
+      "tags": [],
+      "text": "Index cortico-médullaire = (D − M) / D, où D est le diamètre de la {{c1::diaphyse}} et M le diamètre du {{c2::canal médullaire}}.",
+      "source": {
+        "page": 5,
+        "figure": "Schéma radiologique os long adulte"
+      }
+    },
+    {
+      "id": "imagerie.intro.articulation",
+      "type": "qcm",
+      "section": "intro",
+      "tags": [],
+      "question": "Sur le schéma anatomique d'une articulation, on retrouve :",
+      "options": [
+        "L'épiphyse et le cartilage articulaire",
+        "La lame (plaque) osseuse sous-chondrale",
+        "La cavité articulaire et la membrane synoviale",
+        "La capsule, le ligament articulaire et le ménisque",
+        "Le canal médullaire de la diaphyse"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Épiphyse, cartilage articulaire, **plaque sous-chondrale**, cavité articulaire, **membrane synoviale**, capsule et ligament, bourse séreuse, **ménisque**, interligne…",
+      "source": {
+        "page": 7,
+        "figure": "Schéma anatomique d'une articulation"
+      }
+    },
+    {
+      "id": "imagerie.radio.radio-standard",
+      "type": "qcm",
+      "section": "radio",
+      "tags": [],
+      "question": "Les radiographies standards :",
+      "options": [
+        "Sont réalisées en première intention",
+        "Nécessitent au moins 2 incidences orthogonales (face/profil) pour bien localiser la lésion",
+        "Comparent si besoin les deux articulations paires et symétriques (côté sain)",
+        "Une seule incidence suffit toujours"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**1re intention** ; **au moins 2 incidences orthogonales** ; radiographie des **deux côtés** pour comparer au côté sain.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "imagerie.radio.polytraumatise",
+      "type": "qcm",
+      "section": "radio",
+      "tags": [],
+      "question": "Exception à la radiographie en première intention :",
+      "options": [
+        "Le patient polytraumatisé : TDM en première intention",
+        "Le patient polytraumatisé : IRM en première intention",
+        "L'enfant : échographie en première intention",
+        "Il n'y a aucune exception"
+      ],
+      "answers": [0],
+      "explanation": "Chez le **polytraumatisé**, c'est la **TDM** qui est réalisée en première intention.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "imagerie.radio.polytraumatise-cloze",
+      "type": "cloze",
+      "section": "radio",
+      "tags": [],
+      "text": "Chez le patient {{c1::polytraumatisé}}, une {{c2::TDM}} est réalisée en première intention.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "imagerie.radio.incidences-cloze",
+      "type": "cloze",
+      "section": "radio",
+      "tags": [],
+      "text": "Il faut au moins {{c1::2}} incidences {{c2::orthogonales}} (face/profil) pour bien localiser la lésion.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "imagerie.radio.arthrographie",
+      "type": "qcm",
+      "section": "radio",
+      "tags": [],
+      "question": "L'arthrographie :",
+      "options": [
+        "Consiste à injecter dans la cavité articulaire un produit de contraste radio-opaque",
+        "Silhouette les surfaces articulaires et les structures intra-articulaires",
+        "Est une technique invasive qui ne peut être répétée",
+        "Est souvent couplée à la TDM (arthroscanner)",
+        "Est une technique non invasive, répétable à volonté"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Injection **intra-articulaire** de produit **radio-opaque** ; **invasive**, ne peut être répétée ; souvent couplée à la TDM = **arthroscanner**.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "imagerie.radio.arthro-visualise",
+      "type": "qcm",
+      "section": "radio",
+      "tags": [],
+      "question": "L'arthrographie permet de visualiser :",
+      "options": [
+        "Les cartilages articulaires",
+        "Une lésion méniscale",
+        "La synoviale (pathologie inflammatoire ou tumorale)",
+        "Des corps étrangers intra-articulaires radiotransparents",
+        "La moelle osseuse (œdème)"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Cartilages, **ménisque**, **synoviale**, corps étrangers **radiotransparents**. La moelle osseuse s'explore en **IRM**.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "imagerie.radio.arthro-therapeutique",
+      "type": "qcm",
+      "section": "radio",
+      "tags": [],
+      "question": "Quel(s) geste(s) thérapeutique(s) l'arthrographie permet-elle ?",
+      "options": [
+        "L'infiltration",
+        "La distension articulaire",
+        "La cimentoplastie",
+        "La biopsie osseuse"
+      ],
+      "answers": [0, 1],
+      "explanation": "Arthrographie : **infiltration**, **distension articulaire**. Cimentoplastie et biopsie relèvent de la **radiologie interventionnelle**.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "imagerie.radio.arthroscanner-cloze",
+      "type": "cloze",
+      "section": "radio",
+      "tags": [],
+      "text": "L'arthrographie, technique {{c1::invasive}} qui ne peut être répétée, est souvent couplée à la tomodensitométrie : c'est l'{{c2::arthroscanner}}.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "imagerie.tdm.technique",
+      "type": "qcm",
+      "section": "tdm",
+      "tags": [],
+      "question": "La TDM :",
+      "options": [
+        "Est une technique volumique",
+        "Permet des reconstructions fines en 2D et 3D",
+        "Se lit en double fenêtrage : os et parties molles",
+        "Se lit uniquement en fenêtre osseuse"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Volumique**, reconstructions **2D/3D**, **double fenêtrage** os / parties molles.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "imagerie.tdm.avantages",
+      "type": "qcm",
+      "section": "tdm",
+      "tags": [],
+      "question": "Avantages de la TDM :",
+      "options": [
+        "Excellente pour étudier la trame osseuse et la corticale",
+        "Analyse la densité des lésions et la matrice des tumeurs (graisseuse, tissulaire, calcifiée)",
+        "Étudie les vaisseaux et le rehaussement des lésions après injection de produit de contraste",
+        "Analyse les parties molles mieux que l'IRM"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Excellente pour **trame osseuse** et **corticale** ; parties molles analysées **mais moins bien qu'en IRM**.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "imagerie.tdm.indications",
+      "type": "qcm",
+      "section": "tdm",
+      "tags": [],
+      "question": "Indications de la TDM :",
+      "options": [
+        "Lésions infra-radiologiques",
+        "Traumatismes",
+        "Pathologie infectieuse",
+        "Bilan d'extension des tumeurs",
+        "Doute diagnostique"
+      ],
+      "answers": [0, 1, 2, 3, 4],
+      "explanation": "Lésions **infra-radiologiques**, **traumatismes+++**, infections, **bilan d'extension** des tumeurs, doute diagnostique.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "imagerie.tdm.trauma-cloze",
+      "type": "cloze",
+      "section": "tdm",
+      "tags": [],
+      "text": "Parmi les indications de la TDM : les {{c1::traumatismes}} (+++), les lésions infra-radiologiques et le {{c2::bilan d'extension}} des tumeurs.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "imagerie.tdm.matrice-cloze",
+      "type": "cloze",
+      "section": "tdm",
+      "tags": [],
+      "text": "La TDM précise la densité des lésions et la matrice des tumeurs : {{c1::graisseuse}}, tissulaire ou {{c2::calcifiée}}.",
+      "source": {
+        "page": 9
+      }
+    },
+    {
+      "id": "imagerie.tdm.fenetre",
+      "type": "qcm",
+      "section": "tdm",
+      "tags": [],
+      "question": "Sur une TDM du rachis lombosacré en fenêtre molle, on peut repérer :",
+      "options": [
+        "Le disque intervertébral (DIV)",
+        "Les racines nerveuses et le fourreau dural",
+        "La graisse et les muscles",
+        "Rien d'autre que l'os"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Fenêtre **molle** : DIV, racines nerveuses, fourreau dural, graisse, muscle.",
+      "source": {
+        "page": 9,
+        "figure": "TDM du rachis lombosacré, fenêtre osseuse et fenêtre molle"
+      }
+    },
+    {
+      "id": "imagerie.irm.technique",
+      "type": "qcm",
+      "section": "irm",
+      "tags": [],
+      "question": "L'IRM ostéo-articulaire :",
+      "options": [
+        "Est une étude multiplanaire",
+        "Utilise les séquences T1, T2 et la suppression de graisse",
+        "Peut se faire avec ou sans injection de gadolinium",
+        "Utilise des rayons X"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Étude **multiplanaire**, **T1, T2, suppression de graisse**, **± gado**.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "imagerie.irm.avantages",
+      "type": "qcm",
+      "section": "irm",
+      "tags": [],
+      "question": "L'IRM est la méthode de choix pour explorer :",
+      "options": [
+        "L'os médullaire : recherche d'œdème ou d'infiltration tumorale",
+        "Les parties molles : muscles, tendons, ligaments",
+        "Les fibrocartilages et le disque intervertébral",
+        "La corticale osseuse, mieux qu'en radiographie"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Os médullaire** (œdème, infiltration tumorale), **parties molles**, **fibrocartilages**, DIV. La corticale est mieux analysable **en radiographie**.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "imagerie.irm.indications",
+      "type": "qcm",
+      "section": "irm",
+      "tags": [],
+      "question": "Indications de l'IRM :",
+      "options": [
+        "Tumeurs",
+        "Infections osseuses",
+        "Diagnostic précoce des rhumatismes et des arthroses",
+        "Lésions ligamentaires et tendineuses (épaule, genou)",
+        "Polytraumatisé en première intention"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Tumeurs, infections, **diagnostic précoce** des rhumatismes/arthroses, lésions **ligamentaires et tendineuses**. Le polytraumatisé : **TDM**.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "imagerie.irm.signal",
+      "type": "qcm",
+      "section": "irm",
+      "tags": [],
+      "question": "Signal osseux normal en IRM :",
+      "options": [
+        "Corticale : hyposignal T1 et hyposignal T2",
+        "Ligaments, tendons, ménisques : hyposignal",
+        "Os spongieux de l'adulte (graisse) : hypersignal T1 et T2",
+        "Os spongieux de l'adulte : hypersignal en T1 et T2 avec suppression de graisse"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Corticale **hypo T1/hypo T2** ; ligaments, tendons, ménisques **hyposignal** ; spongieux (graisse) **hyper T1/T2**, **hypo** en FatSat.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "imagerie.irm.spongieux-cloze",
+      "type": "cloze",
+      "section": "irm",
+      "tags": [],
+      "text": "Chez l'adulte, l'os spongieux (graisse) est en {{c1::hypersignal}} T1 et T2, et en {{c2::hyposignal}} sur les séquences avec suppression de graisse (FatSat).",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "imagerie.irm.corticale-cloze",
+      "type": "cloze",
+      "section": "irm",
+      "tags": [],
+      "text": "En IRM, la corticale est en {{c1::hyposignal}} T1 et T2 ; elle est mieux analysable en {{c2::radiographie}}.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "imagerie.irm.arthro-irm",
+      "type": "qcm",
+      "section": "irm",
+      "tags": [],
+      "question": "L'arthro-IRM :",
+      "options": [
+        "Consiste à injecter du gadolinium dilué en intra-articulaire",
+        "Explore les lésions cartilagineuses focales",
+        "Explore les lésions capsulotendineuses complexes, dégénératives ou post-traumatiques",
+        "Consiste à injecter un produit radio-opaque iodé en intraveineux"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Gado dilué intra-articulaire** : lésions **cartilagineuses focales** et **capsulotendineuses** complexes.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "imagerie.irm.genou",
+      "type": "qcm",
+      "section": "irm",
+      "tags": [],
+      "question": "Sur l'IRM du genou du cours, quelles structures sont identifiées ?",
+      "options": [
+        "Le ligament latéral interne (LLI) et le ménisque",
+        "Le ligament croisé antérieur et le ligament croisé postérieur",
+        "Le cartilage rotulien",
+        "Le canal médullaire de la diaphyse fémorale chez le nourrisson"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "IRM du genou (T1, T2FS) : **LLI**, ménisque, diaphyse, corticale, graisse, **cartilage rotulien**, muscle, **LCA**, **LCP**.",
+      "source": {
+        "page": 10,
+        "figure": "IRM du genou (a : T1, b : T2FS)"
+      }
+    },
+    {
+      "id": "imagerie.echo.technique",
+      "type": "qcm",
+      "section": "echo",
+      "tags": [],
+      "question": "L'échographie ostéo-articulaire :",
+      "options": [
+        "Est indolore et non irradiante",
+        "N'a pas de contre-indication",
+        "Utilise une sonde superficielle de 7,5 à 18 MHz",
+        "Est opérateur-dépendante",
+        "Explore au mieux les structures profondes"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Indolore, **non irradiante**, **sans contre-indication**, sonde **7,5–18 MHz**, **opérateur-dépendante**, structures **superficielles**.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "imagerie.echo.sonde-cloze",
+      "type": "cloze",
+      "section": "echo",
+      "tags": [],
+      "text": "L'échographie utilise une sonde superficielle de {{c1::7,5 à 18}} MHz ; c'est une technique {{c2::opérateur-dépendante}}.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "imagerie.echo.indications",
+      "type": "qcm",
+      "section": "echo",
+      "tags": [],
+      "question": "Indications de l'échographie :",
+      "options": [
+        "Traumatismes aigus : tendons, muscles",
+        "Infections",
+        "Pathologie inflammatoire : synovites, maladie des bourses",
+        "Pathologie tumorale",
+        "Analyse de la trame osseuse médullaire"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Traumatismes aigus, infections, **synovites**, **bourses**, tumeurs. Les os ne sont vus que pour leur **surface corticale**.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "imagerie.echo.analyse",
+      "type": "qcm",
+      "section": "echo",
+      "tags": [],
+      "question": "L'échographie analyse :",
+      "options": [
+        "L'épanchement intra-articulaire (particulièrement efficace)",
+        "Les lésions focales : abcès, tumeurs",
+        "Les muscles (déchirures, hématomes), les tendons et ligaments (tendinopathies, ruptures)",
+        "Les enthèses et les nerfs",
+        "L'intérieur de l'os"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Épanchement** (très efficace), lésions focales, muscles, tendons, ligaments, **enthèses**, **nerfs**. Les os : **surface corticale seulement**.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "imagerie.echo.os-cloze",
+      "type": "cloze",
+      "section": "echo",
+      "tags": [],
+      "text": "En échographie, les os ne peuvent être analysés que pour leur {{c1::surface corticale}}.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "imagerie.echo.doppler",
+      "type": "qcm",
+      "section": "echo",
+      "tags": [],
+      "question": "Le Doppler et l'échographie permettent aussi :",
+      "options": [
+        "D'étudier les vaisseaux",
+        "D'évaluer la vascularisation des lésions et des synoviales",
+        "De guider les ponctions, biopsies et infiltrations",
+        "De mesurer l'index cortico-médullaire"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Doppler** : vaisseaux, vascularisation des lésions et des synoviales ; **guidage** des ponctions, biopsies, infiltrations.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "imagerie.echo.interventionnelle",
+      "type": "qcm",
+      "section": "echo",
+      "tags": [],
+      "question": "La radiologie interventionnelle :",
+      "options": [
+        "Se fait sous guidage radiographique, échographique ou TDM",
+        "A un but diagnostique : prélèvement d'une collection ou d'un épanchement, biopsie osseuse ou des parties molles",
+        "A un but thérapeutique : infiltration de corticoïdes, cimentoplastie",
+        "Se fait toujours sans guidage"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Guidage **radio, écho ou TDM** ; **diagnostique** (prélèvement, biopsie) et **thérapeutique** (infiltration de corticoïdes, **cimentoplastie**).",
+      "source": {
+        "page": 12
+      }
+    },
+    {
+      "id": "imagerie.echo.interventionnelle-cloze",
+      "type": "cloze",
+      "section": "echo",
+      "tags": [],
+      "text": "Buts thérapeutiques de la radiologie interventionnelle : {{c1::infiltration de corticoïdes}} et {{c2::cimentoplastie}}.",
+      "source": {
+        "page": 12
+      }
+    },
+    {
+      "id": "imagerie.normal.transparent",
+      "type": "qcm",
+      "section": "normal",
+      "tags": [],
+      "question": "En radiographie, sont radio-transparents (gris) :",
+      "options": [
+        "Le périoste",
+        "Le cartilage",
+        "La graisse et les parties molles",
+        "L'os compact de la corticale"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Radio-transparents : **périoste, cartilage, graisse, parties molles**. La corticale est **radio-opaque**.",
+      "source": {
+        "page": 13
+      }
+    },
+    {
+      "id": "imagerie.normal.opaque",
+      "type": "qcm",
+      "section": "normal",
+      "tags": [],
+      "question": "Aspect radio-opaque normal :",
+      "options": [
+        "L'os compact de la corticale est blanc, très dense",
+        "Les travées médullaires de l'os spongieux ont une densité inférieure à l'os cortical",
+        "L'os spongieux est plus dense que la corticale",
+        "Le cartilage est radio-opaque"
+      ],
+      "answers": [0, 1],
+      "explanation": "**Corticale** : blanc très dense ; **os spongieux** : densité **inférieure** à l'os cortical.",
+      "source": {
+        "page": 13
+      }
+    },
+    {
+      "id": "imagerie.normal.cortical-cloze",
+      "type": "cloze",
+      "section": "normal",
+      "tags": [],
+      "text": "L'os cortical apparaît {{c1::blanc}} en radiographie et en TDM, mais {{c2::noir}} en IRM.",
+      "source": {
+        "page": 13,
+        "figure": "Aspect comparatif d'une articulation (genou) en radiographie, TDM et IRM T1"
+      }
+    },
+    {
+      "id": "imagerie.normal.comparatif",
+      "type": "qcm",
+      "section": "normal",
+      "tags": [],
+      "question": "Aspect comparatif du genou en radiographie, TDM et IRM — propositions justes :",
+      "options": [
+        "La moelle osseuse est analysable en IRM",
+        "En radiographie et TDM, c'est l'os spongieux « trabéculaire » qui est analysable",
+        "En radiographie et TDM, seule la hauteur de l'interligne articulaire est analysable",
+        "L'IRM analyse les ménisques, les ligaments et les cartilages",
+        "La radiographie montre directement les ménisques"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Radio/TDM : os **trabéculaire** et **hauteur de l'interligne** ; IRM : **moelle osseuse**, **ménisques, ligaments, cartilages**.",
+      "source": {
+        "page": 13,
+        "figure": "Aspect comparatif d'une articulation (genou) en radiographie, TDM et IRM T1"
+      }
+    },
+    {
+      "id": "imagerie.osseuses.trois-types",
+      "type": "qcm",
+      "section": "osseuses",
+      "tags": [],
+      "question": "En radiographie, on peut détecter 3 types de modifications osseuses :",
+      "options": [
+        "De position : luxation",
+        "De forme : fracture, tumeur, dystrophie",
+        "De densité/structure : augmentation ou diminution",
+        "De signal : hypersignal T2"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Position** (luxation), **forme** (fracture, tumeur, dystrophie), **densité/structure**. Le signal T2, c'est l'IRM.",
+      "source": {
+        "page": 14
+      }
+    },
+    {
+      "id": "imagerie.osseuses.densite-vocab",
+      "type": "qcm",
+      "section": "osseuses",
+      "tags": [],
+      "question": "Anomalies de densité/structure — propositions justes :",
+      "options": [
+        "Augmentation : ostéocondensation ou sclérose",
+        "Diminution : déminéralisation ou ostéolyse",
+        "Augmentation : ostéolyse",
+        "Diminution : sclérose"
+      ],
+      "answers": [0, 1],
+      "explanation": "↑ densité = **ostéocondensation / sclérose** ; ↓ densité = **déminéralisation / ostéolyse**.",
+      "source": {
+        "page": 14
+      }
+    },
+    {
+      "id": "imagerie.osseuses.tissus-mous",
+      "type": "qcm",
+      "section": "osseuses",
+      "tags": [],
+      "question": "Tissus musculo-squelettiques non calcifiés (tendons, ligaments, ménisques) en radiographie :",
+      "options": [
+        "Une rupture ligamentaire n'est pas visible directement",
+        "On peut déceler des calcifications ou ossifications des tissus mous",
+        "On peut déceler un épaississement des tissus mous (gonflement d'une articulation)",
+        "La radiographie montre directement les ruptures ligamentaires"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "La radiographie ne voit pas **directement** les tissus mous non osseux ; seulement **calcifications/ossifications** et **épaississement**.",
+      "source": {
+        "page": 14
+      }
+    },
+    {
+      "id": "imagerie.osseuses.cartilage",
+      "type": "qcm",
+      "section": "osseuses",
+      "tags": [],
+      "question": "Le cartilage en radiographie :",
+      "options": [
+        "Les radiographies restent peu sensibles pour son analyse",
+        "Son atteinte est évaluée indirectement par l'épaisseur de l'interligne",
+        "La diminution d'épaisseur de l'interligne s'appelle un pincement",
+        "Le cartilage est directement visible et très bien analysé"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Radio **peu sensible** ; évaluation **indirecte** par l'interligne : épaisseur diminuée = **pincement**.",
+      "source": {
+        "page": 14
+      }
+    },
+    {
+      "id": "imagerie.osseuses.pincement-cloze",
+      "type": "cloze",
+      "section": "osseuses",
+      "tags": [],
+      "text": "L'atteinte du cartilage est évaluée indirectement par l'épaisseur de l'{{c1::interligne}} : quand elle diminue, on parle de {{c2::pincement}}.",
+      "source": {
+        "page": 14
+      }
+    },
+    {
+      "id": "imagerie.osseuses.luxation",
+      "type": "qcm",
+      "section": "osseuses",
+      "tags": [],
+      "question": "Anomalie de position — exemples du cours :",
+      "options": [
+        "Luxation C5-C6",
+        "Luxation antéromédiale de l'épaule associée à une fracture du trochiter",
+        "Maladie de Paget",
+        "Tassement vertébral ostéoporotique"
+      ],
+      "answers": [0, 1],
+      "explanation": "Anomalie de **position** = **luxation** (C5-C6 ; épaule avec fracture du trochiter). Paget et tassement : anomalies de **forme**.",
+      "source": {
+        "page": 15,
+        "figure": "Luxation C5-C6 ; luxation antéromédiale avec fracture du trochiter"
+      }
+    },
+    {
+      "id": "imagerie.osseuses.forme-trauma",
+      "type": "qcm",
+      "section": "osseuses",
+      "tags": [],
+      "question": "Déformation post-traumatique (fracture, angulation, déviation) :",
+      "options": [
+        "Les radiographies sont généralement suffisantes",
+        "Une TDM complémentaire est indiquée dans les fractures complexes",
+        "L'IRM est toujours obligatoire en première intention",
+        "La radiographie est inutile"
+      ],
+      "answers": [0, 1],
+      "explanation": "Radio **généralement suffisante** ; **TDM complémentaire** dans les fractures **complexes**.",
+      "source": {
+        "page": 17
+      }
+    },
+    {
+      "id": "imagerie.osseuses.forme-lesion",
+      "type": "qcm",
+      "section": "osseuses",
+      "tags": [],
+      "question": "Déformations par une lésion intra-osseuse (infection, dystrophie, tumeur) :",
+      "options": [
+        "Os soufflé par une tumeur",
+        "Os déformé, incurvé : maladie de Paget",
+        "Tassement vertébral sur rachis ostéoporotique",
+        "Luxation C5-C6"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Os **soufflé** (tumeur), os **incurvé** (**Paget**), **tassement** vertébral ostéoporotique. La luxation est une anomalie de **position**.",
+      "source": {
+        "page": 17
+      }
+    },
+    {
+      "id": "imagerie.osseuses.paget-cloze",
+      "type": "cloze",
+      "section": "osseuses",
+      "tags": [],
+      "text": "Un os déformé, incurvé évoque la {{c1::maladie de Paget}} ; un os soufflé évoque une {{c2::tumeur}}.",
+      "source": {
+        "page": 17
+      }
+    },
+    {
+      "id": "imagerie.osseuses.paget-evolution",
+      "type": "qcm",
+      "section": "osseuses",
+      "tags": [],
+      "question": "Évolution d'un remaniement pagétique suivi pendant de nombreuses années :",
+      "options": [
+        "Le front de progression avance d'environ 8 mm par an",
+        "Le front de progression avance d'environ 8 cm par an",
+        "Le remaniement reste toujours stable",
+        "Il s'agit d'une luxation"
+      ],
+      "answers": [0],
+      "explanation": "La vitesse du **front de progression** pagétique est de l'ordre de **8 mm par an**.",
+      "source": {
+        "page": 19,
+        "figure": "Évolution d'un remaniement pagétique"
+      }
+    },
+    {
+      "id": "imagerie.osseuses.fractures-exemples",
+      "type": "qcm",
+      "section": "osseuses",
+      "tags": [],
+      "question": "Exemples de déformations post-traumatiques montrés dans le cours :",
+      "options": [
+        "Fracture-enfoncement du plateau tibial médial",
+        "Fracture de type B en hyperflexion avec fracture articulaire postérieure (rachis)",
+        "Métastases condensantes d'un cancer de la prostate",
+        "Algodystrophie du poignet"
+      ],
+      "answers": [0, 1],
+      "explanation": "Fractures : **plateau tibial médial** (enfoncement), **type B en hyperflexion**. Métastases et algodystrophie : anomalies de **densité**.",
+      "source": {
+        "page": 18,
+        "figure": "Fracture-enfoncement du plateau tibial médial ; fracture de type B en hyperflexion"
+      }
+    },
+    {
+      "id": "imagerie.densite.osteopenie",
+      "type": "qcm",
+      "section": "densite",
+      "tags": [],
+      "question": "L'ostéopénie :",
+      "options": [
+        "Est une diminution de la densité osseuse",
+        "N'est perceptible en radiographie que lorsque la perte calcique atteint au moins 30 %",
+        "Se traduit par une hypertransparence de l'os et un amincissement de la corticale",
+        "Est visible dès 5 % de perte calcique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Diminution de densité, visible si perte calcique **≥ 30 %** : **hypertransparence** et **amincissement cortical**.",
+      "source": {
+        "page": 21
+      }
+    },
+    {
+      "id": "imagerie.densite.trente-cloze",
+      "type": "cloze",
+      "section": "densite",
+      "tags": [],
+      "text": "L'ostéopénie n'est perceptible radiologiquement que lorsque la perte calcique est d'au moins {{c1::30}} %.",
+      "source": {
+        "page": 21
+      }
+    },
+    {
+      "id": "imagerie.densite.osteopenie-diffuse",
+      "type": "qcm",
+      "section": "densite",
+      "tags": [],
+      "question": "Ostéopénie diffuse — propositions justes :",
+      "options": [
+        "Tumorale : infiltration de la moelle osseuse (myélome, métastases)",
+        "Non tumorale : ostéoporose, ostéomalacie, hyperparathyroïdie",
+        "Due à une immobilisation prolongée",
+        "Due à une ostéonécrose"
+      ],
+      "answers": [0, 1],
+      "explanation": "Diffuse **tumorale** (myélome, métastases) ou **non tumorale** (ostéoporose, ostéomalacie, hyperparathyroïdie). L'immobilisation donne une forme **localisée**.",
+      "source": {
+        "page": 21
+      }
+    },
+    {
+      "id": "imagerie.densite.osteopenie-localisee",
+      "type": "qcm",
+      "section": "densite",
+      "tags": [],
+      "question": "Causes d'ostéopénie localisée :",
+      "options": ["Immobilisation prolongée", "Arthrite", "Myélome", "Hyperparathyroïdie"],
+      "answers": [0, 1],
+      "explanation": "Localisée : **immobilisation prolongée**, **arthrite**. Myélome et hyperparathyroïdie : formes **diffuses**.",
+      "source": {
+        "page": 21
+      }
+    },
+    {
+      "id": "imagerie.densite.condensation",
+      "type": "qcm",
+      "section": "densite",
+      "tags": [],
+      "question": "L'ostéocondensation (ostéosclérose) :",
+      "options": [
+        "Est une augmentation de la densité osseuse",
+        "Généralisée : tumorale, dystrophique ou métabolique",
+        "Localisée : tumorale bénigne ou maligne, dystrophique, ostéonécrose",
+        "Est une diminution de la densité osseuse"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "↑ densité ; **généralisée** (tumorale, dystrophique, métabolique) ou **localisée** (tumeur B ou M, dystrophique, **ostéonécrose**).",
+      "source": {
+        "page": 21
+      }
+    },
+    {
+      "id": "imagerie.densite.condensation-cloze",
+      "type": "cloze",
+      "section": "densite",
+      "tags": [],
+      "text": "L'{{c1::ostéocondensation}} (ou ostéosclérose) est une augmentation de la densité osseuse ; l'{{c2::ostéopénie}} en est une diminution.",
+      "source": {
+        "page": 21
+      }
+    },
+    {
+      "id": "imagerie.densite.algodystrophie",
+      "type": "qcm",
+      "section": "densite",
+      "tags": [],
+      "question": "Radiographie du poignet de face : déminéralisation d'ensemble du carpe avec aspect en cadre caractéristique (capitatum, hamatum) et déminéralisation épiphysaire du radius et de l'ulna. Il s'agit de :",
+      "options": [
+        "Une algodystrophie du poignet",
+        "Une anomalie de densité par diminution (déminéralisation)",
+        "Une ostéocondensation métastatique",
+        "Une luxation du carpe"
+      ],
+      "answers": [0, 1],
+      "explanation": "**Algodystrophie** : déminéralisation d'ensemble du carpe, **aspect en cadre**.",
+      "source": {
+        "page": 22,
+        "figure": "Radiographie du poignet : algodystrophie"
+      }
+    },
+    {
+      "id": "imagerie.densite.prostate",
+      "type": "qcm",
+      "section": "densite",
+      "tags": [],
+      "question": "Métastases d'un cancer de la prostate sur le rachis :",
+      "options": [
+        "Elles sont condensantes",
+        "C'est une anomalie de densité par augmentation",
+        "Elles sont toujours lytiques",
+        "Elles donnent une déminéralisation en cadre"
+      ],
+      "answers": [0, 1],
+      "explanation": "Le cours montre des **métastases condensantes** d'un cancer de la **prostate**.",
+      "source": {
+        "page": 22,
+        "figure": "Métastases condensantes d'un Kc de la prostate"
+      }
+    },
+    {
+      "id": "imagerie.structure.lacune",
+      "type": "qcm",
+      "section": "structure",
+      "tags": [],
+      "question": "La lacune osseuse :",
+      "options": [
+        "Est l'expression principale du processus destructif de l'os",
+        "Peut être infectieuse",
+        "Peut être tumorale bénigne ou maligne, ou dysplasique",
+        "Est toujours maligne"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Expression principale de la **destruction osseuse** : **infectieuse**, **tumorale** (B ou M), **dysplasique**.",
+      "source": {
+        "page": 23
+      }
+    },
+    {
+      "id": "imagerie.structure.lacune-preciser",
+      "type": "qcm",
+      "section": "structure",
+      "tags": [],
+      "question": "Devant toute lacune, il faut préciser (en plus de la clinique et de la biologie) :",
+      "options": [
+        "L'âge du patient ; lacune unique ou multiple",
+        "Le siège : squelette, os (épiphyse, métaphyse, diaphyse), corticale ou médullaire",
+        "Les limites et la matrice (homogène, cloisonnée, calcifiée)",
+        "La réaction périostée et l'extension aux parties molles",
+        "Le groupe sanguin du patient"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Âge**, **nombre**, **siège**, **limites**, **matrice**, **réaction périostée**, **extension aux parties molles**.",
+      "source": {
+        "page": 23
+      }
+    },
+    {
+      "id": "imagerie.structure.limites",
+      "type": "qcm",
+      "section": "structure",
+      "tags": [],
+      "question": "Limites d'une lacune à décrire :",
+      "options": [
+        "Régulières ou irrégulières",
+        "Bien limitées ou floues",
+        "Condensées ou non",
+        "Hyperéchogènes ou anéchogènes"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Limites **régulières/irrégulières**, **nettes/floues**, **condensées ou non**.",
+      "source": {
+        "page": 23
+      }
+    },
+    {
+      "id": "imagerie.structure.matrice-cloze",
+      "type": "cloze",
+      "section": "structure",
+      "tags": [],
+      "text": "La matrice d'une lacune peut être homogène, {{c1::cloisonnée}} ou {{c2::calcifiée}} ; la TDM et l'IRM précisent la matrice tumorale (graisse, cartilagineuse, kystique) et l'extension intra et extra-osseuse.",
+      "source": {
+        "page": 23
+      }
+    },
+    {
+      "id": "imagerie.structure.lodwick",
+      "type": "qcm",
+      "section": "structure",
+      "tags": [],
+      "question": "Classification de Lodwick des ostéolyses :",
+      "options": [
+        "Type I : ostéolyse géographique",
+        "Type II : ostéolyse mitée",
+        "Type III : ostéolyse perméative",
+        "Type III : ostéolyse géographique à contours nets condensés"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**I** géographique, **II** mitée, **III** perméative.",
+      "source": {
+        "page": 24,
+        "figure": "Classification de Lodwick"
+      }
+    },
+    {
+      "id": "imagerie.structure.lodwick-1",
+      "type": "qcm",
+      "section": "structure",
+      "tags": [],
+      "question": "Sous-types de l'ostéolyse géographique (type I de Lodwick) :",
+      "options": [
+        "Ia : contours nets condensés",
+        "Ib : contours nets, fins",
+        "Ic : contours flous",
+        "Ia : contours flous"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Ia** nets **condensés** ; **Ib** nets **fins** ; **Ic** **flous**.",
+      "source": {
+        "page": 24,
+        "figure": "Classification de Lodwick"
+      }
+    },
+    {
+      "id": "imagerie.structure.lodwick-cloze",
+      "type": "cloze",
+      "section": "structure",
+      "tags": [],
+      "text": "Lodwick : type I = ostéolyse {{c1::géographique}} ; type II = ostéolyse {{c2::mitée}} ; type III = ostéolyse {{c3::perméative}}.",
+      "source": {
+        "page": 24,
+        "figure": "Classification de Lodwick"
+      }
+    },
+    {
+      "id": "imagerie.structure.lodwick-activite",
+      "type": "qcm",
+      "section": "structure",
+      "tags": [],
+      "question": "Plus l'ostéolyse est importante dans la classification de Lodwick :",
+      "options": [
+        "Plus le degré d'activité biologique de la lésion augmente",
+        "Plus sa malignité est certaine",
+        "Moins la lésion est active",
+        "Plus la lésion est forcément infectieuse"
+      ],
+      "answers": [0],
+      "explanation": "↑ **activité biologique**, **mais pas sa malignité** !",
+      "source": {
+        "page": 24,
+        "figure": "Classification de Lodwick"
+      }
+    },
+    {
+      "id": "imagerie.structure.exemples-lacunes",
+      "type": "qcm",
+      "section": "structure",
+      "tags": [],
+      "question": "Exemples de lacunes du cours — propositions justes :",
+      "options": [
+        "Lacune irrégulière avec lyse corticale et matrice tissulaire : métastase vertébrale",
+        "Lacune finement cerclée du tibia (ostéocondensation périphérique) : tumeur bénigne, cortical defect",
+        "Une lacune finement cerclée signe une métastase",
+        "Une lyse corticale est un signe de bénignité"
+      ],
+      "answers": [0, 1],
+      "explanation": "Irrégulière + **lyse corticale** = **métastase** ; finement **cerclée** (condensation périphérique) = **bénigne** (cortical defect).",
+      "source": {
+        "page": 25
+      }
+    },
+    {
+      "id": "imagerie.structure.periostee",
+      "type": "qcm",
+      "section": "structure",
+      "tags": [],
+      "question": "La réaction périostée :",
+      "options": [
+        "Dès une agression osseuse, le périoste s'active et crée de fines couches osseuses",
+        "Elle aide à consolider l'os",
+        "Elle accompagne les tumeurs et les infections",
+        "Son type dépend de la rapidité de l'évolution",
+        "Elle ne s'observe jamais dans les infections"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Fines couches osseuses qui consolident l'os ; accompagne **tumeurs** et **infections** ; type selon la **rapidité** d'évolution.",
+      "source": {
+        "page": 26
+      }
+    },
+    {
+      "id": "imagerie.structure.periostee-benin",
+      "type": "qcm",
+      "section": "structure",
+      "tags": [],
+      "question": "Réactions périostées de type bénin :",
+      "options": [
+        "Uni-lamellaire épaisse",
+        "Ondulée",
+        "Soufflée",
+        "Elliptique",
+        "Pluri-lamellaire en bulbe d'oignon"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Bénin : **uni-lamellaire épaisse, ondulée, soufflée, elliptique**. Le **bulbe d'oignon** est de type **malin**.",
+      "source": {
+        "page": 26,
+        "figure": "Réactions périostées types bénignes et malignes"
+      }
+    },
+    {
+      "id": "imagerie.structure.periostee-malin",
+      "type": "qcm",
+      "section": "structure",
+      "tags": [],
+      "question": "Réactions périostées de type malin (périoste interrompu) :",
+      "options": [
+        "Pluri-lamellaire (bulbe d'oignon)",
+        "Perpendiculaire avec éperon de Codman",
+        "Amorphe",
+        "Uni-lamellaire épaisse"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Malin : **bulbe d'oignon**, **perpendiculaire avec éperon de Codman**, **amorphe**.",
+      "source": {
+        "page": 26,
+        "figure": "Réactions périostées types bénignes et malignes"
+      }
+    },
+    {
+      "id": "imagerie.structure.codman-cloze",
+      "type": "cloze",
+      "section": "structure",
+      "tags": [],
+      "text": "Les appositions périostées {{c1::perpendiculaires}} ou les éperons de {{c2::Codman}} sont quasiment toujours associés à des lésions malignes ou à des infections.",
+      "source": {
+        "page": 26
+      }
+    },
+    {
+      "id": "imagerie.structure.periostee-alerte",
+      "type": "qcm",
+      "section": "structure",
+      "tags": [],
+      "question": "En dehors d'un contexte traumatique, des appositions périostées :",
+      "options": [
+        "Doivent toujours attirer l'attention",
+        "Doivent faire éliminer un processus malin",
+        "Sont toujours banales",
+        "Signent toujours une fracture"
+      ],
+      "answers": [0, 1],
+      "explanation": "Hors traumatisme, toute apposition périostée doit **faire éliminer un processus malin**.",
+      "source": {
+        "page": 26
+      }
+    },
+    {
+      "id": "imagerie.articulaire.deux-types",
+      "type": "qcm",
+      "section": "articulaire",
+      "tags": [],
+      "question": "En dehors des traumatismes, on distingue deux types d'affections articulaires :",
+      "options": [
+        "Les arthropathies inflammatoires ou arthrites",
+        "Les arthropathies mécaniques ou arthroses",
+        "Les arthropathies tumorales ou lacunes",
+        "Les arthropathies vasculaires"
+      ],
+      "answers": [0, 1],
+      "explanation": "**Arthrites** (inflammatoires) et **arthroses** (mécaniques).",
+      "source": {
+        "page": 27
+      }
+    },
+    {
+      "id": "imagerie.articulaire.ordre-etude",
+      "type": "qcm",
+      "section": "articulaire",
+      "tags": [],
+      "question": "Étudier une articulation, c'est étudier successivement :",
+      "options": [
+        "Les axes",
+        "L'interligne articulaire",
+        "Les épiphyses et la plaque osseuse sous-chondrale",
+        "Les parties molles",
+        "Le signal de la moelle en T2"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Axes**, **interligne**, **épiphyses et plaque sous-chondrale**, **parties molles**.",
+      "source": {
+        "page": 27
+      }
+    },
+    {
+      "id": "imagerie.articulaire.axes",
+      "type": "qcm",
+      "section": "articulaire",
+      "tags": [],
+      "question": "Anomalies des axes :",
+      "options": [
+        "En traumatologie : luxation",
+        "Désaxation congénitale ou acquise : scoliose",
+        "Désaxation congénitale ou acquise : hallux valgus",
+        "Chondrocalcinose"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Luxation** (traumatologie) ; désaxation **congénitale ou acquise** : **scoliose**, **hallux valgus**.",
+      "source": {
+        "page": 27
+      }
+    },
+    {
+      "id": "imagerie.articulaire.interligne",
+      "type": "qcm",
+      "section": "articulaire",
+      "tags": [],
+      "question": "Anomalies de l'interligne articulaire — propositions justes :",
+      "options": [
+        "Pincement global : arthrite",
+        "Pincement localisé : arthrose",
+        "Interligne élargi : épanchement",
+        "Disparition de l'interligne : ankylose",
+        "Calcifications de l'interligne : arthrite septique"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Pincé **global** = arthrite ; **localisé** = arthrose ; **élargi** = épanchement ; **disparu** = ankylose ; **calcifications** = **chondrocalcinose**.",
+      "source": {
+        "page": 27
+      }
+    },
+    {
+      "id": "imagerie.articulaire.interligne-cloze",
+      "type": "cloze",
+      "section": "articulaire",
+      "tags": [],
+      "text": "Interligne : pincement global = {{c1::arthrite}} ; pincement localisé = {{c2::arthrose}} ; interligne élargi = {{c3::épanchement}} ; disparition = {{c4::ankylose}}.",
+      "source": {
+        "page": 27
+      }
+    },
+    {
+      "id": "imagerie.articulaire.chondrocalcinose-cloze",
+      "type": "cloze",
+      "section": "articulaire",
+      "tags": [],
+      "text": "Des calcifications de l'interligne articulaire évoquent une {{c1::chondrocalcinose}}.",
+      "source": {
+        "page": 27
+      }
+    },
+    {
+      "id": "imagerie.articulaire.sous-chondral",
+      "type": "qcm",
+      "section": "articulaire",
+      "tags": [],
+      "question": "Modifications de l'os sous-chondral :",
+      "options": [
+        "Destruction : érosions, géodes (inflammatoires ou mécaniques)",
+        "Condensation : d'origine mécanique",
+        "Condensation : toujours inflammatoire",
+        "Les géodes sont uniquement mécaniques"
+      ],
+      "answers": [0, 1],
+      "explanation": "**Destruction** (érosions, géodes, inflammatoires ou mécaniques) ; **condensation** = **mécanique**.",
+      "source": {
+        "page": 27
+      }
+    },
+    {
+      "id": "imagerie.articulaire.marginales",
+      "type": "qcm",
+      "section": "articulaire",
+      "tags": [],
+      "question": "Modifications osseuses marginales :",
+      "options": [
+        "Ostéophytes : dégénératif",
+        "Syndesmophytes : inflammatoires",
+        "Ostéophytes : inflammatoires",
+        "Syndesmophytes : dégénératif"
+      ],
+      "answers": [0, 1],
+      "explanation": "**Ostéophytes** = **dégénératif** ; **syndesmophytes** = **inflammatoires**.",
+      "source": {
+        "page": 27
+      }
+    },
+    {
+      "id": "imagerie.articulaire.osteophytes-cloze",
+      "type": "cloze",
+      "section": "articulaire",
+      "tags": [],
+      "text": "Modifications marginales : les {{c1::ostéophytes}} sont d'origine dégénérative, les {{c2::syndesmophytes}} d'origine inflammatoire.",
+      "source": {
+        "page": 27
+      }
+    },
+    {
+      "id": "imagerie.articulaire.parties-molles",
+      "type": "qcm",
+      "section": "articulaire",
+      "tags": [],
+      "question": "Parties molles péri-articulaires — anomalies à rechercher :",
+      "options": [
+        "Densification, épaississement",
+        "Modification des lignes graisseuses",
+        "Calcifications péri-articulaires et intra-articulaires",
+        "Altération des sites d'insertion ligamentaires et tendineuses",
+        "Hypersignal T1 de la corticale"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Densification, épaississement, **lignes graisseuses**, **Ca++** péri/intra-articulaires, **sites d'insertion** (enthèses).",
+      "source": {
+        "page": 28
+      }
+    },
+    {
+      "id": "imagerie.articulaire.arthrose",
+      "type": "qcm",
+      "section": "articulaire",
+      "tags": [],
+      "question": "Les quatre signes cardinaux de l'arthrose :",
+      "options": [
+        "Pincement localisé de l'interligne, au niveau des zones d'appui",
+        "Condensation osseuse sous-chondrale",
+        "Géodes sous-chondrales d'hyperpression",
+        "Ostéophytes",
+        "Déminéralisation osseuse sous-chondrale"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Arthrose (dégénérative) : **pincement localisé** (zones d'appui), **condensation** sous-chondrale, **géodes d'hyperpression**, **ostéophytes**.",
+      "source": {
+        "page": 28
+      }
+    },
+    {
+      "id": "imagerie.articulaire.arthrite",
+      "type": "qcm",
+      "section": "articulaire",
+      "tags": [],
+      "question": "L'arthrite (inflammatoire ou infectieuse) associe :",
+      "options": [
+        "Un pincement diffus de l'interligne",
+        "Une déminéralisation osseuse sous-chondrale",
+        "Des géodes",
+        "Une absence d'ostéophytes",
+        "Une condensation sous-chondrale"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Elle s'oppose **point par point** à l'arthrose : pincement **diffus**, **déminéralisation**, géodes, **pas d'ostéophytes**.",
+      "source": {
+        "page": 28
+      }
+    },
+    {
+      "id": "imagerie.articulaire.arthrose-cloze",
+      "type": "cloze",
+      "section": "articulaire",
+      "tags": [],
+      "text": "Arthrose : pincement {{c1::localisé}} de l'interligne (zones d'appui), condensation sous-chondrale, géodes d'hyperpression et {{c2::ostéophytes}}.",
+      "source": {
+        "page": 28
+      }
+    },
+    {
+      "id": "imagerie.articulaire.arthrite-cloze",
+      "type": "cloze",
+      "section": "articulaire",
+      "tags": [],
+      "text": "Arthrite : pincement {{c1::diffus}} de l'interligne, {{c2::déminéralisation}} sous-chondrale, géodes et absence d'{{c3::ostéophytes}}.",
+      "source": {
+        "page": 28
+      }
+    },
+    {
+      "id": "imagerie.articulaire.opposition",
+      "type": "qcm",
+      "section": "articulaire",
+      "tags": [],
+      "question": "Arthrose versus arthrite — propositions justes :",
+      "options": [
+        "Arthrose : condensation sous-chondrale ; arthrite : déminéralisation sous-chondrale",
+        "Arthrose : pincement localisé ; arthrite : pincement diffus",
+        "Arthrose : ostéophytes ; arthrite : absence d'ostéophytes",
+        "Arthrose : pincement diffus ; arthrite : pincement localisé"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "L'arthrite s'oppose **point par point** à l'arthrose.",
+      "source": {
+        "page": 28
+      }
+    },
+    {
+      "id": "imagerie.cas.genou-varum",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Radiographie de face du genou d'une patiente de 70 ans : déformation en genu varum, pincement complet de l'interligne interne, condensation sous-chondrale et ostéophytes. Quelles propositions sont justes ?",
+      "options": [
+        "L'aspect évoque une arthrose (arthropathie dégénérative)",
+        "Le pincement est localisé, au niveau d'une zone d'appui",
+        "Le genu varum est une anomalie des axes",
+        "La présence d'ostéophytes oriente vers une arthrite"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Pincement **localisé** + **condensation** + **ostéophytes** = **arthrose** ; genu varum = anomalie des **axes**.",
+      "source": {
+        "page": 29,
+        "figure": "Genou : déformation en genu varum, pincement complet de l'interligne interne"
+      }
+    },
+    {
+      "id": "imagerie.cas.arthrite-cas",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un patient a un genou inflammatoire. La radiographie montre un pincement diffus de l'interligne, une déminéralisation sous-chondrale et des géodes, sans ostéophyte. Quelles propositions sont justes ?",
+      "options": [
+        "L'aspect évoque une arthrite",
+        "Elle peut être d'origine inflammatoire ou infectieuse",
+        "Une ostéopénie localisée peut accompagner une arthrite",
+        "Ce sont les quatre signes cardinaux de l'arthrose"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Pincement **diffus** + **déminéralisation** + absence d'**ostéophytes** = **arthrite** ; l'arthrite est une cause d'ostéopénie **localisée**.",
+      "source": {
+        "page": 28
+      }
+    },
+    {
+      "id": "imagerie.cas.polytrauma",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un motard polytraumatisé arrive aux urgences après un accident de la route. Quelles propositions sont justes ?",
+      "options": [
+        "On réalise une TDM en première intention",
+        "C'est l'exception à la règle « radiographie standard en première intention »",
+        "La TDM permet des reconstructions 2D et 3D et un double fenêtrage os / parties molles",
+        "On commence par une IRM du corps entier"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Polytraumatisé** → **TDM en première intention** (traumatismes+++).",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "imagerie.cas.menisque",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Une sportive se tord le genou. La radiographie est normale, mais on suspecte une lésion du ménisque et du ligament croisé antérieur. Quelles propositions sont justes ?",
+      "options": [
+        "La radiographie ne voit pas directement les ménisques ni les ligaments",
+        "L'IRM est indiquée pour les lésions ligamentaires et tendineuses du genou",
+        "En IRM, ménisques et ligaments normaux sont en hyposignal",
+        "La radiographie normale élimine toute lésion méniscale"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Tissus mous non calcifiés invisibles en radio ; **IRM** = ménisques, ligaments (normalement en **hyposignal**).",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "imagerie.cas.epanchement",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un enfant a une hanche douloureuse ; on recherche un épanchement intra-articulaire sans irradier. Quelles propositions sont justes ?",
+      "options": [
+        "L'échographie est particulièrement efficace pour l'épanchement intra-articulaire",
+        "L'échographie est non irradiante et sans contre-indication",
+        "Elle peut guider une ponction",
+        "L'échographie analyse l'intérieur de l'os"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Échographie : **épanchement** (très efficace), **non irradiante**, guide les **ponctions** ; les os : surface corticale seulement.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "imagerie.cas.lacune-maligne",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Chez un adolescent, la radiographie d'un fémur montre une ostéolyse mitée et une réaction périostée en bulbe d'oignon avec éperon de Codman, sans traumatisme. Quelles propositions sont justes ?",
+      "options": [
+        "La réaction périostée est de type malin",
+        "Hors contexte traumatique, il faut éliminer un processus malin",
+        "L'ostéolyse mitée correspond au type II de Lodwick",
+        "Un éperon de Codman est un signe de bénignité"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Bulbe d'oignon** et **Codman** = type **malin** ; ostéolyse **mitée** = Lodwick **II**.",
+      "source": {
+        "page": 26
+      }
+    },
+    {
+      "id": "imagerie.cas.osteoporose",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Une femme âgée a un rachis hypertransparent avec amincissement des corticales et un tassement vertébral. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une ostéopénie (diminution de la densité osseuse)",
+        "Elle n'est visible qu'à partir d'environ 30 % de perte calcique",
+        "L'ostéoporose est une cause non tumorale d'ostéopénie diffuse",
+        "Le tassement vertébral sur rachis ostéoporotique est une anomalie de forme",
+        "Il s'agit d'une ostéocondensation"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Ostéopénie** (≥ 30 % de perte calcique) d'origine **non tumorale** (ostéoporose) ; tassement = anomalie de **forme**.",
+      "source": {
+        "page": 21
+      }
+    }
+  ]
+}

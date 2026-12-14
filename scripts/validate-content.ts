@@ -67,11 +67,28 @@ function checkCard(c: Json, where: string, sections: Set<string>, seen: Set<stri
 }
 
 const index = JSON.parse(readFileSync(join(decksDir, 'index.json'), 'utf8')) as {
-  modules: { id: string; comingSoon?: boolean; decks: { id: string; file: string }[] }[];
+  modules: {
+    id: string;
+    comingSoon?: boolean;
+    parts?: { id: string; title: string }[];
+    decks: { id: string; file: string; part?: string }[];
+  }[];
 };
 const seen = new Set<string>();
 let total = 0;
 for (const mod of index.modules) {
+  // a module split into parts: every course names one of its parts, every part has a course
+  const parts = new Set((mod.parts ?? []).map((p) => p.id));
+  if (mod.parts && parts.size !== mod.parts.length) errors.push(`${mod.id}: duplicate part id`);
+  for (const p of mod.parts ?? [])
+    if (!/^[a-z0-9-]+$/.test(p.id) || !p.title?.trim()) errors.push(`${mod.id}: bad part ${p.id}`);
+  for (const entry of mod.decks) {
+    if (mod.parts ? !entry.part || !parts.has(entry.part) : entry.part)
+      errors.push(`${entry.id}: part ${JSON.stringify(entry.part)} is not a part of ${mod.id}`);
+  }
+  for (const id of parts)
+    if (!mod.decks.some((d) => d.part === id)) errors.push(`${mod.id}: part ${id} has no course`);
+
   for (const entry of mod.decks) {
     const file = join(decksDir, entry.file);
     if (!existsSync(file)) {

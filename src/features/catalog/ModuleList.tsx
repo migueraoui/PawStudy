@@ -6,6 +6,7 @@ import { SearchField } from '../../ui/SearchField';
 import { useAchievements } from '../boss/useBossIdentity';
 import { CourseRow, ModuleCard, type Kind } from './CatalogParts';
 import { buildIndex, searchCatalog } from './catalogSearch';
+import { courseCaption } from './parts';
 import { useRememberedState } from './rememberedState';
 import { sortModules, summarize, useCatalogData } from './useCatalogData';
 import styles from './catalog.module.css';
@@ -97,7 +98,7 @@ export function ModuleList({ kind, cram = false }: { kind: Kind; cram?: boolean 
                   counts={counts?.get(hit.deck.id)}
                   cram={cram}
                   tokens={tokens}
-                  caption={hit.mod.title}
+                  caption={courseCaption(hit.mod, hit.deck)}
                   section={hit.section}
                   achievements={achievements}
                 />

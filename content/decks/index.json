@@ -5,76 +5,116 @@
       "title": "Neurologique",
       "icon": "brain",
       "order": 1,
+      "parts": [
+        {
+          "id": "semiologie",
+          "title": "Sémiologie"
+        },
+        {
+          "id": "radiologie",
+          "title": "Radiologie"
+        },
+        {
+          "id": "physiopathologie",
+          "title": "Physiopathologie"
+        }
+      ],
       "decks": [
         {
           "id": "neuro.examen",
           "title": "Cours 1 · L'examen neurologique",
-          "file": "neurologique/examen-neurologique.json"
+          "file": "neurologique/examen-neurologique.json",
+          "part": "semiologie"
         },
         {
           "id": "neuro.pyramidal",
           "title": "Cours 2 · Le syndrome pyramidal",
-          "file": "neurologique/syndrome-pyramidal.json"
+          "file": "neurologique/syndrome-pyramidal.json",
+          "part": "semiologie"
         },
         {
           "id": "neuro.nerfs-craniens",
           "title": "Cours 3 · Sémiologie des nerfs crâniens",
-          "file": "neurologique/nerfs-craniens.json"
+          "file": "neurologique/nerfs-craniens.json",
+          "part": "semiologie"
         },
         {
           "id": "neuro.meninge",
           "title": "Cours 4 · Syndrome méningé",
-          "file": "neurologique/syndrome-meninge.json"
+          "file": "neurologique/syndrome-meninge.json",
+          "part": "semiologie"
         },
         {
           "id": "neuro.parkinson",
           "title": "Cours 5 · Syndrome parkinsonien",
-          "file": "neurologique/syndrome-parkinsonien.json"
+          "file": "neurologique/syndrome-parkinsonien.json",
+          "part": "semiologie"
         },
         {
           "id": "neuro.vestibulaire",
           "title": "Cours 6 · Syndrome vestibulaire",
-          "file": "neurologique/syndrome-vestibulaire.json"
+          "file": "neurologique/syndrome-vestibulaire.json",
+          "part": "semiologie"
         },
         {
           "id": "neuro.sensibilite",
           "title": "Cours 7 · Troubles de la sensibilité",
-          "file": "neurologique/troubles-sensibilite.json"
+          "file": "neurologique/troubles-sensibilite.json",
+          "part": "semiologie"
         },
         {
           "id": "neuro.cephalee",
           "title": "Cours 8 · Céphalées et migraines",
-          "file": "neurologique/cephalees-migraines.json"
+          "file": "neurologique/cephalees-migraines.json",
+          "part": "semiologie"
         },
         {
           "id": "neuro.locomoteur",
           "title": "Cours 9 · Sémiologie de l'appareil locomoteur",
-          "file": "neurologique/appareil-locomoteur.json"
+          "file": "neurologique/appareil-locomoteur.json",
+          "part": "semiologie"
         },
         {
           "id": "neuro.cerebelleux",
           "title": "Cours 10 · Syndrome cérébelleux",
-          "file": "neurologique/syndrome-cerebelleux.json"
+          "file": "neurologique/syndrome-cerebelleux.json",
+          "part": "semiologie"
         },
         {
           "id": "neuro.examens-comp",
           "title": "Cours 11 · Examens complémentaires en neurologie",
-          "file": "neurologique/examens-complementaires.json"
+          "file": "neurologique/examens-complementaires.json",
+          "part": "semiologie"
         },
         {
           "id": "neuro.rachis",
           "title": "Cours 12 · Sémiologie du rachis",
-          "file": "neurologique/semiologie-rachis.json"
+          "file": "neurologique/semiologie-rachis.json",
+          "part": "semiologie"
         },
         {
           "id": "neuro.conscience",
           "title": "Cours 13 · Troubles de la conscience",
-          "file": "neurologique/troubles-conscience.json"
+          "file": "neurologique/troubles-conscience.json",
+          "part": "semiologie"
         },
         {
           "id": "neuro.cutanee",
           "title": "Cours 14 · Sémiologie cutanée",
-          "file": "neurologique/semiologie-cutanee.json"
+          "file": "neurologique/semiologie-cutanee.json",
+          "part": "semiologie"
+        },
+        {
+          "id": "neuro.imagerie-osteo",
+          "title": "Cours 1 · Imagerie ostéo-articulaire",
+          "file": "neurologique/imagerie-osteo-articulaire.json",
+          "part": "radiologie"
+        },
+        {
+          "id": "neuro.douleur",
+          "title": "Cours 1 · La douleur",
+          "file": "neurologique/la-douleur.json",
+          "part": "physiopathologie"
         }
       ]
     },
