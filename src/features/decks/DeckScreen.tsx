@@ -10,6 +10,7 @@ import { t } from '../../i18n';
 import { Page } from '../../ui/Page';
 import { ProgressRing } from '../../ui/ProgressRing';
 import { BossCard } from '../boss/BossCard';
+import { courseCaption } from '../catalog/parts';
 import { isMastered } from '../gamification/engine';
 import { useDueCounts } from '../home/useDueCounts';
 import styles from './DeckScreen.module.css';
@@ -46,7 +47,7 @@ export default function DeckScreen() {
   return (
     <Page
       title={entry.deck.title}
-      back={{ to: `/decks/m/${entry.module.id}`, label: entry.module.title }}
+      back={{ to: `/decks/m/${entry.module.id}`, label: courseCaption(entry.module, entry.deck) }}
     >
       <div className={styles.actionsTop}>
         <Link className={styles.primary} to={`/review?deck=${deckId}`}>

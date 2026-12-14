@@ -1,11 +1,14 @@
 import type { DeckEntry, DeckFile, ModuleEntry } from '../../content/types';
 import { fold } from '../../lib/search';
+import { partOf } from './parts';
 import { isOpen } from './useCatalogData';
 
 interface CourseDoc {
   mod: ModuleEntry;
   deck: DeckEntry;
   title: string;
+  /** the course's part (« Radiologie »), folded; empty when the module has no parts */
+  part: string;
   modTitle: string;
   sections: { title: string; folded: string }[];
 }
@@ -34,6 +37,7 @@ export function buildIndex(
         mod,
         deck,
         title: fold(deck.title),
+        part: fold(partOf(mod, deck)?.title ?? ''),
         modTitle: fold(mod.title),
         sections: (decks?.get(deck.id)?.sections ?? []).map((s) => ({
           title: s.title,
@@ -45,7 +49,7 @@ export function buildIndex(
 }
 
 /**
- * Every word must appear in the course (title or a section) or its module's
+ * Every word must appear in the course (title, part or a section) or its module's
  * name, and at least one in the course itself: « neuro glasgow » finds
  * « Cours 13 · Troubles de la conscience » through its section « Score de
  * Glasgow ». Title matches come before section matches; catalog order otherwise.
@@ -60,7 +64,7 @@ export function searchCatalog(index: CatalogIndex, tokens: readonly string[]) {
     let section: string | undefined;
     let ok = true;
     for (const t of tokens) {
-      if (c.title.includes(t)) {
+      if (c.title.includes(t) || c.part.includes(t)) {
         inCourse = true;
         continue;
       }

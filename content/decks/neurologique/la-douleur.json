@@ -1,0 +1,786 @@
+{
+  "schemaVersion": 1,
+  "id": "neuro.douleur",
+  "title": "Cours 1 · La douleur",
+  "source": "Cours de physiopathologie – La douleur (Dr Guendouzi)",
+  "sections": [
+    {
+      "id": "def",
+      "title": "Définition"
+    },
+    {
+      "id": "types",
+      "title": "Types de douleur"
+    },
+    {
+      "id": "etapes",
+      "title": "Étapes de la transmission"
+    },
+    {
+      "id": "voies",
+      "title": "Voies de la douleur"
+    },
+    {
+      "id": "controle",
+      "title": "Contrôle et modulation"
+    },
+    {
+      "id": "facteurs",
+      "title": "Facteurs influençant la douleur"
+    },
+    {
+      "id": "cas",
+      "title": "Cas cliniques"
+    }
+  ],
+  "cards": [
+    {
+      "id": "douleur.def.definition",
+      "type": "qcm",
+      "section": "def",
+      "tags": [],
+      "question": "Selon le cours, la douleur est :",
+      "options": [
+        "Une expérience sensorielle et émotionnelle désagréable",
+        "Associée à une lésion tissulaire réelle ou potentielle",
+        "Un signal qui joue un rôle protecteur essentiel",
+        "Une expérience uniquement sensorielle, sans composante émotionnelle",
+        "Toujours liée à une lésion tissulaire réelle"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Expérience **sensorielle et émotionnelle** désagréable, associée à une lésion tissulaire **réelle ou potentielle** ; rôle **protecteur**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "douleur.def.definition-cloze",
+      "type": "cloze",
+      "section": "def",
+      "tags": [],
+      "text": "La douleur est une expérience {{c1::sensorielle}} et {{c2::émotionnelle}} désagréable, associée à une lésion tissulaire {{c3::réelle ou potentielle}}.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "douleur.def.role",
+      "type": "qcm",
+      "section": "def",
+      "tags": [],
+      "question": "Quel rôle la douleur joue-t-elle ?",
+      "options": [
+        "Un rôle protecteur essentiel",
+        "Elle signale au corps un danger",
+        "Aucun rôle : c'est un symptôme inutile",
+        "Elle n'apparaît qu'en l'absence de toute lésion"
+      ],
+      "answers": [0, 1],
+      "explanation": "Elle joue un rôle **protecteur** essentiel en **signalant au corps un danger**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "douleur.def.role-cloze",
+      "type": "cloze",
+      "section": "def",
+      "tags": [],
+      "text": "La douleur joue un rôle {{c1::protecteur}} essentiel en signalant au corps un {{c2::danger}}.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "douleur.def.physio-plan",
+      "type": "qcm",
+      "section": "def",
+      "tags": [],
+      "question": "La physiologie de la douleur étudie :",
+      "options": [
+        "Les types de la douleur",
+        "Les étapes de la transmission de la douleur",
+        "Le contrôle de la douleur",
+        "Le traitement chirurgical de la douleur"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Trois parties : **types**, **étapes de la transmission**, **contrôle** de la douleur.",
+      "source": {
+        "page": 4
+      }
+    },
+    {
+      "id": "douleur.types.trois",
+      "type": "qcm",
+      "section": "types",
+      "tags": [],
+      "question": "Quels sont les types de douleur décrits dans le cours ?",
+      "options": [
+        "Douleur nociceptive",
+        "Douleur neuropathique",
+        "Douleur mixte",
+        "Douleur spinothalamique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Nociceptive**, **neuropathique** et **mixte**. « Spinothalamique » désigne une **voie** de la douleur, pas un type.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "douleur.types.nociceptive",
+      "type": "qcm",
+      "section": "types",
+      "tags": [],
+      "question": "La douleur nociceptive :",
+      "options": [
+        "Résulte de la stimulation des nocicepteurs (récepteurs de la douleur)",
+        "Est provoquée par un dommage tissulaire : brûlure, coupure, inflammation",
+        "Peut être somatique ou viscérale",
+        "Est due à une lésion du système nerveux"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Stimulation des **nocicepteurs** par un **dommage tissulaire** ; **somatique** ou **viscérale**. La lésion du système nerveux, c'est la douleur **neuropathique**.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "douleur.types.somatique-viscerale",
+      "type": "qcm",
+      "section": "types",
+      "tags": [],
+      "question": "Douleur nociceptive somatique ou viscérale — propositions justes :",
+      "options": [
+        "Somatique : peau, muscles, articulations",
+        "Viscérale : organes internes",
+        "Viscérale : peau et muscles",
+        "Somatique : organes internes"
+      ],
+      "answers": [0, 1],
+      "explanation": "**Somatique** = peau, muscles, articulations ; **viscérale** = organes internes.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "douleur.types.nociceptive-cloze",
+      "type": "cloze",
+      "section": "types",
+      "tags": [],
+      "text": "La douleur nociceptive résulte de la stimulation des récepteurs de la douleur, les {{c1::nocicepteurs}}, par un {{c2::dommage tissulaire}} (brûlure, coupure, inflammation).",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "douleur.types.somatique-cloze",
+      "type": "cloze",
+      "section": "types",
+      "tags": [],
+      "text": "La douleur nociceptive peut être {{c1::somatique}} (peau, muscles, articulations) ou {{c2::viscérale}} (organes internes).",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "douleur.types.neuropathique",
+      "type": "qcm",
+      "section": "types",
+      "tags": [],
+      "question": "La douleur neuropathique :",
+      "options": [
+        "Est due à une lésion ou un dysfonctionnement du système nerveux",
+        "A pour exemples la neuropathie diabétique et le zona",
+        "Donne des sensations de brûlure, de picotement ou de décharge électrique",
+        "Résulte de la stimulation des nocicepteurs par une coupure"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Lésion ou **dysfonctionnement du système nerveux** (neuropathie diabétique, **zona**) : **brûlure, picotement, décharge électrique**.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "douleur.types.neuropathique-cloze",
+      "type": "cloze",
+      "section": "types",
+      "tags": [],
+      "text": "La douleur {{c1::neuropathique}} est due à une lésion ou un dysfonctionnement du {{c2::système nerveux}} (ex : neuropathie diabétique, {{c3::zona}}).",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "douleur.types.sensations",
+      "type": "qcm",
+      "section": "types",
+      "tags": [],
+      "question": "Quelles sensations caractérisent la douleur neuropathique ?",
+      "options": ["Brûlure", "Picotement", "Décharge électrique", "Aucune sensation particulière"],
+      "answers": [0, 1, 2],
+      "explanation": "Sensations de **brûlure**, de **picotement** ou de **décharge électrique**.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "douleur.types.mixte",
+      "type": "qcm",
+      "section": "types",
+      "tags": [],
+      "question": "La douleur mixte :",
+      "options": [
+        "Combine des composantes nociceptives et neuropathiques",
+        "A pour exemple la lombalgie chronique",
+        "Est une douleur purement viscérale",
+        "A pour exemple la coupure"
+      ],
+      "answers": [0, 1],
+      "explanation": "Composantes **nociceptives + neuropathiques** ; exemple : **lombalgie chronique**.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "douleur.types.mixte-cloze",
+      "type": "cloze",
+      "section": "types",
+      "tags": [],
+      "text": "La douleur {{c1::mixte}} combine des composantes nociceptives et neuropathiques (ex : {{c2::lombalgie chronique}}).",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "douleur.types.exemples",
+      "type": "qcm",
+      "section": "types",
+      "tags": [],
+      "question": "Associez chaque exemple à son type de douleur — propositions justes :",
+      "options": [
+        "Brûlure, coupure, inflammation → douleur nociceptive",
+        "Neuropathie diabétique, zona → douleur neuropathique",
+        "Lombalgie chronique → douleur mixte",
+        "Zona → douleur nociceptive viscérale"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Nociceptive** : brûlure, coupure, inflammation ; **neuropathique** : neuropathie diabétique, zona ; **mixte** : lombalgie chronique.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "douleur.etapes.ordre",
+      "type": "qcm",
+      "section": "etapes",
+      "tags": [],
+      "question": "Dans quel ordre se déroulent les étapes de la transmission de la douleur ?",
+      "options": [
+        "Transduction → transmission → modulation → perception",
+        "Transmission → transduction → perception → modulation",
+        "Perception → modulation → transmission → transduction",
+        "Modulation → transduction → transmission → perception"
+      ],
+      "answers": [0],
+      "explanation": "**Transduction** (nocicepteurs) → **transmission** (fibres Aδ et C) → **modulation** (filtrage) → **perception** (cortex).",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "douleur.etapes.ordre-cloze",
+      "type": "cloze",
+      "section": "etapes",
+      "tags": [],
+      "text": "Les étapes de la transmission de la douleur : {{c1::transduction}}, {{c2::transmission}}, {{c3::modulation}} puis {{c4::perception}}.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "douleur.etapes.transduction",
+      "type": "qcm",
+      "section": "etapes",
+      "tags": [],
+      "question": "La transduction :",
+      "options": [
+        "Les nocicepteurs détectent un stimulus nocif",
+        "Le stimulus peut être mécanique, thermique ou chimique",
+        "Le stimulus est transformé en signal électrique",
+        "Le signal est interprété par le cortex cérébral"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Les **nocicepteurs** détectent un stimulus nocif (**mécanique, thermique, chimique**) et le transforment en **signal électrique**.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "douleur.etapes.transduction-cloze",
+      "type": "cloze",
+      "section": "etapes",
+      "tags": [],
+      "text": "Lors de la {{c1::transduction}}, les nocicepteurs détectent un stimulus nocif (mécanique, thermique, chimique) et le transforment en {{c2::signal électrique}}.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "douleur.etapes.fibres",
+      "type": "qcm",
+      "section": "etapes",
+      "tags": [],
+      "question": "Lors de la transmission, le signal douloureux :",
+      "options": [
+        "Est transmis par les fibres Aδ pour la douleur rapide et aiguë",
+        "Est transmis par les fibres C pour la douleur lente et diffuse",
+        "Va vers la moelle épinière, puis vers le cerveau",
+        "Est transmis par les fibres C pour la douleur rapide et aiguë"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Aδ** = douleur **rapide et aiguë** ; **C** = douleur **lente et diffuse** ; trajet : moelle épinière → cerveau.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "douleur.etapes.fibres-cloze",
+      "type": "cloze",
+      "section": "etapes",
+      "tags": [],
+      "text": "Les fibres {{c1::Aδ}} transmettent la douleur rapide et aiguë ; les fibres {{c2::C}} transmettent la douleur lente et diffuse.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "douleur.etapes.modulation",
+      "type": "qcm",
+      "section": "etapes",
+      "tags": [],
+      "question": "La modulation :",
+      "options": [
+        "Correspond au filtrage du signal",
+        "La douleur peut y être amplifiée ou atténuée",
+        "Fait intervenir des mécanismes internes (endogènes) comme les endorphines",
+        "Correspond à la détection du stimulus par les nocicepteurs"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Filtrage du signal** : la douleur peut être **amplifiée ou atténuée** par des mécanismes **endogènes** (endorphines).",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "douleur.etapes.modulation-cloze",
+      "type": "cloze",
+      "section": "etapes",
+      "tags": [],
+      "text": "La {{c1::modulation}} (filtrage du signal) : la douleur peut être amplifiée ou atténuée par des mécanismes endogènes comme les {{c2::endorphines}}.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "douleur.etapes.perception",
+      "type": "qcm",
+      "section": "etapes",
+      "tags": [],
+      "question": "La perception :",
+      "options": [
+        "Le signal atteint le cortex cérébral",
+        "Le signal y est interprété en tant que douleur",
+        "Elle inclut l'intensité et la localisation de la douleur",
+        "Elle se fait au niveau des nocicepteurs"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Le signal atteint le **cortex cérébral** et y est interprété comme douleur, avec son **intensité** et sa **localisation**.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "douleur.etapes.perception-cloze",
+      "type": "cloze",
+      "section": "etapes",
+      "tags": [],
+      "text": "Lors de la perception, le signal atteint le {{c1::cortex cérébral}}, où il est interprété en tant que douleur, incluant son {{c2::intensité}} et sa {{c3::localisation}}.",
+      "source": {
+        "page": 7
+      }
+    },
+    {
+      "id": "douleur.voies.spinothalamique",
+      "type": "qcm",
+      "section": "voies",
+      "tags": [],
+      "question": "La voie spinothalamique :",
+      "options": [
+        "Est la voie principale de la douleur",
+        "Monte de la moelle épinière au thalamus, puis au cortex somatosensoriel",
+        "Concerne surtout la douleur aiguë, thermique et tactile grossière",
+        "Concerne surtout la dimension émotionnelle de la douleur chronique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Voie principale** : moelle → **thalamus** → **cortex somatosensoriel** ; douleur **aiguë**++, thermique et tactile grossière.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "douleur.voies.spinothalamique-cloze",
+      "type": "cloze",
+      "section": "voies",
+      "tags": [],
+      "text": "Voie spinothalamique : la moelle épinière monte vers le {{c1::thalamus}}, puis vers le {{c2::cortex somatosensoriel}}.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "douleur.voies.spinoreticulaire",
+      "type": "qcm",
+      "section": "voies",
+      "tags": [],
+      "question": "La voie spinoréticulaire concerne surtout :",
+      "options": [
+        "La douleur chronique",
+        "La dimension émotionnelle de la douleur",
+        "La douleur aiguë, thermique et tactile grossière",
+        "La libération d'endorphines au niveau de la PAG"
+      ],
+      "answers": [0, 1],
+      "explanation": "Voie **spinoréticulaire** : douleur **chronique**++ et **dimension émotionnelle**.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "douleur.voies.spinomesencephalique",
+      "type": "qcm",
+      "section": "voies",
+      "tags": [],
+      "question": "La voie spinomésencéphalique :",
+      "options": [
+        "Intervient dans le contrôle réflexe de la douleur",
+        "Participe à la libération d'endorphines",
+        "Se projette vers le mésencéphale et la PAG",
+        "Est la voie principale de la douleur aiguë"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Contrôle réflexe** + **libération d'endorphines** ; projection vers le **mésencéphale** et la **PAG**.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "douleur.voies.pag-cloze",
+      "type": "cloze",
+      "section": "voies",
+      "tags": [],
+      "text": "La voie {{c1::spinomésencéphalique}} se projette vers le mésencéphale et la {{c2::PAG}}, un centre important dans l'{{c3::inhibition}} de la douleur.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "douleur.voies.associer",
+      "type": "qcm",
+      "section": "voies",
+      "tags": [],
+      "question": "Associez chaque voie à son rôle — propositions justes :",
+      "options": [
+        "Spinothalamique → douleur aiguë",
+        "Spinoréticulaire → douleur chronique et dimension émotionnelle",
+        "Spinomésencéphalique → contrôle réflexe et endorphines",
+        "Spinoréticulaire → voie principale de la douleur"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Spinothalamique** (principale) : aiguë ; **spinoréticulaire** : chronique, émotion ; **spinomésencéphalique** : contrôle réflexe, endorphines.",
+      "source": {
+        "page": 10
+      }
+    },
+    {
+      "id": "douleur.controle.gate",
+      "type": "qcm",
+      "section": "controle",
+      "tags": [],
+      "question": "La théorie du « gate control » (théorie du portillon) :",
+      "options": [
+        "La moelle épinière agit comme un portillon qui peut bloquer ou laisser passer les signaux douloureux",
+        "Certains stimuli non douloureux peuvent inhiber la transmission de la douleur",
+        "Les fibres de gros calibre Aβ (toucher non douloureux) peuvent « fermer » le portillon",
+        "Les fibres Aβ transmettent la douleur lente et diffuse"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "La **moelle épinière** = portillon ; les fibres **Aβ** (toucher non douloureux) le **ferment** et inhibent la douleur des fibres **Aδ et C**.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "douleur.controle.gate-cloze",
+      "type": "cloze",
+      "section": "controle",
+      "tags": [],
+      "text": "Les fibres nerveuses de gros calibre {{c1::Aβ}}, associées au {{c2::toucher non douloureux}}, peuvent « fermer » le portillon et inhiber la douleur transmise par les fibres {{c3::Aδ et C}}.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "douleur.controle.mecanismes",
+      "type": "qcm",
+      "section": "controle",
+      "tags": [],
+      "question": "Mécanismes de modulation de la douleur décrits dans le cours :",
+      "options": [
+        "Le gate control (théorie du portillon)",
+        "Le contrôle descendant",
+        "L'inhibition segmentaire",
+        "La transduction"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Gate control**, **contrôle descendant**, **inhibition segmentaire**. La transduction est une **étape** de la transmission.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "douleur.controle.descendant",
+      "type": "qcm",
+      "section": "controle",
+      "tags": [],
+      "question": "Le contrôle descendant de la douleur :",
+      "options": [
+        "Le cerveau active des voies inhibitrices descendantes",
+        "Ces voies libèrent des substances analgésiques",
+        "Ces substances sont les endorphines, les enképhalines et la sérotonine",
+        "Il s'agit d'une voie ascendante vers le thalamus"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Le cerveau active des voies **inhibitrices descendantes** qui libèrent **endorphines, enképhalines, sérotonine**.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "douleur.controle.descendant-cloze",
+      "type": "cloze",
+      "section": "controle",
+      "tags": [],
+      "text": "Le contrôle descendant libère des substances analgésiques : {{c1::endorphines}}, {{c2::enképhalines}} et {{c3::sérotonine}}.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "douleur.controle.endorphines",
+      "type": "qcm",
+      "section": "controle",
+      "tags": [],
+      "question": "Les endorphines et les enképhalines :",
+      "options": [
+        "Agissent comme des analgésiques naturels",
+        "Participent à la modulation de la douleur",
+        "Sont libérées par les voies inhibitrices descendantes",
+        "Amplifient toujours le signal douloureux"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Analgésiques naturels** (endogènes), libérés notamment par les voies **inhibitrices descendantes**.",
+      "source": {
+        "page": 8
+      }
+    },
+    {
+      "id": "douleur.controle.segmentaire",
+      "type": "qcm",
+      "section": "controle",
+      "tags": [],
+      "question": "L'inhibition segmentaire :",
+      "options": [
+        "Se fait au niveau de la moelle épinière",
+        "Des neurones inhibiteurs y diminuent l'excitation des neurones de transmission",
+        "Se fait au niveau du cortex somatosensoriel",
+        "Augmente l'excitation des neurones de transmission"
+      ],
+      "answers": [0, 1],
+      "explanation": "Dans la **moelle épinière**, des **neurones inhibiteurs** diminuent l'excitation des **neurones de transmission**.",
+      "source": {
+        "page": 12
+      }
+    },
+    {
+      "id": "douleur.controle.segmentaire-cloze",
+      "type": "cloze",
+      "section": "controle",
+      "tags": [],
+      "text": "Inhibition {{c1::segmentaire}} : au niveau de la moelle épinière, les neurones {{c2::inhibiteurs}} diminuent l'excitation des neurones de transmission.",
+      "source": {
+        "page": 12
+      }
+    },
+    {
+      "id": "douleur.facteurs.trois",
+      "type": "qcm",
+      "section": "facteurs",
+      "tags": [],
+      "question": "Les facteurs influençant la modulation de la douleur sont :",
+      "options": [
+        "Psychologiques",
+        "Environnementaux",
+        "Physiologiques",
+        "Aucun : la douleur est perçue de la même façon dans tous les contextes"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Facteurs **psychologiques**, **environnementaux** et **physiologiques**.",
+      "source": {
+        "page": 13
+      }
+    },
+    {
+      "id": "douleur.facteurs.psychologiques",
+      "type": "qcm",
+      "section": "facteurs",
+      "tags": [],
+      "question": "Facteurs psychologiques — propositions justes :",
+      "options": [
+        "L'anxiété, le stress et l'anticipation peuvent augmenter la perception de la douleur",
+        "La relaxation et le soutien émotionnel peuvent la diminuer",
+        "L'anxiété diminue la perception de la douleur",
+        "Le soutien émotionnel augmente la douleur"
+      ],
+      "answers": [0, 1],
+      "explanation": "**Anxiété, stress, anticipation** ↑ ; **relaxation, soutien émotionnel** ↓.",
+      "source": {
+        "page": 13
+      }
+    },
+    {
+      "id": "douleur.facteurs.environnement-cloze",
+      "type": "cloze",
+      "section": "facteurs",
+      "tags": [],
+      "text": "Facteurs environnementaux : le {{c1::contexte social}} et les {{c2::expériences passées}} influencent l'intensité perçue.",
+      "source": {
+        "page": 13
+      }
+    },
+    {
+      "id": "douleur.facteurs.physiologiques-cloze",
+      "type": "cloze",
+      "section": "facteurs",
+      "tags": [],
+      "text": "Facteurs physiologiques : la fatigue, l'inflammation ou l'atteinte nerveuse modifient les {{c1::seuils de douleur}}.",
+      "source": {
+        "page": 13
+      }
+    },
+    {
+      "id": "douleur.facteurs.physiologiques",
+      "type": "qcm",
+      "section": "facteurs",
+      "tags": [],
+      "question": "Quels facteurs physiologiques modifient les seuils de douleur ?",
+      "options": ["La fatigue", "L'inflammation", "L'atteinte nerveuse", "Le contexte social"],
+      "answers": [0, 1, 2],
+      "explanation": "**Fatigue, inflammation, atteinte nerveuse** ; le contexte social est un facteur **environnemental**.",
+      "source": {
+        "page": 13
+      }
+    },
+    {
+      "id": "douleur.cas.diabetique",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un patient diabétique se plaint de sensations de brûlure, de picotements et de décharges électriques dans les pieds. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une douleur neuropathique",
+        "Elle est due à une lésion ou un dysfonctionnement du système nerveux",
+        "La neuropathie diabétique est un exemple de ce type de douleur",
+        "Il s'agit d'une douleur nociceptive viscérale"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Brûlure, picotement, **décharge électrique** + diabète → douleur **neuropathique** (lésion du système nerveux).",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "douleur.cas.brulure",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Une femme se brûle la main sur une plaque chauffante : elle ressent d'abord une douleur vive, puis une douleur plus sourde et diffuse. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une douleur nociceptive somatique",
+        "La brûlure est un stimulus thermique détecté par les nocicepteurs (transduction)",
+        "La douleur rapide et aiguë passe par les fibres Aδ",
+        "La douleur lente et diffuse passe par les fibres C",
+        "Il s'agit d'une douleur neuropathique"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Brûlure de la **peau** = nociceptive **somatique** ; stimulus **thermique** → transduction ; **Aδ** = rapide, **C** = lente et diffuse.",
+      "source": {
+        "page": 6
+      }
+    },
+    {
+      "id": "douleur.cas.frotter",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Après s'être cogné le coude, un étudiant frotte la zone et sa douleur s'atténue. Quelles propositions sont justes ?",
+      "options": [
+        "Le frottement est un stimulus non douloureux (toucher)",
+        "Il met en jeu les fibres de gros calibre Aβ",
+        "Ces fibres « ferment » le portillon médullaire (gate control)",
+        "Le frottement augmente la transmission par les fibres C"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Toucher non douloureux → fibres **Aβ** → **fermeture du portillon** dans la moelle : la douleur des fibres Aδ et C est inhibée.",
+      "source": {
+        "page": 11
+      }
+    },
+    {
+      "id": "douleur.cas.lombalgie",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un patient souffre d'une lombalgie chronique. Quelles propositions sont justes ?",
+      "options": [
+        "C'est un exemple de douleur mixte",
+        "Elle combine des composantes nociceptives et neuropathiques",
+        "La voie spinoréticulaire intervient dans la douleur chronique et sa dimension émotionnelle",
+        "C'est un exemple de douleur purement nociceptive"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Lombalgie chronique = douleur **mixte** ; la douleur **chronique** et sa dimension **émotionnelle** passent par la voie **spinoréticulaire**.",
+      "source": {
+        "page": 5
+      }
+    },
+    {
+      "id": "douleur.cas.anxieuse",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Une patiente très anxieuse redoute un soin et dit avoir beaucoup plus mal que prévu. Quelles propositions sont justes ?",
+      "options": [
+        "L'anxiété et l'anticipation peuvent augmenter la perception de la douleur",
+        "La relaxation et le soutien émotionnel peuvent diminuer sa douleur",
+        "Ses expériences passées peuvent influencer l'intensité perçue",
+        "Les facteurs psychologiques n'ont aucun effet sur la douleur"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Facteurs **psychologiques** (anxiété, anticipation ↑ ; relaxation, soutien ↓) et **environnementaux** (expériences passées).",
+      "source": {
+        "page": 13
+      }
+    }
+  ]
+}

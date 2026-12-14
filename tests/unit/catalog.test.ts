@@ -4,6 +4,7 @@ import conscience from '../../content/decks/neurologique/troubles-conscience.jso
 import { splitCourseTitle } from '../../src/content/courseTitle';
 import type { DeckFile, DeckIndex } from '../../src/content/types';
 import { buildIndex, searchCatalog } from '../../src/features/catalog/catalogSearch';
+import { courseCaption, groupByPart } from '../../src/features/catalog/parts';
 import { shuffledOrder } from '../../src/features/review/qcm';
 import { fold, highlightParts, queryTokens } from '../../src/lib/search';
 
@@ -59,6 +60,46 @@ describe('catalog search', () => {
   it('lists title matches before section matches', () => {
     const r = searchCatalog(index, queryTokens('conscience'));
     expect(r.courses[0]?.section).toBeUndefined();
+  });
+});
+
+describe('module parts', () => {
+  const neuro = catalog.modules.find((m) => m.id === 'neuro')!;
+  const hits = neuro.decks.map((deck) => ({ deck }));
+
+  it('splits Neurologique into Sémiologie, Radiologie and Physiopathologie', () => {
+    const groups = groupByPart(neuro, hits);
+    expect(groups.map((g) => [g.part?.title, g.items.length])).toEqual([
+      ['Sémiologie', 14],
+      ['Radiologie', 1],
+      ['Physiopathologie', 1],
+    ]);
+    // the fourteen published courses keep their ids, order and numbers
+    expect(groups[0]?.items.map((h) => splitCourseTitle(h.deck.title).num)).toEqual(
+      Array.from({ length: 14 }, (_, i) => String(i + 1)),
+    );
+    expect(groups[0]?.items[0]?.deck.id).toBe('neuro.examen');
+    expect(groups[1]?.items[0]?.deck.id).toBe('neuro.imagerie-osteo');
+    expect(groups[2]?.items[0]?.deck.id).toBe('neuro.douleur');
+  });
+
+  it('leaves a module without parts (or a course naming none) as one plain list', () => {
+    const plain = { ...neuro, parts: undefined };
+    expect(groupByPart(plain, hits)).toEqual([{ part: null, items: hits }]);
+    const stray = [...hits, { deck: { id: 'neuro.x', title: 'X', part: 'nope' } }];
+    const groups = groupByPart(neuro, stray);
+    expect(groups[0]).toEqual({ part: null, items: [stray.at(-1)] });
+    expect(groups).toHaveLength(4);
+  });
+
+  it('names the part in search results and finds a course by its part', () => {
+    const douleur = neuro.decks.find((d) => d.id === 'neuro.douleur')!;
+    expect(courseCaption(neuro, douleur)).toBe('Neurologique · Physiopathologie');
+    const index = buildIndex(catalog.modules, null);
+    expect(titles(searchCatalog(index, queryTokens('radiologie')))).toEqual([
+      'neuro.imagerie-osteo',
+    ]);
+    expect(titles(searchCatalog(index, queryTokens('physiopatho')))).toEqual(['neuro.douleur']);
   });
 });
 
