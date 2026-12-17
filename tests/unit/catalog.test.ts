@@ -71,7 +71,7 @@ describe('module parts', () => {
     const groups = groupByPart(neuro, hits);
     expect(groups.map((g) => [g.part?.title, g.items.length])).toEqual([
       ['Sémiologie', 14],
-      ['Radiologie', 1],
+      ['Radiologie', 2],
       ['Physiopathologie', 1],
     ]);
     // the fourteen published courses keep their ids, order and numbers
@@ -79,7 +79,10 @@ describe('module parts', () => {
       Array.from({ length: 14 }, (_, i) => String(i + 1)),
     );
     expect(groups[0]?.items[0]?.deck.id).toBe('neuro.examen');
-    expect(groups[1]?.items[0]?.deck.id).toBe('neuro.imagerie-osteo');
+    expect(groups[1]?.items.map((h) => h.deck.title)).toEqual([
+      'Cours 1 · Imagerie ostéo-articulaire',
+      'Cours 2 · Imagerie du système nerveux',
+    ]);
     expect(groups[2]?.items[0]?.deck.id).toBe('neuro.douleur');
   });
 
@@ -98,6 +101,7 @@ describe('module parts', () => {
     const index = buildIndex(catalog.modules, null);
     expect(titles(searchCatalog(index, queryTokens('radiologie')))).toEqual([
       'neuro.imagerie-osteo',
+      'neuro.imagerie-snc',
     ]);
     expect(titles(searchCatalog(index, queryTokens('physiopatho')))).toEqual(['neuro.douleur']);
   });

@@ -31,16 +31,17 @@ test('Decks: modules first, courses one tap away, search and filters', async ({ 
     'Neurologique · Radiologie',
   );
   await search.fill('');
+  await expect(page.getByRole('link', { name: /Imagerie ostéo-articulaire/ })).toHaveCount(0);
 
-  // the module page: its three parts, sixteen courses, its own search and filters
+  // the module page: its three parts, seventeen courses, its own search and filters
   await page.getByRole('link', { name: /Neurologique/ }).click();
   await expect(page).toHaveURL(/#\/decks\/m\/neuro$/);
   const courses = page.locator('a[href*="#/decks/neuro."]');
-  await expect(courses).toHaveCount(16);
+  await expect(courses).toHaveCount(17);
   const parts = page.getByRole('heading', { level: 2 });
   await expect(parts).toHaveText([
     /^Sémiologie\s*14 cours$/,
-    /^Radiologie\s*1 cours$/,
+    /^Radiologie\s*2 cours$/,
     /^Physiopathologie\s*1 cours$/,
   ]);
   const semio = page.getByRole('region', { name: /Sémiologie/ });
@@ -55,7 +56,7 @@ test('Decks: modules first, courses one tap away, search and filters', async ({ 
   const fresh = page.getByRole('button', { name: /Nouveaux/ });
   await fresh.click();
   await expect(fresh).toHaveAttribute('aria-pressed', 'true');
-  await expect(courses).toHaveCount(16); // nothing studied yet
+  await expect(courses).toHaveCount(17); // nothing studied yet
   await page.getByRole('button', { name: /À revoir/ }).click();
   await expect(page.getByText('Aucun cours dans ce filtre pour le moment.')).toBeVisible();
   await page.getByRole('button', { name: /^Tous/ }).click();

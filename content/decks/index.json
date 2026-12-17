@@ -111,6 +111,12 @@
           "part": "radiologie"
         },
         {
+          "id": "neuro.imagerie-snc",
+          "title": "Cours 2 · Imagerie du système nerveux",
+          "file": "neurologique/imagerie-systeme-nerveux.json",
+          "part": "radiologie"
+        },
+        {
           "id": "neuro.douleur",
           "title": "Cours 1 · La douleur",
           "file": "neurologique/la-douleur.json",
