@@ -1,0 +1,1447 @@
+{
+  "schemaVersion": 1,
+  "id": "neuro.imagerie-snc",
+  "title": "Cours 2 · Imagerie du système nerveux",
+  "source": "Cours de radiologie – Imagerie du système nerveux (Pr Mahammedi, Dr Malek, Dr Negadi, Dr Zenasni, CHU Sidi Bel Abbès)",
+  "sections": [
+    {
+      "id": "malformations",
+      "title": "Malformations congénitales"
+    },
+    {
+      "id": "fractures",
+      "title": "Traumatismes : fractures"
+    },
+    {
+      "id": "hematomes",
+      "title": "Hématomes extra et sous-duraux"
+    },
+    {
+      "id": "lesions",
+      "title": "Lésions cérébrales traumatiques"
+    },
+    {
+      "id": "avc-hemorragique",
+      "title": "AVC hémorragique"
+    },
+    {
+      "id": "avc-ischemique",
+      "title": "AVC ischémique et thrombose veineuse"
+    },
+    {
+      "id": "hic",
+      "title": "Hypertension intracrânienne"
+    },
+    {
+      "id": "tumeurs",
+      "title": "Pathologie tumorale"
+    },
+    {
+      "id": "infections",
+      "title": "Infections et inflammation"
+    },
+    {
+      "id": "cas",
+      "title": "Cas cliniques"
+    }
+  ],
+  "cards": [
+    {
+      "id": "snc.malformations.generalites",
+      "type": "qcm",
+      "section": "malformations",
+      "tags": [],
+      "question": "Les malformations cérébrales congénitales :",
+      "options": [
+        "On en décrit plus de 2000 types",
+        "Elles sont responsables d'1/4 des décès en période néonatale",
+        "Elles représentent 1/3 des pathologies graves prises en charge en période néonatale",
+        "Leurs causes sont multiples : génétiques, infectieuses…",
+        "Leur cause est toujours génétique"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Plus de **2000 types** ; **1/4 des décès** néonataux, **1/3 des pathologies graves** ; causes **multiples**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "snc.malformations.generalites-cloze",
+      "type": "cloze",
+      "section": "malformations",
+      "tags": [],
+      "text": "Les malformations cérébrales sont responsables d'{{c1::1/4}} des décès en période néonatale et d'{{c2::1/3}} des pathologies graves prises en charge durant cette période.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "snc.malformations.chiari1",
+      "type": "qcm",
+      "section": "malformations",
+      "tags": [],
+      "question": "La malformation de Chiari I :",
+      "options": [
+        "Position anormalement basse des amygdales cérébelleuses dans la partie haute du canal rachidien cervical",
+        "En TDM sans contraste : disparition des espaces liquidiens péri-bulbaires",
+        "Examen de choix : IRM, coupes sagittales pondérées T2",
+        "Associe toujours une myéloméningocèle"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Amygdales cérébelleuses **basses** dans le canal cervical ; TDM : espaces **péri-bulbaires** effacés ; **IRM+++ sagittale T2**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "snc.malformations.chiari-types",
+      "type": "qcm",
+      "section": "malformations",
+      "tags": [],
+      "question": "Les trois types de malformation de Chiari :",
+      "options": [
+        "Chiari I : position basse des amygdales cérébelleuses",
+        "Chiari II : Chiari I + méningocèle et myéloméningocèle (rachidienne)",
+        "Chiari III : Chiari I + méningo-encéphalocèle",
+        "Chiari III : Chiari I + agénésie du corps calleux"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**II** = I + méningocèle/**myéloméningocèle** ; **III** = I + **méningo-encéphalocèle**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "snc.malformations.chiari-cloze",
+      "type": "cloze",
+      "section": "malformations",
+      "tags": [],
+      "text": "Chiari II = Chiari I + {{c1::méningocèle et myéloméningocèle}} ; Chiari III = Chiari I + {{c2::méningo-encéphalocèle}}.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "snc.malformations.dandy-walker",
+      "type": "qcm",
+      "section": "malformations",
+      "tags": [],
+      "question": "La malformation de Dandy-Walker :",
+      "options": [
+        "Siège dans la fosse cérébrale postérieure",
+        "Est une malformation kystique",
+        "S'accompagne d'une hydrocéphalie",
+        "Est une anomalie de la ligne médiane"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Fosse **postérieure**, malformation **kystique** avec **hydrocéphalie**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "snc.malformations.categories",
+      "type": "qcm",
+      "section": "malformations",
+      "tags": [],
+      "question": "Associez chaque malformation à sa catégorie — propositions justes :",
+      "options": [
+        "Agénésie du corps calleux → ligne médiane",
+        "Holoprosencéphalie → anomalie de diverticulation",
+        "Lissencéphalie → anomalie du développement cortical",
+        "Dandy-Walker → anomalie de diverticulation"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Ligne médiane : **corps calleux** ; diverticulation : **holoprosencéphalie** ; développement cortical : lissencéphalie… Dandy-Walker : **fosse postérieure**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "snc.malformations.categories-cloze",
+      "type": "cloze",
+      "section": "malformations",
+      "tags": [],
+      "text": "Anomalie de la ligne médiane : {{c1::agénésie du corps calleux}} ; anomalie de diverticulation : {{c2::holoprosencéphalie}}.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "snc.malformations.cortical",
+      "type": "qcm",
+      "section": "malformations",
+      "tags": [],
+      "question": "Anomalies du développement cortical :",
+      "options": [
+        "Microcéphalie",
+        "Mégalencéphalie",
+        "Microgyrie et pachygyrie",
+        "Lissencéphalie",
+        "Holoprosencéphalie"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Microcéphalie, mégalencéphalie, microgyrie, pachygyrie, **lissencéphalie**. L'holoprosencéphalie est une anomalie de **diverticulation**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "snc.malformations.mav",
+      "type": "qcm",
+      "section": "malformations",
+      "tags": [],
+      "question": "La malformation artério-veineuse :",
+      "options": [
+        "Comporte un shunt artério-veineux",
+        "Après contraste (TDM, T1 gadolinium) : prise de contraste vasculaire anormale",
+        "N'est visible qu'en radiographie standard"
+      ],
+      "answers": [0, 1],
+      "explanation": "**Shunt artério-veineux** ; prise de contraste **vasculaire anormale** après injection.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "snc.fractures.examen",
+      "type": "qcm",
+      "section": "fractures",
+      "tags": [],
+      "question": "Pour les effets primaires d'un traumatisme sur le crâne et le SNC, l'examen de choix est :",
+      "options": ["La TDM", "L'échographie", "L'IRM de perfusion", "L'arthrographie"],
+      "answers": [0],
+      "explanation": "Effets primaires du traumatisme : **TDM+++**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "snc.fractures.signes",
+      "type": "qcm",
+      "section": "fractures",
+      "tags": [],
+      "question": "Devant une fracture du crâne (Rx et TDM), on recherche :",
+      "options": [
+        "Des signes directs : traits de fracture",
+        "Une pneumocéphalie : bulle gazeuse radiotransparente intracrânienne",
+        "Un hémosinus traumatique : comblement des sinus par un épanchement sanguin",
+        "Un signe du delta"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Directs : **traits de fracture** ; indirects : **pneumocéphalie**, **hémosinus**. Le signe du delta : thrombose veineuse.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "snc.fractures.indirects-cloze",
+      "type": "cloze",
+      "section": "fractures",
+      "tags": [],
+      "text": "Signes indirects de fracture du crâne : la {{c1::pneumocéphalie}} (bulle gazeuse intracrânienne) et l'{{c2::hémosinus}} traumatique (comblement des sinus).",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "snc.fractures.voute",
+      "type": "qcm",
+      "section": "fractures",
+      "tags": [],
+      "question": "Fractures de la voûte — propositions justes :",
+      "options": [
+        "Fissure simple : trait radiotransparent sans écartement des bords osseux",
+        "Fracture vraie : trait avec écartement des bords osseux, sans enfoncement",
+        "Fracture comminutive : plusieurs fragments, avec enfoncement et chevauchement",
+        "Fissure simple : enfoncement d'un fragment"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Fissure : **sans écartement** ; fracture vraie : **écartement sans enfoncement** ; comminutive : **enfoncement** = embarrure.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "snc.fractures.embarrure-cloze",
+      "type": "cloze",
+      "section": "fractures",
+      "tags": [],
+      "text": "Une fracture comminutive avec enfoncement d'un fragment et chevauchement s'appelle une {{c1::embarrure}}.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "snc.fractures.embarrure",
+      "type": "qcm",
+      "section": "fractures",
+      "tags": [],
+      "question": "Devant une embarrure :",
+      "options": [
+        "Des lésions cérébro-méningées peuvent être associées",
+        "On réalise une TDM en urgence",
+        "On recherche un hématome ou une contusion hémorragique",
+        "La radiographie seule suffit toujours"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Risque de lésions **cérébro-méningées** (hématome, contusion hémorragique) → **TDM en urgence**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "snc.fractures.base",
+      "type": "qcm",
+      "section": "fractures",
+      "tags": [],
+      "question": "Les fractures de la base du crâne :",
+      "options": [
+        "Sont graves et surviennent dans les traumatismes violents",
+        "Sont dues à des fractures de la voûte irradiées à la base",
+        "Sont généralement ouvertes, d'où un risque de surinfection",
+        "S'associent à des fractures des orbites, des sinus et surtout des rochers",
+        "S'explorent au mieux en échographie"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Fractures **graves**, irradiées de la voûte, **ouvertes** (surinfection), avec orbites, sinus, **rochers** → intérêt majeur de la **TDM**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "snc.fractures.penetrant",
+      "type": "qcm",
+      "section": "fractures",
+      "tags": [],
+      "question": "Traumatisme pénétrant (balistique, plaie craniocérébrale) :",
+      "options": [
+        "Le diagnostic repose sur la visualisation de corps étrangers intracrâniens en Rx et en TDM",
+        "On étudie l'orifice d'entrée et le trajet du projectile",
+        "On recherche toutes les lésions : hémorragies, hématomes, lacérations, attritions cérébrales",
+        "On recherche un orifice de sortie",
+        "Le corps étranger n'est jamais visible en radiographie"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Corps étrangers **visibles en Rx et TDM** ; orifice d'**entrée**, **trajet**, lésions, orifice de **sortie**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "snc.hematomes.hed",
+      "type": "qcm",
+      "section": "hematomes",
+      "tags": [],
+      "question": "L'hématome extra-dural (HED) :",
+      "options": [
+        "Est une urgence neurochirurgicale (indication opératoire)",
+        "La radiographie est normale ou montre un trait de fracture",
+        "En TDM sans contraste : collection hyperdense en lentille biconvexe",
+        "Il refoule les structures médianes et les ventricules (effet de masse)",
+        "En TDM : collection en croissant"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Urgence neurochirurgicale** ; TDM : **hyperdense en lentille biconvexe** avec **effet de masse**. Le croissant, c'est l'**HSD**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "snc.hematomes.hed-cloze",
+      "type": "cloze",
+      "section": "hematomes",
+      "tags": [],
+      "text": "En TDM sans contraste, l'hématome extra-dural est une collection {{c1::hyperdense}} en forme de {{c2::lentille biconvexe}}.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "snc.hematomes.hsd-forme",
+      "type": "qcm",
+      "section": "hematomes",
+      "tags": [],
+      "question": "L'hématome sous-dural donne une collection :",
+      "options": [
+        "En forme de croissant (à bords parallèles, ou en D)",
+        "Péri-cérébrale ou inter-hémisphérique",
+        "En lentille biconvexe"
+      ],
+      "answers": [0, 1],
+      "explanation": "HSD : **croissant**, péri-cérébral ou **inter-hémisphérique**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "snc.hematomes.hsd-stades",
+      "type": "qcm",
+      "section": "hematomes",
+      "tags": [],
+      "question": "Hématome sous-dural selon son âge (TDM sans contraste) :",
+      "options": [
+        "Aigu (< 3 jours) : hyperdense homogène",
+        "Subaigu (de J3 à 3 semaines) : mixte, zones hyperdenses et hypodenses",
+        "Chronique (> 3 semaines) : hypodense",
+        "Chronique : hyperdense homogène"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Aigu** hyperdense → **subaigu** mixte → **chronique** hypodense.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "snc.hematomes.hsd-cloze",
+      "type": "cloze",
+      "section": "hematomes",
+      "tags": [],
+      "text": "HSD aigu (< {{c1::3 jours}}) : hyperdense homogène ; subaigu (J3 à {{c2::3 semaines}}) : mixte ; chronique (> 3 semaines) : {{c3::hypodense}}.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "snc.hematomes.hsd-mixte",
+      "type": "qcm",
+      "section": "hematomes",
+      "tags": [],
+      "question": "L'HSD mixte :",
+      "options": [
+        "Associe des signes de chronicité (hypodensité)",
+        "Et des signes de re-saignement récent (hyperdensité)",
+        "Est toujours homogène"
+      ],
+      "answers": [0, 1],
+      "explanation": "HSD **chronique + aigu** : hypodensité + **re-saignement** hyperdense.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "snc.hematomes.hed-hsd",
+      "type": "qcm",
+      "section": "hematomes",
+      "tags": [],
+      "question": "HED ou HSD — propositions justes :",
+      "options": [
+        "HED : lentille biconvexe",
+        "HSD : croissant",
+        "HED : urgence neurochirurgicale",
+        "HSD : toujours en lentille biconvexe"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**HED = lentille biconvexe** (urgence) ; **HSD = croissant**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "snc.lesions.hemorragie-meningee",
+      "type": "qcm",
+      "section": "lesions",
+      "tags": [],
+      "question": "L'hémorragie méningée :",
+      "options": [
+        "Est une hémorragie des espaces sous-arachnoïdiens, entre la pie-mère et l'arachnoïde",
+        "En TDM sans contraste : hyperdensité des sillons corticaux et des citernes",
+        "En IRM FLAIR : hypersignal des sillons corticaux et des citernes",
+        "L'IRM FLAIR détecte mieux les petites hémorragies que la TDM sans contraste",
+        "Elle siège entre la dure-mère et l'os"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Espaces **sous-arachnoïdiens** ; TDM : **hyperdensité** des sillons et citernes ; **FLAIR > TDM** pour les petites hémorragies.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "snc.lesions.hemorragie-meningee-cloze",
+      "type": "cloze",
+      "section": "lesions",
+      "tags": [],
+      "text": "L'hémorragie méningée siège dans les espaces {{c1::sous-arachnoïdiens}}, entre la {{c2::pie-mère}} et l'arachnoïde.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "snc.lesions.contusion",
+      "type": "qcm",
+      "section": "lesions",
+      "tags": [],
+      "question": "La contusion cérébrale :",
+      "options": [
+        "Intéresse la surface du cerveau : le cortex (matière grise)",
+        "Peut être hémorragique ou œdémateuse",
+        "Évolue ensuite vers une atrophie cérébrale localisée",
+        "Touche surtout le corps calleux en profondeur"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Lésion de **surface** (cortex), **hémorragique ou œdémateuse**, évoluant vers l'**atrophie localisée**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "snc.lesions.contusion-tdm",
+      "type": "qcm",
+      "section": "lesions",
+      "tags": [],
+      "question": "La contusion cérébrale en TDM :",
+      "options": [
+        "Précocement, la TDM est parfois normale",
+        "Forme œdémateuse : hypodensité cortico-sous-corticale",
+        "Forme hémorragique : hyperdensité entourée d'œdème, ou hémorragies pétéchiales sous-corticales",
+        "Stade chronique : atrophie localisée",
+        "Forme œdémateuse : hyperdensité corticale"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "TDM précoce parfois **normale** ; œdème = **hypodensité** ; hémorragie = **hyperdensité** ; chronique = **atrophie**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "snc.lesions.t2-etoile",
+      "type": "qcm",
+      "section": "lesions",
+      "tags": [],
+      "question": "La séquence T2* écho de gradient :",
+      "options": [
+        "Est très sensible pour détecter les micro-hémorragies",
+        "Les montre en hyposignal",
+        "Au stade séquellaire, montre un hyposignal lié aux dépôts de ferritine et d'hémosidérine",
+        "Montre les micro-hémorragies en hypersignal"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "T2* : micro-hémorragies en **hyposignal** (ferritine, **hémosidérine**).",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "snc.lesions.t2-etoile-cloze",
+      "type": "cloze",
+      "section": "lesions",
+      "tags": [],
+      "text": "En T2* écho de gradient, les micro-hémorragies apparaissent en {{c1::hyposignal}} ; au stade séquellaire, par dépôts de ferritine et d'{{c2::hémosidérine}}.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "snc.lesions.cisaillement",
+      "type": "qcm",
+      "section": "lesions",
+      "tags": [],
+      "question": "Le cisaillement axonal :",
+      "options": [
+        "Est un traumatisme des jonctions axonales",
+        "80 % des lésions échappent à l'imagerie",
+        "Il se traduit par des micro-hémorragies, visibles surtout en IRM",
+        "Il siège à l'interface substance blanche–substance grise, au corps calleux, aux noyaux gris et au tronc cérébral",
+        "Il est toujours visible en TDM"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Jonctions **axonales** ; **80 %** échappent à l'imagerie ; micro-hémorragies surtout en **IRM**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "snc.lesions.cisaillement-cloze",
+      "type": "cloze",
+      "section": "lesions",
+      "tags": [],
+      "text": "Dans le cisaillement axonal, {{c1::80}} % des lésions échappent à l'imagerie ; les micro-hémorragies se voient surtout en {{c2::IRM}}.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "snc.lesions.sous-corticales",
+      "type": "qcm",
+      "section": "lesions",
+      "tags": [],
+      "question": "Lésions sous-corticales traumatiques :",
+      "options": [
+        "Hémorragies du tronc cérébral",
+        "Hémorragies du thalamus",
+        "Hémorragie ventriculaire et du plexus choroïde intraventriculaire",
+        "Fissure simple de la voûte"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Tronc cérébral**, **thalamus**, hémorragie **ventriculaire** et du **plexus choroïde**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "snc.lesions.secondaires",
+      "type": "qcm",
+      "section": "lesions",
+      "tags": [],
+      "question": "Effets secondaires des traumatismes crâniens :",
+      "options": ["L'engagement", "L'œdème cérébral", "L'ischémie", "La pneumocéphalie"],
+      "answers": [0, 1, 2],
+      "explanation": "**Engagement**, **œdème**, **ischémie**. La pneumocéphalie est un signe indirect de **fracture**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "snc.lesions.engagement",
+      "type": "qcm",
+      "section": "lesions",
+      "tags": [],
+      "question": "L'engagement :",
+      "options": [
+        "Est une hernie cérébrale d'un compartiment à un autre",
+        "Se fait à travers les orifices de la dure-mère (par exemple sous la faux)",
+        "Ou à travers des orifices de la voûte du crâne (trou occipital, volet opératoire)",
+        "Est un gonflement cérébral diffus"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Hernie** cérébrale à travers la **dure-mère** (sous la faux…) ou la **voûte** (trou occipital, volet).",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "snc.lesions.oedeme",
+      "type": "qcm",
+      "section": "lesions",
+      "tags": [],
+      "question": "L'œdème cérébral post-traumatique :",
+      "options": [
+        "Gonflement cérébral diffus",
+        "Collapsus ventriculaire",
+        "Rétrécissement des espaces liquidiens des citernes et des sillons corticaux",
+        "Dilatation des ventricules"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Gonflement **diffus**, **collapsus ventriculaire**, citernes et sillons **rétrécis**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "snc.avc-hemorragique.proportions",
+      "type": "qcm",
+      "section": "avc-hemorragique",
+      "tags": [],
+      "question": "Répartition des accidents vasculaires cérébraux :",
+      "options": [
+        "AVC hémorragique : 20 %",
+        "AVC ischémique : 80 %",
+        "Hémorragie méningée : 5 % des AVC",
+        "AVC hémorragique : 80 %"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Ischémique 80 %**, **hémorragique 20 %**, dont **hémorragie méningée 5 %**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "snc.avc-hemorragique.proportions-cloze",
+      "type": "cloze",
+      "section": "avc-hemorragique",
+      "tags": [],
+      "text": "L'AVC ischémique représente {{c1::80}} % des AVC, l'AVC hémorragique {{c2::20}} % et l'hémorragie méningée {{c3::5}} %.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "snc.avc-hemorragique.meningee",
+      "type": "qcm",
+      "section": "avc-hemorragique",
+      "tags": [],
+      "question": "Hémorragie méningée (AVC) :",
+      "options": [
+        "TDM : aspect spontanément hyperdense des espaces sous-arachnoïdiens",
+        "Visible dans la scissure inter-hémisphérique, les sillons corticaux et les citernes de la base",
+        "IRM T2* : hyposignal des dépôts d'hémosidérine dans les méninges",
+        "TDM : hypodensité des citernes de la base"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "TDM+++ : **hyperdensité spontanée** des espaces sous-arachnoïdiens ; T2* : **hyposignal** (hémosidérine).",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "snc.avc-hemorragique.cerebrale",
+      "type": "qcm",
+      "section": "avc-hemorragique",
+      "tags": [],
+      "question": "Hémorragie cérébrale en TDM :",
+      "options": [
+        "Collection hyperdense intraparenchymateuse (+50 à +70 UH)",
+        "Entourée d'un œdème hypodense périphérique",
+        "Parfois associée à une hémorragie intraventriculaire, de pronostic sombre",
+        "L'hyperdensité diminue progressivement, d'environ 1,5 UH par jour",
+        "Collection hypodense de 0 à +10 UH"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**+50 à +70 UH**, œdème hypodense autour ; hémorragie **intraventriculaire** = pronostic sombre ; ↓ **1,5 UH/jour**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "snc.avc-hemorragique.cerebrale-cloze",
+      "type": "cloze",
+      "section": "avc-hemorragique",
+      "tags": [],
+      "text": "Un hématome intracérébral mesure {{c1::+50 à +70}} UH en TDM ; son hyperdensité diminue d'environ {{c2::1,5}} UH par jour.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "snc.avc-hemorragique.irm",
+      "type": "qcm",
+      "section": "avc-hemorragique",
+      "tags": [],
+      "question": "Hémorragie cérébrale aiguë en IRM :",
+      "options": [
+        "T1 : isosignal",
+        "T2 : hypo- ou hypersignal",
+        "T2* écho de gradient : hyposignal",
+        "T2* écho de gradient : hypersignal"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Aigu : **T1 isosignal**, T2 hypo ou hyper, **T2* hyposignal**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "snc.avc-ischemique.territoires",
+      "type": "qcm",
+      "section": "avc-ischemique",
+      "tags": [],
+      "question": "Territoires artériels de l'AVC ischémique :",
+      "options": [
+        "Cérébrales antérieure, moyenne et postérieure",
+        "Cérébelleuses antéro-inférieure, postéro-inférieure et supérieure",
+        "Territoires jonctionnels antérieurs et postérieurs",
+        "Sinus longitudinal supérieur"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Territoires **cérébraux**, **cérébelleux** et **jonctionnels**. Le sinus longitudinal est **veineux**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "snc.avc-ischemique.forme",
+      "type": "qcm",
+      "section": "avc-ischemique",
+      "tags": [],
+      "question": "En TDM sans contraste, l'infarctus artériel :",
+      "options": [
+        "Respecte un territoire artériel",
+        "Est généralement triangulaire à base périphérique",
+        "Peut montrer une hyperdensité artérielle due à un thrombus frais",
+        "Ne respecte aucun territoire vasculaire"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Hypodensité **systématisée**, **triangulaire à base périphérique** ; **artère hyperdense** = thrombus frais.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "snc.avc-ischemique.precoces",
+      "type": "qcm",
+      "section": "avc-ischemique",
+      "tags": [],
+      "question": "Signes précoces (premières 3 heures) en TDM sans contraste :",
+      "options": [
+        "Dédifférenciation substance blanche–substance grise",
+        "Effacement des noyaux gris centraux",
+        "Effacement du ruban insulaire du côté atteint",
+        "Cavité porencéphalique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Avant 3 h : **dédifférenciation** blanc/gris, **noyaux gris** et **ruban insulaire** effacés.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "snc.avc-ischemique.evolution",
+      "type": "qcm",
+      "section": "avc-ischemique",
+      "tags": [],
+      "question": "Évolution de l'infarctus en TDM — propositions justes :",
+      "options": [
+        "Œdème cortical avec effacement des sillons : 12 h à 24 h",
+        "Isodensité progressive à partir de la 2e–3e semaine (fogging effect)",
+        "L'œdème et l'effet de masse augmentent, puis régressent à partir du 7e–10e jour",
+        "Stade chronique : atrophie ou cavité porencéphalique hypodense (densité du LCR)",
+        "Fogging effect dès la 3e heure"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "12–24 h : œdème ; **J7–10** : régression ; **2e–3e semaine** : fogging ; chronique : **cavité porencéphalique**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "snc.avc-ischemique.fogging-cloze",
+      "type": "cloze",
+      "section": "avc-ischemique",
+      "tags": [],
+      "text": "L'isodensité transitoire de l'infarctus à partir de la 2e–3e semaine s'appelle le {{c1::fogging effect}}.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "snc.avc-ischemique.transformation",
+      "type": "qcm",
+      "section": "avc-ischemique",
+      "tags": [],
+      "question": "La transformation hémorragique d'un infarctus :",
+      "options": [
+        "Se traduit par une hyperdensité",
+        "Survient dans 15 à 45 % des cas",
+        "Survient entre 24 h et 48 h",
+        "Survient dans 80 % des cas"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Hyperdensité**, **15 à 45 %** des cas, à **24–48 h**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "snc.avc-ischemique.transformation-cloze",
+      "type": "cloze",
+      "section": "avc-ischemique",
+      "tags": [],
+      "text": "La transformation hémorragique d'un infarctus survient dans {{c1::15 à 45}} % des cas, entre {{c2::24 h et 48 h}}.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "snc.avc-ischemique.irm",
+      "type": "qcm",
+      "section": "avc-ischemique",
+      "tags": [],
+      "question": "IRM de l'AVC ischémique :",
+      "options": [
+        "T1 : hyposignal ; T2 : hypersignal",
+        "T2* écho de gradient : sensible pour l'hémorragie et le thrombus",
+        "Diffusion : hypersignal spécifique de l'œdème cytotoxique",
+        "Diffusion : hyposignal de l'œdème cytotoxique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "T1 **hypo**, T2 **hyper** ; **diffusion : hypersignal** de l'œdème **cytotoxique**.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "snc.avc-ischemique.diffusion",
+      "type": "qcm",
+      "section": "avc-ischemique",
+      "tags": [],
+      "question": "L'IRM de diffusion dans l'ischémie cérébrale :",
+      "options": [
+        "Est incontournable pour le diagnostic précoce",
+        "Couplée à la perfusion, elle permet un diagnostic précis",
+        "Elle oriente la prise en charge en urgence (éventuelle thrombolyse)",
+        "Elle montre la zone nécrosée",
+        "Elle montre la zone en hypoperfusion en voie de nécrose"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Diffusion** = zone **nécrosée** ; **perfusion** = zone **hypoperfusée en voie de nécrose** ; oriente la **thrombolyse**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "snc.avc-ischemique.diffusion-cloze",
+      "type": "cloze",
+      "section": "avc-ischemique",
+      "tags": [],
+      "text": "L'IRM de {{c1::diffusion}} montre la zone nécrosée ; l'IRM de {{c2::perfusion}} montre la zone en hypoperfusion en voie de nécrose.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "snc.avc-ischemique.chronique",
+      "type": "qcm",
+      "section": "avc-ischemique",
+      "tags": [],
+      "question": "Ischémie chronique en IRM :",
+      "options": [
+        "T1 et T2 : isosignal au LCR",
+        "Cavité séquellaire avec perte de volume",
+        "Gliose en périphérie",
+        "Hypersignal franc en diffusion"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Cavité **séquellaire** en isosignal au **LCR**, perte de volume, **gliose** périphérique.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "snc.avc-ischemique.lacunaire",
+      "type": "qcm",
+      "section": "avc-ischemique",
+      "tags": [],
+      "question": "L'AVC ischémique lacunaire :",
+      "options": [
+        "Lacunes ischémiques infracentimétriques",
+        "Profondes, dans les noyaux gris centraux",
+        "Anciennes : visibles en TDM sans contraste",
+        "Récentes : visibles en IRM de diffusion",
+        "Lacunes corticales de plusieurs centimètres"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Lacunes **infracentimétriques profondes** (noyaux gris) ; anciennes en **TDM**, récentes en **diffusion**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "snc.avc-ischemique.thrombose-veineuse",
+      "type": "qcm",
+      "section": "avc-ischemique",
+      "tags": [],
+      "question": "La thrombose veineuse cérébrale :",
+      "options": [
+        "La TDM sans contraste est parfois normale",
+        "Lésions hémorragiques et ischémiques bilatérales, ne respectant pas un territoire artériel",
+        "TDM avec contraste : signe du delta sur le sinus longitudinal supérieur",
+        "L'angio-IRM (ARM) est très sensible",
+        "Infarctus triangulaire limité à un territoire artériel"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Lésions **bilatérales non systématisées** ; **signe du delta** (sinus longitudinal supérieur) ; **ARM+++**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "snc.avc-ischemique.delta-cloze",
+      "type": "cloze",
+      "section": "avc-ischemique",
+      "tags": [],
+      "text": "Dans la thrombose veineuse cérébrale, la TDM avec contraste montre le signe du {{c1::delta}} sur le {{c2::sinus longitudinal supérieur}}.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "snc.hic.peic",
+      "type": "qcm",
+      "section": "hic",
+      "tags": [],
+      "question": "Les processus expansifs intracrâniens (PEIC) :",
+      "options": [
+        "Toute formation anormale à l'intérieur de la boîte crânienne",
+        "Les tumeurs et les abcès",
+        "Le kyste hydatique cérébral",
+        "Les hématomes : HED, HSD",
+        "La lissencéphalie"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "PEIC : **tumeurs**, **abcès**, **kyste hydatique**, **hématomes** (HED, HSD).",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "snc.hic.hydrocephalie",
+      "type": "qcm",
+      "section": "hic",
+      "tags": [],
+      "question": "L'hydrocéphalie :",
+      "options": [
+        "Est un tableau particulier d'HIC, fréquent surtout chez l'enfant",
+        "Correspond à une dilatation du système ventriculaire (VL, V3, V4)",
+        "Est due à un excès de LCR ou à un blocage de son écoulement",
+        "Correspond à un collapsus des ventricules"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "HIC fréquente chez l'**enfant** : **dilatation ventriculaire** par excès ou **blocage** du LCR.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "snc.hic.rx-enfant",
+      "type": "qcm",
+      "section": "hic",
+      "tags": [],
+      "question": "Hydrocéphalie de l'enfant en radiographie :",
+      "options": [
+        "Augmentation du volume du crâne : disproportion crânio-faciale",
+        "Amincissement des os de la voûte",
+        "Persistance des fontanelles",
+        "Selle turcique érodée et agrandie au premier plan"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Enfant : **disproportion crânio-faciale**, voûte **amincie**, **fontanelles** persistantes. La selle turcique érodée, c'est surtout l'**adulte**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "snc.hic.rx-adulte",
+      "type": "qcm",
+      "section": "hic",
+      "tags": [],
+      "question": "Hydrocéphalie de l'adulte en radiographie :",
+      "options": [
+        "Selle turcique érodée et agrandie, surtout",
+        "Empreintes digitiformes plus ou moins marquées et nombreuses",
+        "Persistance des fontanelles",
+        "Disproportion crânio-faciale"
+      ],
+      "answers": [0, 1],
+      "explanation": "Adulte : **selle turcique érodée et agrandie**, **empreintes digitiformes**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "snc.hic.enfant-cloze",
+      "type": "cloze",
+      "section": "hic",
+      "tags": [],
+      "text": "Chez l'enfant, l'hydrocéphalie donne une {{c1::disproportion crânio-faciale}}, un amincissement des os de la voûte et une persistance des {{c2::fontanelles}}.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "snc.hic.tdm-irm",
+      "type": "qcm",
+      "section": "hic",
+      "tags": [],
+      "question": "TDM et IRM dans l'hydrocéphalie :",
+      "options": [
+        "Diagnostic positif : dilatation des ventricules et atrophie du parenchyme cérébral",
+        "Diagnostic étiologique et siège éventuel de l'obstacle",
+        "Suivi post-opératoire : contrôle de l'hydrocéphalie et de la dérivation",
+        "Elles n'ont aucun intérêt"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Diagnostic **positif**, **étiologique** (siège de l'obstacle) et **suivi** de la dérivation.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "snc.tumeurs.intra-axiales",
+      "type": "qcm",
+      "section": "tumeurs",
+      "tags": [],
+      "question": "Tumeurs intra-axiales de l'adulte :",
+      "options": [
+        "Métastases : très fréquentes, en supra- et en infratentoriel",
+        "Gliomes : en supratentoriel",
+        "Hémangioblastomes : en infratentoriel",
+        "Méningiomes : tumeurs intra-axiales"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Métastases** (partout), **gliomes** (supra), **hémangioblastomes** (infra). Le méningiome est **extra-axial**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "snc.tumeurs.siege-cloze",
+      "type": "cloze",
+      "section": "tumeurs",
+      "tags": [],
+      "text": "Chez l'adulte, les gliomes sont surtout {{c1::supratentoriels}} et les hémangioblastomes {{c2::infratentoriels}}.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "snc.tumeurs.tdm-spc",
+      "type": "qcm",
+      "section": "tumeurs",
+      "tags": [],
+      "question": "TDM sans contraste d'une tumeur intra-axiale :",
+      "options": [
+        "Elle visualise la formation et étudie sa densité",
+        "Elle recherche des calcifications",
+        "Elle recherche un œdème péri-tumoral hypodense",
+        "Elle recherche un effet de masse sur les ventricules et les structures médianes",
+        "Elle montre la prise de contraste"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Sans contraste : **densité**, **calcifications**, **œdème** hypodense, **effet de masse**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "snc.tumeurs.prise-contraste",
+      "type": "qcm",
+      "section": "tumeurs",
+      "tags": [],
+      "question": "Prennent le contraste en TDM :",
+      "options": [
+        "Les métastases",
+        "Les gliomes de haut grade",
+        "Le lymphome",
+        "Les tumeurs très vascularisées",
+        "Aucune tumeur cérébrale"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "**Métastases**, **gliomes de haut grade**, **lymphome**, tumeurs **très vascularisées**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "snc.tumeurs.irm",
+      "type": "qcm",
+      "section": "tumeurs",
+      "tags": [],
+      "question": "L'IRM dans la pathologie tumorale :",
+      "options": [
+        "Est très sensible, supérieure à la TDM",
+        "Pour la détection des lésions",
+        "Pour le bilan d'extension",
+        "Est inférieure à la TDM pour la détection"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "IRM **> TDM** pour la **détection** et le **bilan d'extension**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "snc.tumeurs.extra-axiales",
+      "type": "qcm",
+      "section": "tumeurs",
+      "tags": [],
+      "question": "Tumeurs extra-axiales :",
+      "options": [
+        "Elles se développent aux dépens des méninges et des nerfs périphériques",
+        "Elles prennent le contraste",
+        "Méningiomes, neurinomes et schwannomes",
+        "Elles prédominent dans l'angle ponto-cérébelleux et au contact de la voûte",
+        "Elles sont intraparenchymateuses"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Aux dépens des **méninges** et des **nerfs** : méningiomes, neurinomes, schwannomes ; **angle ponto-cérébelleux**, **voûte**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "snc.tumeurs.extra-axiales-cloze",
+      "type": "cloze",
+      "section": "tumeurs",
+      "tags": [],
+      "text": "Les tumeurs {{c1::extra-axiales}} (méningiomes, neurinomes, schwannomes) prédominent dans l'{{c2::angle ponto-cérébelleux}} et au contact de la voûte.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "snc.infections.abces",
+      "type": "qcm",
+      "section": "infections",
+      "tags": [],
+      "question": "L'abcès cérébral :",
+      "options": [
+        "TDM sans contraste : formation hypodense (0 à +10 UH), parfois multiloculée",
+        "Effet de masse sur les ventricules et les structures médianes",
+        "Après contraste : prise de contraste périphérique en couronne, aspect en coque",
+        "IRM diffusion : hypersignal, avec hyposignal en carte ADC",
+        "TDM sans contraste : formation hyperdense de +50 à +70 UH"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Hypodense **0 à +10 UH**, **couronne / coque** après contraste, **diffusion hypersignal** (ADC hypo).",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "snc.infections.abces-cloze",
+      "type": "cloze",
+      "section": "infections",
+      "tags": [],
+      "text": "Abcès cérébral : prise de contraste périphérique en {{c1::couronne}} (aspect en coque) ; en diffusion, {{c2::hypersignal}} avec hyposignal en carte ADC.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "snc.infections.herpes",
+      "type": "qcm",
+      "section": "infections",
+      "tags": [],
+      "question": "L'encéphalite herpétique :",
+      "options": [
+        "TDM : hypodensité avec œdème temporal",
+        "IRM : anomalie de signal et œdème",
+        "TDM : prise de contraste en couronne"
+      ],
+      "answers": [0, 1],
+      "explanation": "Atteinte **temporale** : hypodensité et œdème en TDM ; anomalie de signal en IRM.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "snc.infections.sep-siege",
+      "type": "qcm",
+      "section": "infections",
+      "tags": [],
+      "question": "Sclérose en plaques — lésions en IRM :",
+      "options": [
+        "Lésions de la substance blanche",
+        "Para-ventriculaires, juxta-corticales, médullaires ou du tronc cérébral",
+        "Ovalaires, rondes ou linéaires",
+        "Collections en lentille biconvexe"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Substance blanche** : para-ventriculaire, juxta-corticale, moelle, tronc ; **ovalaires**, rondes ou linéaires.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "snc.infections.sep-signal",
+      "type": "qcm",
+      "section": "infections",
+      "tags": [],
+      "question": "Signal des plaques de SEP :",
+      "options": [
+        "T1 : hyposignal",
+        "FLAIR : hypersignal",
+        "Après gadolinium : rehaussement des plaques actives (solide, annulaire, en anneau ouvert)",
+        "T1 : hypersignal"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**T1 hypo**, **FLAIR hyper** ; plaques **actives** rehaussées (anneau ouvert).",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "snc.infections.sep-signes",
+      "type": "qcm",
+      "section": "infections",
+      "tags": [],
+      "question": "SEP — propositions justes :",
+      "options": [
+        "Signe de la veinule centrale, qui disparaît après 6 mois",
+        "Hypersignal T2 du nerf optique : névrite optique rétrobulbaire",
+        "On s'appuie sur les critères IRM de McDonald 2025",
+        "Signe du delta"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Veinule centrale** (disparaît après 6 mois), **névrite optique rétrobulbaire**, critères de **McDonald 2025**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "snc.infections.nerf-optique-cloze",
+      "type": "cloze",
+      "section": "infections",
+      "tags": [],
+      "text": "Dans la SEP, un hypersignal T2 du {{c1::nerf optique}} traduit une névrite optique {{c2::rétrobulbaire}}.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "snc.infections.abreviations-cloze",
+      "type": "cloze",
+      "section": "infections",
+      "tags": [],
+      "text": "TDM {{c1::spc}} = TDM sans produit de contraste ; TDM {{c2::apc}} = TDM avec produit de contraste.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "snc.cas.hed",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Après un traumatisme crânien, un jeune homme s'aggrave. La TDM sans contraste montre une collection hyperdense en lentille biconvexe qui refoule la ligne médiane. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'un hématome extra-dural",
+        "C'est une urgence neurochirurgicale",
+        "Le refoulement de la ligne médiane traduit un effet de masse",
+        "Il s'agit d'un hématome sous-dural chronique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Lentille biconvexe hyperdense** = **HED**, urgence neurochirurgicale.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "snc.cas.hsd-chronique",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Une femme âgée a chuté il y a 5 semaines ; elle devient confuse. La TDM montre une collection péri-cérébrale hypodense en croissant. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'un hématome sous-dural",
+        "Il est au stade chronique (> 3 semaines)",
+        "Une zone hyperdense associée ferait évoquer un re-saignement (HSD mixte)",
+        "Il s'agit d'un hématome extra-dural"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Croissant hypodense > 3 semaines** = **HSD chronique** ; hyperdensité associée = HSD **mixte**.",
+      "source": {
+        "page": 1
+      }
+    },
+    {
+      "id": "snc.cas.meningee",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Céphalée brutale. La TDM sans contraste montre une hyperdensité spontanée des sillons corticaux, de la scissure inter-hémisphérique et des citernes de la base. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une hémorragie méningée",
+        "Le sang est dans les espaces sous-arachnoïdiens",
+        "Elle représente environ 5 % des AVC",
+        "Il s'agit d'un AVC ischémique"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Hyperdensité des **espaces sous-arachnoïdiens** = **hémorragie méningée** (5 % des AVC).",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "snc.cas.ischemie",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Hémiplégie brutale. TDM sans contraste à 2 h : artère hyperdense, effacement du ruban insulaire et des noyaux gris centraux. Quelles propositions sont justes ?",
+      "options": [
+        "Ce sont des signes précoces d'AVC ischémique",
+        "L'artère hyperdense traduit un thrombus frais",
+        "L'IRM de diffusion montrerait un hypersignal (œdème cytotoxique)",
+        "Couplée à la perfusion, l'IRM peut orienter vers une thrombolyse",
+        "Il s'agit d'une hémorragie cérébrale"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Signes des **3 premières heures** ; **diffusion** = diagnostic précoce ; diffusion + **perfusion** → thrombolyse éventuelle.",
+      "source": {
+        "page": 2
+      }
+    },
+    {
+      "id": "snc.cas.abces",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Fièvre et crise convulsive. TDM : lésion hypodense avec prise de contraste périphérique en couronne et effet de masse ; en IRM, hypersignal diffusion avec hyposignal ADC. Quelles propositions sont justes ?",
+      "options": [
+        "L'aspect évoque un abcès cérébral",
+        "L'aspect « en coque » correspond à la prise de contraste périphérique",
+        "C'est un processus expansif intracrânien",
+        "C'est un hématome extra-dural"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Couronne + **diffusion hypersignal** = **abcès** ; l'abcès fait partie des **PEIC**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "snc.cas.sep",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Jeune femme avec baisse de la vision d'un œil. IRM : lésions ovalaires de la substance blanche para-ventriculaires, hyposignal T1, hypersignal FLAIR, et hypersignal T2 du nerf optique. Quelles propositions sont justes ?",
+      "options": [
+        "L'aspect évoque une sclérose en plaques",
+        "L'atteinte du nerf optique correspond à une névrite optique rétrobulbaire",
+        "Les plaques actives se rehaussent après gadolinium",
+        "On se réfère aux critères IRM de McDonald 2025",
+        "Il s'agit de métastases"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Lésions de **substance blanche** + **névrite optique** → **SEP** (critères de McDonald).",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "snc.cas.hydrocephalie",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Un nourrisson a un crâne qui augmente de volume, des fontanelles persistantes et une disproportion crânio-faciale. La TDM montre une dilatation des ventricules latéraux, du V3 et du V4. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une hydrocéphalie",
+        "C'est un tableau particulier d'HIC, fréquent chez l'enfant",
+        "La TDM ou l'IRM recherchent la cause et le siège de l'obstacle",
+        "Il s'agit d'un œdème cérébral avec collapsus ventriculaire"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "**Dilatation ventriculaire** + signes radiologiques de l'enfant = **hydrocéphalie**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "snc.cas.thrombose",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Céphalées et crises. TDM sans contraste : lésions hémorragiques et ischémiques bilatérales ne respectant pas un territoire artériel ; après contraste, signe du delta. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une thrombose veineuse cérébrale",
+        "Le signe du delta siège sur le sinus longitudinal supérieur",
+        "L'angio-IRM (ARM) est très sensible",
+        "Il s'agit d'un infarctus sylvien artériel"
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Lésions **non systématisées** + **signe du delta** = **thrombose veineuse** ; **ARM+++**.",
+      "source": {
+        "page": 3
+      }
+    },
+    {
+      "id": "snc.cas.base",
+      "type": "qcm",
+      "section": "cas",
+      "tags": [],
+      "question": "Accident de la route. La TDM montre une fracture du rocher, une bulle gazeuse intracrânienne et un comblement des sinus. Quelles propositions sont justes ?",
+      "options": [
+        "Il s'agit d'une fracture de la base du crâne",
+        "La bulle gazeuse est une pneumocéphalie (signe indirect)",
+        "Le comblement des sinus est un hémosinus traumatique",
+        "Le risque de surinfection est lié au caractère ouvert de la fracture",
+        "C'est une fissure simple sans gravité"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explanation": "Rocher + **pneumocéphalie** + **hémosinus** = fracture **grave** de la base, souvent **ouverte**.",
+      "source": {
+        "page": 1
+      }
+    }
+  ]
+}

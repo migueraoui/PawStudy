@@ -111,10 +111,13 @@ test('her progress, XP, streak and boss stars survive the new parts', async ({ p
   const physio = page.getByRole('region', { name: /Physiopathologie/ });
   const m = deckItems(douleur).length;
   await expect(physio.getByRole('link', { name: /La douleur/ })).toContainText(`${m}/${m} vues`);
-  // the new imaging course starts fresh
-  await expect(
-    page.getByRole('region', { name: /Radiologie/ }).getByRole('link', { name: /Imagerie/ }),
-  ).toContainText('0/');
+  // the new imaging courses start fresh
+  const radio = page.getByRole('region', { name: /Radiologie/ });
+  await expect(radio.getByRole('link')).toHaveCount(2);
+  await expect(radio.getByRole('link', { name: /Imagerie ostéo-articulaire/ })).toContainText('0/');
+  await expect(radio.getByRole('link', { name: /Imagerie du système nerveux/ })).toContainText(
+    '0/',
+  );
 });
 
 test('a new course has its sections and its boss', async ({ page }) => {
