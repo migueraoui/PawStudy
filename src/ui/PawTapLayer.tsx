@@ -1,13 +1,13 @@
 import { useEffect, useRef } from 'react';
 import { prefersReducedMotion } from '../lib/motionPrefs';
-import { pawStickerSvg } from './pawSticker';
+import { pawSpriteSvg, pawStampSvg } from './realPaw';
 import styles from './PawTapLayer.module.css';
 
 const POOL_SIZE = 8;
 const TRAIL_STEP = 40;
 
 /**
- * Full-screen, click-through layer that stamps a sticker paw wherever the user
+ * Full-screen, click-through layer that stamps a realistic cat paw wherever the user
  * taps, and a short trail of small prints while dragging. DOM nodes are pooled
  * and animated with the Web Animations API, so React never re-renders.
  */
@@ -18,11 +18,15 @@ export function PawTapLayer({ enabled = true }: { enabled?: boolean }) {
     const layer = layerRef.current;
     if (!layer || !enabled) return;
 
+    // the paw is drawn once; every pooled stamp reuses it
+    const sprite = document.createElement('div');
+    sprite.innerHTML = pawSpriteSvg();
+    layer.appendChild(sprite);
     const pool: HTMLDivElement[] = [];
     for (let i = 0; i < POOL_SIZE * 2; i++) {
       const el = document.createElement('div');
       el.className = styles.paw ?? '';
-      el.innerHTML = pawStickerSvg(i);
+      el.innerHTML = pawStampSvg();
       el.style.opacity = '0';
       layer.appendChild(el);
       pool.push(el);
@@ -104,6 +108,7 @@ export function PawTapLayer({ enabled = true }: { enabled?: boolean }) {
       document.removeEventListener('pointerup', onUp, opts);
       document.removeEventListener('pointercancel', onUp, opts);
       pool.forEach((el) => el.remove());
+      sprite.remove();
     };
   }, [enabled]);
 

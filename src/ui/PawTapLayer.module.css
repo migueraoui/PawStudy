@@ -15,39 +15,57 @@
   pointer-events: none;
 }
 
-/* sticker paw (pawSticker.ts): every colour is a --tap-paw-* token of the theme */
-.paw :global(.outline) {
-  fill: var(--tap-paw-line);
-  stroke: var(--tap-paw-line);
+/*
+ * Realistic paw (realPaw.ts): every colour is a --tap-paw-* token of the theme.
+ * Global classes, because the stamps draw them through <use>.
+ */
+:global(.tap-paw-fur-in) {
+  stop-color: var(--tap-paw-fur-lo);
 }
 
-.paw :global(.sticker) {
-  fill: var(--tap-paw-fill);
-  stroke: var(--tap-paw-fill);
+:global(.tap-paw-fur-mid) {
+  stop-color: var(--tap-paw-fur);
 }
 
-.paw :global(.bean-hi) {
-  stop-color: var(--tap-paw-bean-hi);
+:global(.tap-paw-fur-out) {
+  stop-color: var(--tap-paw-fur-hi);
 }
 
-.paw :global(.bean) {
-  stop-color: var(--tap-paw-bean);
+:global(.tap-paw-hair-tip) {
+  stroke: var(--tap-paw-fur-hi);
+  stroke-width: 0.45;
+  opacity: 0.8;
 }
 
-.paw :global(.bean-lo) {
-  stop-color: var(--tap-paw-bean-lo);
+:global(.tap-paw-hair-dark) {
+  stroke: var(--tap-paw-fur-lo);
+  stroke-width: 0.7;
 }
 
-.paw :global(.glint) {
-  fill: none;
-  stroke: var(--tap-paw-glint);
-  stroke-width: 2.2;
-  stroke-linecap: round;
-  opacity: 0.85;
+:global(.tap-paw-hair-mid) {
+  stroke: var(--tap-paw-fur);
+  stroke-width: 0.8;
 }
 
-.paw :global(.heart) {
-  fill: var(--tap-paw-heart);
+:global(.tap-paw-hair-light) {
+  stroke: var(--tap-paw-fur-hi);
+  stroke-width: 0.6;
+}
+
+:global(.tap-paw-crease) {
+  stroke: var(--tap-paw-crease);
+}
+
+:global(.tap-paw-pad-hi) {
+  stop-color: var(--tap-paw-pad-hi);
+}
+
+:global(.tap-paw-pad-mid) {
+  stop-color: var(--tap-paw-pad);
+}
+
+:global(.tap-paw-pad-lo) {
+  stop-color: var(--tap-paw-pad-lo);
 }
 
 /* the layer positions with physical left/top; keep LTR maths in RTL too */
