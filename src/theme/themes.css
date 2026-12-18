@@ -37,7 +37,15 @@
   --focus: var(--primary-fg);
   --paw: var(--primary);
   --paw-bean: var(--silver);
-  --tap-paw: #ffffff;
+  /* tap paw: grey fur like Dr. Paw here, ruby pads */
+  --tap-paw-fur: #8e8a8a;
+  --tap-paw-fur-hi: #b9b5b5;
+  --tap-paw-fur-lo: #666262;
+  --tap-paw-crease: rgb(20 12 12 / 0.4);
+  --tap-paw-pad-hi: #ef8590;
+  --tap-paw-pad: #c9404f;
+  --tap-paw-pad-lo: #82202c;
+  --tap-paw-heart: #fff1f2;
   --xp-fill: linear-gradient(90deg, var(--primary), var(--primary-fg));
   --xp-track: var(--surface-2);
 
@@ -102,7 +110,15 @@
   --focus: var(--primary);
   --paw: var(--primary-decor);
   --paw-bean: var(--accent);
-  --tap-paw: #000000;
+  /* tap paw: cream-ginger fur like Dr. Paw here, pink pads */
+  --tap-paw-fur: #e9c193;
+  --tap-paw-fur-hi: #f8dfbd;
+  --tap-paw-fur-lo: #cf9d68;
+  --tap-paw-crease: rgb(140 80 50 / 0.28);
+  --tap-paw-pad-hi: #fbcbd5;
+  --tap-paw-pad: #ef9fb2;
+  --tap-paw-pad-lo: #cd7a8f;
+  --tap-paw-heart: #ffffff;
   --xp-fill: linear-gradient(90deg, var(--accent), #f0c95a);
   --xp-track: var(--accent-soft);
 

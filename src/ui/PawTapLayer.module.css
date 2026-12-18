@@ -15,10 +15,66 @@
   pointer-events: none;
 }
 
-/* one flat colour: black on the light theme, white on the dark one */
-.paw :global(.pad) {
-  fill: var(--tap-paw);
-  stroke: var(--tap-paw);
+/*
+ * Realistic paw (realPaw.ts): every colour is a --tap-paw-* token of the theme.
+ * Global classes, because the stamps draw them through <use>.
+ */
+:global(.tap-paw-fur-in) {
+  stop-color: var(--tap-paw-fur-lo);
+}
+
+:global(.tap-paw-fur-mid) {
+  stop-color: var(--tap-paw-fur);
+}
+
+:global(.tap-paw-fur-out) {
+  stop-color: var(--tap-paw-fur-hi);
+}
+
+:global(.tap-paw-hair-tip) {
+  stroke: var(--tap-paw-fur-hi);
+  stroke-width: 0.45;
+  opacity: 0.8;
+}
+
+:global(.tap-paw-hair-dark) {
+  stroke: var(--tap-paw-fur-lo);
+  stroke-width: 0.7;
+}
+
+:global(.tap-paw-hair-mid) {
+  stroke: var(--tap-paw-fur);
+  stroke-width: 0.8;
+}
+
+:global(.tap-paw-hair-light) {
+  stroke: var(--tap-paw-fur-hi);
+  stroke-width: 0.6;
+}
+
+:global(.tap-paw-crease) {
+  stroke: var(--tap-paw-crease);
+}
+
+:global(.tap-paw-pad-hi) {
+  stop-color: var(--tap-paw-pad-hi);
+}
+
+:global(.tap-paw-pad-mid) {
+  stop-color: var(--tap-paw-pad);
+}
+
+:global(.tap-paw-pad-lo) {
+  stop-color: var(--tap-paw-pad-lo);
+}
+
+:global(.tap-paw-heart) {
+  fill: var(--tap-paw-heart);
+}
+
+:global(.tap-paw-heart-shade) {
+  fill: var(--tap-paw-pad-lo);
+  opacity: 0.45;
 }
 
 /* the layer positions with physical left/top; keep LTR maths in RTL too */

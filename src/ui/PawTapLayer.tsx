@@ -1,22 +1,13 @@
 import { useEffect, useRef } from 'react';
 import { prefersReducedMotion } from '../lib/motionPrefs';
-import { PAD, PAD_ROUND, TOES } from '../brand/logoShapes';
+import { pawSpriteSvg, pawStampSvg } from './realPaw';
 import styles from './PawTapLayer.module.css';
 
 const POOL_SIZE = 8;
 const TRAIL_STEP = 40;
 
-// Simple one-colour paw: four round toes and a rounded pad (same shapes as the logo).
-const PAW_SVG = `
-<svg viewBox="-44 -58 88 82" width="34" height="32" aria-hidden="true">
-  <g class="pad">
-    ${TOES.map(([cx, cy, r]) => `<circle cx="${cx}" cy="${cy}" r="${r}"/>`).join('')}
-    <path d="${PAD}" stroke-width="${PAD_ROUND}" stroke-linejoin="round"/>
-  </g>
-</svg>`;
-
 /**
- * Full-screen, click-through layer that stamps a paw print wherever the user
+ * Full-screen, click-through layer that stamps a realistic cat paw wherever the user
  * taps, and a short trail of small prints while dragging. DOM nodes are pooled
  * and animated with the Web Animations API, so React never re-renders.
  */
@@ -27,11 +18,15 @@ export function PawTapLayer({ enabled = true }: { enabled?: boolean }) {
     const layer = layerRef.current;
     if (!layer || !enabled) return;
 
+    // the paw is drawn once; every pooled stamp reuses it
+    const sprite = document.createElement('div');
+    sprite.innerHTML = pawSpriteSvg();
+    layer.appendChild(sprite);
     const pool: HTMLDivElement[] = [];
     for (let i = 0; i < POOL_SIZE * 2; i++) {
       const el = document.createElement('div');
       el.className = styles.paw ?? '';
-      el.innerHTML = PAW_SVG;
+      el.innerHTML = pawStampSvg();
       el.style.opacity = '0';
       layer.appendChild(el);
       pool.push(el);
@@ -64,14 +59,20 @@ export function PawTapLayer({ enabled = true }: { enabled?: boolean }) {
         return;
       }
       const base = `translate(${x}px, ${y}px) translate(-50%, -50%) rotate(${rot}deg)`;
+      // pop in with a little bounce, stay fully visible a moment, then fade
       el.animate(
         [
-          { transform: `${base} scale(${0.6 * scale})`, opacity: 0 },
-          { transform: `${base} scale(${1.05 * scale})`, opacity: 0.95, offset: 0.18 },
-          { transform: `${base} scale(${scale})`, opacity: 0.85, offset: 0.35 },
-          { transform: `${base} scale(${scale})`, opacity: 0 },
+          {
+            transform: `${base} scale(${0.5 * scale})`,
+            opacity: 0,
+            easing: 'cubic-bezier(.2,.8,.2,1)',
+          },
+          { transform: `${base} scale(${1.1 * scale})`, opacity: 1, offset: 0.16 },
+          { transform: `${base} scale(${scale})`, opacity: 1, offset: 0.3 },
+          { transform: `${base} scale(${scale})`, opacity: 1, offset: 0.55, easing: 'ease-in' },
+          { transform: `${base} scale(${0.94 * scale})`, opacity: 0 },
         ],
-        { duration: small ? 520 : 720, easing: 'cubic-bezier(.2,.8,.2,1)' },
+        { duration: small ? 560 : 820, easing: 'linear' },
       );
     };
 
@@ -107,6 +108,7 @@ export function PawTapLayer({ enabled = true }: { enabled?: boolean }) {
       document.removeEventListener('pointerup', onUp, opts);
       document.removeEventListener('pointercancel', onUp, opts);
       pool.forEach((el) => el.remove());
+      sprite.remove();
     };
   }, [enabled]);
 
