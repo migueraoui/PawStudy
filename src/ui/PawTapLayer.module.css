@@ -15,10 +15,39 @@
   pointer-events: none;
 }
 
-/* one flat colour: black on the light theme, white on the dark one */
-.paw :global(.pad) {
-  fill: var(--tap-paw);
-  stroke: var(--tap-paw);
+/* sticker paw (pawSticker.ts): every colour is a --tap-paw-* token of the theme */
+.paw :global(.outline) {
+  fill: var(--tap-paw-line);
+  stroke: var(--tap-paw-line);
+}
+
+.paw :global(.sticker) {
+  fill: var(--tap-paw-fill);
+  stroke: var(--tap-paw-fill);
+}
+
+.paw :global(.bean-hi) {
+  stop-color: var(--tap-paw-bean-hi);
+}
+
+.paw :global(.bean) {
+  stop-color: var(--tap-paw-bean);
+}
+
+.paw :global(.bean-lo) {
+  stop-color: var(--tap-paw-bean-lo);
+}
+
+.paw :global(.glint) {
+  fill: none;
+  stroke: var(--tap-paw-glint);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  opacity: 0.85;
+}
+
+.paw :global(.heart) {
+  fill: var(--tap-paw-heart);
 }
 
 /* the layer positions with physical left/top; keep LTR maths in RTL too */
