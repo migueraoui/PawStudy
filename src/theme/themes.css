@@ -45,6 +45,7 @@
   --tap-paw-pad-hi: #ef8590;
   --tap-paw-pad: #c9404f;
   --tap-paw-pad-lo: #82202c;
+  --tap-paw-heart: #fff1f2;
   --xp-fill: linear-gradient(90deg, var(--primary), var(--primary-fg));
   --xp-track: var(--surface-2);
 
@@ -117,6 +118,7 @@
   --tap-paw-pad-hi: #fbcbd5;
   --tap-paw-pad: #ef9fb2;
   --tap-paw-pad-lo: #cd7a8f;
+  --tap-paw-heart: #ffffff;
   --xp-fill: linear-gradient(90deg, var(--accent), #f0c95a);
   --xp-track: var(--accent-soft);
 

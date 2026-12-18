@@ -1,5 +1,5 @@
 // Realistic cat paw (seen from below) stamped by <PawTapLayer>: soft fur with
-// fluffy tips around four toe pads and a three-lobed main pad.
+// fluffy tips around four toe pads and a three-lobed main pad with a heart.
 // The paw is drawn once, as an SVG <symbol>, and every stamp is a <use> of it.
 // Every colour comes from the --tap-paw-* tokens of the active theme
 // (src/theme/themes.css), through the tap-paw-* classes of PawTapLayer.module.css.
@@ -13,7 +13,7 @@ const VIEW_BOX = '-50 -52 100 98';
 const VIEW_W = 100;
 const VIEW_H = 98;
 /** on-screen width of a full-size stamp, in CSS px */
-export const PAW_WIDTH = 52;
+export const PAW_WIDTH = 40;
 
 type Ellipse = readonly [cx: number, cy: number, rx: number, ry: number];
 
@@ -28,6 +28,10 @@ const TOES: readonly (readonly [number, number, number, number, number])[] = [
 /** main pad: rounded dome on top, three lobes at the bottom */
 const PAD =
   'M0 -3C7 -3 12 2 16.5 8.5C20.5 14 23 19 22 24C21 29 17 31 13 30.5C10 30 8.5 27.5 6.5 27.5C5 30 3 31.5 0 31.5C-3 31.5 -5 30 -6.5 27.5C-8.5 27.5 -10 30 -13 30.5C-17 31 -21 29 -22 24C-23 19 -20.5 14 -16.5 8.5C-12 2 -7 -3 0 -3Z';
+
+/** unit heart (2 wide), scaled into the middle of the main pad */
+const HEART =
+  'M0 0.9C-0.3 0.65 -1 0.2 -1 -0.35C-1 -0.75 -0.7 -1 -0.4 -1C-0.2 -1 -0.05 -0.9 0 -0.75C0.05 -0.9 0.2 -1 0.4 -1C0.7 -1 1 -0.75 1 -0.35C1 0.2 0.3 0.65 0 0.9Z';
 
 /** the furry part of the paw: a union of ellipses */
 const FUR: readonly Ellipse[] = [
@@ -189,7 +193,10 @@ export function pawSpriteSvg(): string {
     `<g class="tap-paw-crease" fill="none" stroke-width="2.2" stroke-linejoin="round">${pads}</g>` +
     `<g class="tap-paw-pads" fill="url(#${PAD_GRADIENT_ID})">${pads}</g>` +
     `<g fill="url(#${SHEEN_GRADIENT_ID})">${TOES.map(toeSheen).join('')}` +
-    `<ellipse cx="-5" cy="8" rx="10" ry="6" transform="rotate(-20 -5 8)"/></g>` +
+    `<ellipse cx="-9" cy="6" rx="7" ry="4.5" transform="rotate(-35 -9 6)"/></g>` +
+    // heart in the middle of the main pad, softly pressed in
+    `<path class="tap-paw-heart-shade" transform="translate(0 17.8) scale(6.6)" d="${HEART}"/>` +
+    `<path class="tap-paw-heart" transform="translate(0 17) scale(6.6)" d="${HEART}"/>` +
     `</symbol></defs></svg>`;
   return sprite;
 }

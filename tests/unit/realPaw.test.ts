@@ -5,7 +5,7 @@ const parse = (markup: string) =>
   new DOMParser().parseFromString(markup, 'image/svg+xml').documentElement;
 
 describe('tap paw', () => {
-  it('draws one paw symbol: fur, four toe pads and a main pad', () => {
+  it('draws one paw symbol: fur, four toe pads, a main pad and a heart', () => {
     const sprite = parse(pawSpriteSvg());
     expect(sprite.nodeName).toBe('svg');
     expect(sprite.querySelector('parsererror')).toBeNull();
@@ -14,6 +14,8 @@ describe('tap paw', () => {
     const pads = symbol?.querySelector('.tap-paw-pads');
     expect(pads?.querySelectorAll('ellipse')).toHaveLength(4);
     expect(pads?.querySelectorAll('path')).toHaveLength(1);
+    // a heart in the middle of the main pad
+    expect(symbol?.querySelectorAll('.tap-paw-heart')).toHaveLength(1);
     // fur strands, in four tones
     for (const tone of ['tip', 'dark', 'mid', 'light']) {
       const d = symbol?.querySelector(`.tap-paw-hair-${tone}`)?.getAttribute('d') ?? '';

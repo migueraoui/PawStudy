@@ -68,6 +68,15 @@
   stop-color: var(--tap-paw-pad-lo);
 }
 
+:global(.tap-paw-heart) {
+  fill: var(--tap-paw-heart);
+}
+
+:global(.tap-paw-heart-shade) {
+  fill: var(--tap-paw-pad-lo);
+  opacity: 0.45;
+}
+
 /* the layer positions with physical left/top; keep LTR maths in RTL too */
 :dir(rtl) .paw {
   inset-inline-start: auto;
